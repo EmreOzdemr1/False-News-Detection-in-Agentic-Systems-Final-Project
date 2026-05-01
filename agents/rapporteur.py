@@ -1,10 +1,7 @@
 """
 Rapporteur Agent: Synthesizes per-claim verdicts into a final article-level report.
 
-Takes the list of verdicts from Analyste and produces:
-- An overall verdict for the article
-- An overall confidence score
-- A human-readable Markdown report with reasoning and sources
+Uses Groq (Llama 3.3 70B) to generate a French Markdown report.
 """
 import os
 import json
@@ -14,18 +11,16 @@ from typing import List
 from collections import Counter
 
 from dotenv import load_dotenv
-from google import genai
-from google.genai import types
+from groq import Groq
 
-from state import PipelineState, Verdict
+from state import PipelineState, Verdict, Metadata
 
 load_dotenv()
 
-_client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
-_MODEL = "gemini-2.5-flash"
+_client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+_MODEL = "llama-3.3-70b-versatile"
 
 
-# Numeric mapping for aggregating verdicts
 VERDICT_SCORES = {
     "vrai": 1.0,
     "probablement_vrai": 0.6,
@@ -36,11 +31,6 @@ VERDICT_SCORES = {
 
 
 def _aggregate_verdict(verdicts: List[Verdict]) -> tuple[str, float]:
-    """
-    Compute a weighted average of per-claim verdicts.
-    Weighted by the confidence of each verdict.
-    Returns (overall_verdict, overall_confidence).
-    """
     if not verdicts:
         return "incertain", 0.0
 
@@ -48,13 +38,12 @@ def _aggregate_verdict(verdicts: List[Verdict]) -> tuple[str, float]:
     weighted_sum = 0.0
     for v in verdicts:
         score = VERDICT_SCORES.get(v["verdict"], 0.0)
-        weight = max(v["confidence"], 0.1)  # avoid zero weight
+        weight = max(v["confidence"], 0.1)
         weighted_sum += score * weight
         total_weight += weight
 
     avg_score = weighted_sum / total_weight if total_weight > 0 else 0.0
 
-    # Map back to category
     if avg_score >= 0.7:
         overall = "vrai"
     elif avg_score >= 0.3:
@@ -66,10 +55,7 @@ def _aggregate_verdict(verdicts: List[Verdict]) -> tuple[str, float]:
     else:
         overall = "faux"
 
-    # Confidence = average of individual confidences, modulated by agreement
     avg_conf = sum(v["confidence"] for v in verdicts) / len(verdicts)
-
-    # If verdicts are all over the place, reduce confidence
     verdict_counts = Counter(v["verdict"] for v in verdicts)
     most_common_count = verdict_counts.most_common(1)[0][1]
     agreement = most_common_count / len(verdicts)
@@ -90,7 +76,7 @@ Write a clear, structured report in Markdown that:
 1. States the overall verdict on the article
 2. Summarizes the key findings (which claims were true, which false, which uncertain)
 3. Highlights the most important supporting or contradicting evidence
-4. Notes any limitations (e.g., "1 claim could not be verified due to lack of sources")
+4. Notes any limitations
 
 LANGUAGE: Write the report in FRENCH.
 
@@ -98,7 +84,7 @@ TONE: Professional, neutral, journalistic. Do not be sensational.
 
 LENGTH: Concise but informative. 200-400 words.
 
-OUTPUT FORMAT (strict JSON):
+OUTPUT FORMAT (strict JSON only, no other text):
 {
   "report_markdown": "<the full Markdown report as a single string>"
 }
@@ -144,7 +130,6 @@ def _build_prompt(state: PipelineState, overall_verdict: str, overall_conf: floa
 
 
 def rapporteur(state: PipelineState) -> PipelineState:
-    """Main Rapporteur node function."""
     start = time.time()
 
     verdicts = state.get("verdicts", [])
@@ -168,58 +153,69 @@ def rapporteur(state: PipelineState) -> PipelineState:
 
     user_message = _build_prompt(state, overall_verdict, overall_conf)
 
-    try:
-        response = _client.models.generate_content(
-            model=_MODEL,
-            contents=user_message,
-            config=types.GenerateContentConfig(
-                system_instruction=SYSTEM_PROMPT,
+    max_retries = 3
+    for attempt in range(max_retries):
+        try:
+            response = _client.chat.completions.create(
+                model=_MODEL,
+                messages=[
+                    {"role": "system", "content": SYSTEM_PROMPT},
+                    {"role": "user", "content": user_message},
+                ],
                 temperature=0.2,
-                response_mime_type="application/json",
-            ),
-        )
-        cleaned = _strip_code_fences(response.text)
-        parsed = json.loads(cleaned)
-        report_md = parsed.get("report_markdown", "")
+                response_format={"type": "json_object"},
+                max_tokens=2000,
+            )
+            cleaned = _strip_code_fences(response.choices[0].message.content)
+            parsed = json.loads(cleaned)
+            report_md = parsed.get("report_markdown", "")
 
-        if not report_md:
-            raise ValueError("Empty report from Gemini")
+            if not report_md:
+                raise ValueError("Empty report from Groq")
 
-        print(f"  [Rapporteur] OK. Report length: {len(report_md)} chars.")
+            print(f"  [Rapporteur] OK. Report length: {len(report_md)} chars.")
 
-        return {
-            **state,
-            "final_verdict": overall_verdict,
-            "final_confidence": overall_conf,
-            "final_report": report_md,
-            "errors": errors,
-            "timings": {**state.get("timings", {}), "rapporteur": time.time() - start},
-        }
+            return {
+                **state,
+                "final_verdict": overall_verdict,
+                "final_confidence": overall_conf,
+                "final_report": report_md,
+                "errors": errors,
+                "timings": {**state.get("timings", {}), "rapporteur": time.time() - start},
+            }
+        except Exception as e:
+            err_str = str(e)
+            if "rate_limit" in err_str.lower() or "429" in err_str:
+                wait = 10
+                print(f"  [Rapporteur] Rate limit, waiting {wait}s (attempt {attempt+1}/{max_retries})...")
+                time.sleep(wait)
+                if attempt == max_retries - 1:
+                    errors.append(f"Rapporteur error: {e}")
+                    break
+            else:
+                errors.append(f"Rapporteur error: {e}")
+                print(f"  [Rapporteur] FAILED: {e}")
+                break
 
-    except Exception as e:
-        errors.append(f"Rapporteur error: {e}")
-        print(f"  [Rapporteur] FAILED: {e}")
-        # Fallback: build a basic report manually
-        fallback = (
-            f"## Verdict global\n\n**{overall_verdict}** (confiance: {overall_conf:.2f})\n\n"
-            f"## Résumé\n\n{len(verdicts)} affirmation(s) ont été évaluées.\n\n"
-            f"## Détail\n\n"
-            + "\n".join(f"- **{v['claim_text']}** → {v['verdict']}" for v in verdicts)
-        )
-        return {
-            **state,
-            "final_verdict": overall_verdict,
-            "final_confidence": overall_conf,
-            "final_report": fallback,
-            "errors": errors,
-            "timings": {**state.get("timings", {}), "rapporteur": time.time() - start},
-        }
+    # Fallback: build a basic report manually
+    fallback = (
+        f"## Verdict global\n\n**{overall_verdict}** (confiance: {overall_conf:.2f})\n\n"
+        f"## Résumé\n\n{len(verdicts)} affirmation(s) ont été évaluées.\n\n"
+        f"## Détail\n\n"
+        + "\n".join(f"- **{v['claim_text']}** → {v['verdict']}" for v in verdicts)
+    )
+    return {
+        **state,
+        "final_verdict": overall_verdict,
+        "final_confidence": overall_conf,
+        "final_report": fallback,
+        "errors": errors,
+        "timings": {**state.get("timings", {}), "rapporteur": time.time() - start},
+    }
 
 
 # Manual test runner
 if __name__ == "__main__":
-    from state import Verdict, Metadata
-
     test_state: PipelineState = {
         "input_type": "url",
         "metadata": Metadata(
@@ -238,8 +234,6 @@ if __name__ == "__main__":
                 reasoning="Snopes, an authoritative fact-checker, explicitly debunks this claim. The other supporting sources are all social media posts.",
                 sources_used=[
                     "https://www.snopes.com/fact-check/mel-gibson-sex-cult/",
-                    "https://instagram.com/p/abc",
-                    "https://facebook.com/posts/xyz",
                 ],
             ),
         ],

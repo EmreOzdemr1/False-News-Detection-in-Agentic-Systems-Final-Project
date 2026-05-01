@@ -1,11 +1,9 @@
 """
 Analyste Agent: Evaluates claim veracity based on collected evidence.
 
-For each claim, examines all evidence pieces, weighs source credibility,
-and produces a verdict with confidence and reasoning.
-
-Critical design choice: this agent EXPLICITLY weights source types differently.
-Fact-checkers > mainstream media > academic/gov >> social media > blogs/anonymous.
+Uses Groq (Llama 3.3 70B) for evidence-based reasoning.
+Critical design choice: explicit source weighting.
+Fact-checkers > mainstream media > academic/gov >> social media > blogs.
 """
 import os
 import json
@@ -14,18 +12,17 @@ import re
 from typing import List, Dict
 
 from dotenv import load_dotenv
-from google import genai
-from google.genai import types
+from groq import Groq
 
-from state import PipelineState, Verdict, Evidence
+from state import PipelineState, Verdict, Evidence, Claim
 
 load_dotenv()
 
-_client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
-_MODEL = "gemini-2.5-flash"
+_client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+_MODEL = "llama-3.3-70b-versatile"
 
 
-# Source credibility tiers (higher = more reliable)
+# Source credibility tiers
 FACT_CHECKERS = {
     "snopes.com", "politifact.com", "factcheck.org", "factuel.afp.com",
     "fullfact.org", "leadstories.com", "reuters.com",
@@ -49,7 +46,6 @@ SOCIAL_MEDIA = {
 
 
 def _classify_source(domain: str) -> str:
-    """Return one of: fact_checker, mainstream, academic_gov, social_media, other."""
     d = domain.lower().replace("www.", "")
     if d in FACT_CHECKERS or any(d.endswith("." + x) for x in FACT_CHECKERS):
         return "fact_checker"
@@ -74,37 +70,36 @@ CRITICAL SOURCE WEIGHTING RULES:
 - "fact_checker" sources (Snopes, PolitiFact, AFP Factuel, etc.) are AUTHORITATIVE. If a fact-checker contradicts the claim, the claim is very likely false REGARDLESS of how many social media posts support it.
 - "mainstream" media sources (BBC, Reuters, AP, NYT, etc.) are HIGHLY RELIABLE for confirming events.
 - "academic_gov" sources are HIGHLY RELIABLE for scientific or official information.
-- "social_media" sources (Facebook, Instagram, YouTube, TikTok, Reddit) are LOW RELIABILITY. They reflect what people are saying, not what is true. A claim being widely shared on social media is NOT evidence it is true.
-- "other" sources require case-by-case judgment based on the snippet content.
+- "social_media" sources (Facebook, Instagram, YouTube, TikTok, Reddit) are LOW RELIABILITY. They reflect what people are saying, not what is true.
+- "other" sources require case-by-case judgment based on snippet content.
 
-REASONING PROCESS (be explicit about this):
+REASONING PROCESS:
 1. Restate the claim
-2. Identify which evidence pieces SUPPORT the claim and which CONTRADICT it
-3. Note the source type of each piece
+2. Identify which evidence pieces SUPPORT vs CONTRADICT it
+3. Note source type of each
 4. If fact-checkers contradict but social media supports → claim is likely FALSE
 5. If mainstream media confirms → claim is likely TRUE
 6. If evidence is mixed or all low-quality → INCERTAIN
-7. State the verdict and confidence
+7. State verdict and confidence
 
 VERDICT CATEGORIES (use exactly one):
-- "vrai": strong evidence the claim is true (multiple credible sources confirm)
-- "probablement_vrai": some credible evidence supports, but not conclusive
+- "vrai": strong evidence the claim is true
+- "probablement_vrai": some credible evidence supports
 - "incertain": evidence insufficient or conflicting
-- "probablement_faux": some credible evidence contradicts, but not conclusive
-- "faux": strong evidence the claim is false (fact-checkers debunk it, or it contradicts mainstream consensus)
+- "probablement_faux": some credible evidence contradicts
+- "faux": strong evidence the claim is false
 
-OUTPUT FORMAT (strict JSON, no other text):
+OUTPUT FORMAT (strict JSON only, no other text):
 {
   "verdict": "<one of the 5 categories>",
   "confidence": <float 0.0-1.0>,
   "reasoning": "<2-4 sentences explaining the chain of thought>",
-  "sources_used": ["<url1>", "<url2>", ...]
+  "sources_used": ["<url1>", "<url2>"]
 }
 """
 
 
 def _build_evidence_prompt(claim_text: str, evidence_list: List[Evidence]) -> str:
-    """Build the user message for Gemini."""
     lines = [f"CLAIM: {claim_text}\n", "EVIDENCE:"]
     for i, ev in enumerate(evidence_list, 1):
         source_type = _classify_source(ev["source_domain"])
@@ -125,8 +120,8 @@ def _strip_code_fences(text: str) -> str:
     return text.strip()
 
 
-def _evaluate_claim(claim_text: str, evidence_list: List[Evidence]) -> Dict:
-    """Call Gemini to evaluate one claim."""
+def _evaluate_claim(claim_text: str, evidence_list: List[Evidence], max_retries: int = 3) -> Dict:
+    """Call Groq to evaluate one claim. Retries on rate limit."""
     if not evidence_list:
         return {
             "verdict": "incertain",
@@ -136,21 +131,33 @@ def _evaluate_claim(claim_text: str, evidence_list: List[Evidence]) -> Dict:
         }
 
     user_message = _build_evidence_prompt(claim_text, evidence_list)
-    response = _client.models.generate_content(
-        model=_MODEL,
-        contents=user_message,
-        config=types.GenerateContentConfig(
-            system_instruction=SYSTEM_PROMPT,
-            temperature=0.1,
-            response_mime_type="application/json",
-        ),
-    )
-    cleaned = _strip_code_fences(response.text)
-    return json.loads(cleaned)
+
+    for attempt in range(max_retries):
+        try:
+            response = _client.chat.completions.create(
+                model=_MODEL,
+                messages=[
+                    {"role": "system", "content": SYSTEM_PROMPT},
+                    {"role": "user", "content": user_message},
+                ],
+                temperature=0.1,
+                response_format={"type": "json_object"},
+                max_tokens=1500,
+            )
+            cleaned = _strip_code_fences(response.choices[0].message.content)
+            return json.loads(cleaned)
+        except Exception as e:
+            err_str = str(e)
+            if "rate_limit" in err_str.lower() or "429" in err_str:
+                wait = 10
+                print(f"    Rate limit, waiting {wait}s (attempt {attempt+1}/{max_retries})...")
+                time.sleep(wait)
+            else:
+                raise
+    raise RuntimeError(f"Rate limit exceeded after {max_retries} retries")
 
 
 def analyste(state: PipelineState) -> PipelineState:
-    """Main Analyste node function."""
     start = time.time()
 
     claims = state.get("claims", [])
@@ -203,6 +210,8 @@ def analyste(state: PipelineState) -> PipelineState:
                 sources_used=[],
             ))
 
+        time.sleep(2)  # Light throttle, Groq is fast but be polite
+
     print(f"  [Analyste] OK. Produced {len(verdicts)} verdicts.")
 
     return {
@@ -215,8 +224,6 @@ def analyste(state: PipelineState) -> PipelineState:
 
 # Manual test runner
 if __name__ == "__main__":
-    from state import Claim, Evidence
-
     test_state: PipelineState = {
         "input_type": "claim_text",
         "claims": [
@@ -228,7 +235,7 @@ if __name__ == "__main__":
                 source_url="https://www.snopes.com/fact-check/mel-gibson-sex-cult/",
                 source_title="Did Mel Gibson expose massive sex cult in Congress? Not so fast",
                 source_domain="snopes.com",
-                snippet="The claim that actor Mel Gibson exposed a sex cult in Congress is FALSE. There is no record of any such event. The story originated from a satirical or fabricated post that was widely shared on social media.",
+                snippet="The claim that actor Mel Gibson exposed a sex cult in Congress is FALSE. There is no record of any such event.",
                 relevance_score=1.0,
             ),
             Evidence(

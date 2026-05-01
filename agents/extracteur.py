@@ -1,7 +1,7 @@
 """
 Extracteur Agent: Extracts verifiable factual claims from article text.
 
-Uses Gemini 2.5 Flash to identify factual statements (not opinions, hyperbole,
+Uses Groq (Llama 3.3 70B) to identify factual statements (not opinions, hyperbole,
 or satire). Returns a structured list of claims.
 """
 import os
@@ -11,15 +11,14 @@ import re
 from typing import List
 
 from dotenv import load_dotenv
-from google import genai
-from google.genai import types
+from groq import Groq
 
 from state import PipelineState, Claim
 
 load_dotenv()
 
-_client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
-_MODEL = "gemini-2.5-flash"
+_client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+_MODEL = "llama-3.3-70b-versatile"
 
 
 SYSTEM_PROMPT = """You are a fact-checking journalist's assistant. Your job is to extract verifiable factual claims from a news article or a single statement.
@@ -42,14 +41,18 @@ EXAMPLES of NON-claims (do NOT extract these):
 - "The beautiful sunset was breathtaking." (subjective)
 
 OUTPUT FORMAT:
-Return ONLY a JSON array of objects, no other text. Each object has:
+You MUST return ONLY a valid JSON object with a "claims" key, no other text.
+The "claims" value is an array of objects. Each object has:
 - "text": the claim, rephrased to be self-contained (resolve pronouns, add context)
 - "language": ISO 639-1 code ("en", "fr", "tr", etc.)
 
 If the input is itself a single claim (very short), return it as-is in the array.
-If you cannot identify any verifiable claims, return an empty array: []
+If you cannot identify any verifiable claims, return: {"claims": []}
 
 Maximum 8 claims per article. Pick the most central/important ones if there are more.
+
+Example output:
+{"claims": [{"text": "The president signed the bill on March 5, 2024.", "language": "en"}]}
 """
 
 
@@ -61,19 +64,31 @@ def _strip_code_fences(text: str) -> str:
     return text.strip()
 
 
-def _call_gemini(article_text: str) -> str:
-    """Call Gemini and return raw text response."""
-    user_message = f"Article text:\n\n{article_text}\n\nExtract the verifiable factual claims."
-    response = _client.models.generate_content(
-        model=_MODEL,
-        contents=user_message,
-        config=types.GenerateContentConfig(
-            system_instruction=SYSTEM_PROMPT,
-            temperature=0.1,
-            response_mime_type="application/json",
-        ),
-    )
-    return response.text
+def _call_groq(article_text: str, max_retries: int = 3) -> str:
+    """Call Groq and return raw text response. Retries on rate limit."""
+    user_message = f"Article text:\n\n{article_text}\n\nExtract the verifiable factual claims as JSON."
+    for attempt in range(max_retries):
+        try:
+            response = _client.chat.completions.create(
+                model=_MODEL,
+                messages=[
+                    {"role": "system", "content": SYSTEM_PROMPT},
+                    {"role": "user", "content": user_message},
+                ],
+                temperature=0.1,
+                response_format={"type": "json_object"},
+                max_tokens=2000,
+            )
+            return response.choices[0].message.content
+        except Exception as e:
+            err_str = str(e)
+            if "rate_limit" in err_str.lower() or "429" in err_str:
+                wait = 10
+                print(f"  [Extracteur] Rate limit, waiting {wait}s (attempt {attempt+1}/{max_retries})...")
+                time.sleep(wait)
+            else:
+                raise
+    raise RuntimeError(f"Rate limit exceeded after {max_retries} retries")
 
 
 def extracteur(state: PipelineState) -> PipelineState:
@@ -94,19 +109,23 @@ def extracteur(state: PipelineState) -> PipelineState:
 
     print(f"  [Extracteur] Extracting claims from {len(article_text)} chars...")
 
-    # Truncate if too long (token cost control)
     text_for_llm = article_text[:8000]
 
     try:
-        raw_response = _call_gemini(text_for_llm)
+        raw_response = _call_groq(text_for_llm)
         cleaned = _strip_code_fences(raw_response)
         parsed = json.loads(cleaned)
 
-        if not isinstance(parsed, list):
-            raise ValueError(f"Expected list, got {type(parsed).__name__}")
+        # Groq returns {"claims": [...]} format
+        if isinstance(parsed, dict) and "claims" in parsed:
+            items = parsed["claims"]
+        elif isinstance(parsed, list):
+            items = parsed
+        else:
+            raise ValueError(f"Expected dict with 'claims' or list, got {type(parsed).__name__}")
 
         claims: List[Claim] = []
-        for i, item in enumerate(parsed):
+        for i, item in enumerate(items):
             if not isinstance(item, dict) or "text" not in item:
                 continue
             claims.append(Claim(
@@ -129,7 +148,6 @@ def extracteur(state: PipelineState) -> PipelineState:
     except (json.JSONDecodeError, ValueError) as e:
         errors.append(f"Extracteur JSON parse error: {e}")
         print(f"  [Extracteur] FAILED to parse: {e}")
-        print(f"  [Extracteur] Raw response: {raw_response[:300]}")
         return {
             **state,
             "claims": [],
