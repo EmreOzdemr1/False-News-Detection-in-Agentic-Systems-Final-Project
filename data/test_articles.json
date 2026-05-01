@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "input_type": "claim_text",
+    "claim": "Every hospital in the United States received a sealed Department of Defense envelope with a directive ordering administrators to suspend pharmaceutical contracts, replace conventional medicine with 'Quantum Medical Systems' and phase out private insurance billing.",
+    "ground_truth": "false",
+    "source": "snopes",
+    "category": "health_conspiracy"
+  },
+  {
+    "id": 2,
+    "input_type": "claim_text",
+    "claim": "Actor and director Mel Gibson exposed a sex cult in Congress in April 2026.",
+    "ground_truth": "false",
+    "source": "snopes",
+    "category": "political_conspiracy"
+  },
+  {
+    "id": 3,
+    "input_type": "claim_text",
+    "claim": "The federal case files for late convicted sex offender Jeffrey Epstein contain mentions of 'pizza' and 'grape soda' as code words for child sex trafficking.",
+    "ground_truth": "false",
+    "source": "snopes",
+    "category": "conspiracy_theory"
+  },
+  {
+    "id": 4,
+    "input_type": "url",
+    "url": "https://theonion.com/pentagon-develops-tactical-zoot-suit/",
+    "ground_truth": "false",
+    "source": "onion",
+    "category": "satire"
+  },
+  {
+    "id": 5,
+    "input_type": "url",
+    "url": "https://www.bbc.com/news/articles/cqlpvl3wx4qo",
+    "ground_truth": "true",
+    "source": "bbc",
+    "category": "world_news"
+  },
+  {
+    "id": 6,
+    "input_type": "url",
+    "url": "https://www.bbc.com/news/articles/cz72j8eex4eo",
+    "ground_truth": "true",
+    "source": "bbc",
+    "category": "world_news"
+  },
+  {
+    "id": 7,
+    "input_type": "url",
+    "url": "https://apnews.com/article/tacoma-washington-high-school-stabbing-25c81da405e358dae113f7891fd1c2ef",
+    "ground_truth": "true",
+    "source": "ap",
+    "category": "crime_news"
+  },
+  {
+    "id": 8,
+    "input_type": "url",
+    "url": "https://apnews.com/article/nba-playoffs-timberwolves-536321c4c559d32c75011398db096d65",
+    "ground_truth": "true",
+    "source": "ap",
+    "category": "sports"
+  }
+]
