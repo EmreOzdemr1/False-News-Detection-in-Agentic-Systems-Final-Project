@@ -1,0 +1,55 @@
+{
+  "article_id": 190,
+  "input": {
+    "id": 190,
+    "input_type": "claim_text",
+    "claim": "A new presidential helicopter is now going to cost as much as Air Force One.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "john-mccain"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.7,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,70. Cela signifie que, selon les informations disponibles, il est peu probable que les affirmations contenues dans l'article soient exactes.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée dans cet article. Elle concerne le coût d'un nouvel hélicoptère présidentiel, qui serait comparable à celui de l'Air Force One. Cette affirmation a été jugée probablement fausse avec une confiance de 0,70.\n\n## Analyse détaillée\nL'analyse a révélé que les sources principales, notamment NBC News, ne soutiennent pas la comparaison entre le coût de l'hélicoptère présidentiel et celui de l'Air Force One. Les sources des médias sociaux fournissent des coûts variables, mais aucun ne confirme de manière cohérente que le coût de l'hélicoptère est aussi élevé que celui de l'Air Force One, suggérant ainsi une exagération.\n\n## Sources principales\nLes sources utilisées pour cette analyse incluent des sources d'information mainstream comme NBC News, ainsi que des extraits de médias sociaux. Ces sources ont été cruciales pour évaluer l'exactitude de l'affirmation.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le nombre restreint d'affirmations évaluées et la disponibilité des sources. Une analyse plus approfondie avec un éventail plus large de sources pourrait fournir des conclusions plus détaillées.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "A new presidential helicopter is now going to cost as much as Air Force One.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "A new presidential helicopter is now going to cost as much as Air Force One.",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that a new presidential helicopter is now going to cost as much as Air Force One is contradicted by the evidence from mainstream and other sources. While social media sources provide varying costs, a mainstream source like NBC News mentions the cost increase but does not compare it to Air Force One. Additionally, the cost mentioned in the social media snippets is not consistently as high as the cost of Air Force One, suggesting the claim may be exaggerated.",
+      "sources_used": [
+        "https://www.nbcnews.com/id/wbna23665969",
+        "https://www.youtube.com/watch?v=KdHWLVVXAsA",
+        "https://www.youtube.com/watch?v=3UnDMTVWGwQ"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.2874603271484375e-05,
+    "extracteur": 0.3171520233154297,
+    "chercheur": 1.0193169116973877,
+    "analyste": 0.722158670425415,
+    "rapporteur": 38.60204005241394,
+    "total": 40.66690993309021
+  },
+  "errors": [],
+  "pipeline_success": true
+}

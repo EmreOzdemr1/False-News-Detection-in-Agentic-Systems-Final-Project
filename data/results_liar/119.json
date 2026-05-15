@@ -1,0 +1,40 @@
+{
+  "article_id": 119,
+  "input": {
+    "id": 119,
+    "input_type": "claim_text",
+    "claim": "Dubious taxpayer-funded stimulus spending -- Part II.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "ocean-state-policy-research-institute"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.0,
+  "final_report": "## Rapport indisponible\n\nAucune affirmation n'a pu être évaluée.",
+  "claims": [],
+  "verdicts": [],
+  "evidence_count": 0,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "fr"
+  },
+  "timings": {
+    "collecteur": 5.0067901611328125e-06,
+    "extracteur": 0.24176597595214844,
+    "chercheur": 4.0531158447265625e-06,
+    "analyste": 2.86102294921875e-06,
+    "rapporteur": 1.1920928955078125e-06,
+    "total": 0.24480700492858887
+  },
+  "errors": [
+    "Chercheur: no claims to research",
+    "Analyste: no claims to evaluate",
+    "Rapporteur: no verdicts to synthesize"
+  ],
+  "pipeline_success": true
+}

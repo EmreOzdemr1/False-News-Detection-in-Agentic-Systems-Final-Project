@@ -1,0 +1,54 @@
+{
+  "article_id": 185,
+  "input": {
+    "id": 185,
+    "input_type": "claim_text",
+    "claim": "Women make 77 cents for every dollar a man earns.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "barack-obama"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.7,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement_vrai, avec une confiance de 0,70. Cela signifie que, selon les informations disponibles, les affirmations contenues dans l'article sont probablement vraies, mais qu'il existe encore une marge d'incertitude.\n\n## Résumé des affirmations vérifiées\nSeule une affirmation a été évaluée : les femmes gagnent 77 cents pour chaque dollar gagné par un homme. Cette affirmation a été jugée probablement vraie, avec une confiance de 0,70.\n\n## Analyse détaillée\nL'affirmation selon laquelle les femmes gagnent 77 cents pour chaque dollar gagné par un homme est étayée par plusieurs sources, notamment unwomen.org et americanprogress.org. Cependant, l'absence de sources de haute fiabilité et la présence de sources potentiellement biaisées, telles que brainly.com et aei.org, réduisent la confiance dans le verdict.\n\n## Sources principales\nLes sources utilisées pour évaluer l'affirmation incluent unwomen.org et americanprogress.org.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le manque de sources de haute fiabilité et la présence de sources potentiellement biaisées. Cela réduit la confiance dans le verdict et souligne la nécessité de poursuivre les recherches pour confirmer ou infirmer l'affirmation.\n",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Women make 77 cents for every dollar a man earns.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Women make 77 cents for every dollar a man earns.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.7,
+      "reasoning": "The claim that women make 77 cents for every dollar a man earns is supported by several 'other' type sources, including unwomen.org and americanprogress.org, which provide information on the gender pay gap. While there are no fact-checker or mainstream media sources provided, the consistency of the information across multiple sources suggests that the claim is likely true. However, the lack of highly reliable sources and the presence of potentially biased sources, such as brainly.com and aei.org, reduces the confidence in the verdict.",
+      "sources_used": [
+        "https://www.unwomen.org/en/news/in-focus/csw61/equal-pay",
+        "https://www.americanprogress.org/article/explaining-the-gender-wage-gap/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.4066696166992188e-05,
+    "extracteur": 0.22228503227233887,
+    "chercheur": 1.4363510608673096,
+    "analyste": 0.7266759872436523,
+    "rapporteur": 44.84303522109985,
+    "total": 47.23386597633362
+  },
+  "errors": [],
+  "pipeline_success": true
+}

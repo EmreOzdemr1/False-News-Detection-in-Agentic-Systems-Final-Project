@@ -1,0 +1,57 @@
+{
+  "article_id": 102,
+  "input": {
+    "id": 102,
+    "input_type": "claim_text",
+    "claim": "I'm probably one of the four or five best-known Americans in the world.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "rudy-giuliani"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.4,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,40. Cela signifie que les preuves disponibles ne permettent pas de confirmer ou d'infirmer de manière définitive les affirmations présentées.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée : « Le speaker est l'un des quatre ou cinq Américains les plus connus dans le monde ». Le verdict pour cette affirmation est également incertain, avec une confiance de 0,40.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé que les preuves disponibles ne sont pas suffisantes pour la confirmer ou la contredire de manière définitive. Les sources utilisées, qui comprennent des listes de sites web et une vidéo sur les réseaux sociaux, sont de fiabilité moyenne à faible et ne fournissent pas de classement explicite du speaker parmi les quatre ou cinq Américains les plus connus.\n\n## Sources principales\nLes sources utilisées pour l'analyse sont principalement des sites web et des réseaux sociaux, ce qui peut limiter la fiabilité des informations.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le manque de sources fiables et autorisées, telles que des organismes de vérification des faits ou des médias mainstream, qui pourraient fournir des informations plus précises et fiables.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The speaker is one of the four or five best-known Americans in the world.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The speaker is one of the four or five best-known Americans in the world.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim that the speaker is one of the four or five best-known Americans in the world is not directly supported or contradicted by the provided evidence. While some sources list famous Americans and public speakers, none of them explicitly rank the speaker in question among the top four or five best-known Americans. The evidence is mixed and of low to moderate reliability, consisting of lists from various websites and a social media video, but lacking authoritative fact-checker or mainstream media sources.",
+      "sources_used": [
+        "https://www.imdb.com/list/ls506419821/",
+        "https://www.worldatlas.com/articles/10-of-the-world-s-most-influential-speakers.html",
+        "https://adamchristing.com/blog/famous-public-speakers-in-history/",
+        "https://speakerhubhq.medium.com/most-famous-public-speakers-in-history-8d0c8d3ea5bf",
+        "https://www.youtube.com/watch?v=_a3_PPYUETo"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 6.198883056640625e-06,
+    "extracteur": 0.2962310314178467,
+    "chercheur": 1.5230860710144043,
+    "analyste": 2.9305579662323,
+    "rapporteur": 1.1703932285308838,
+    "total": 5.928256988525391
+  },
+  "errors": [],
+  "pipeline_success": true
+}

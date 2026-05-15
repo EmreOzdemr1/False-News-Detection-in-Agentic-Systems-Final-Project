@@ -1,0 +1,89 @@
+{
+  "article_id": 112,
+  "input": {
+    "id": 112,
+    "input_type": "claim_text",
+    "claim": "When Jim Doyle was governor and Mary Burke was commerce secretary, Wisconsin saw billions in middle-class tax hikes on nursing home beds, gas, phones and garbage.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "scott-walker"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.47,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,47.\n\n## Résumé des affirmations vérifiées\nLes affirmations vérifiées sont les suivantes :\n- Jim Doyle a été gouverneur du Wisconsin : vrai (confiance : 1,00)\n- Mary Burke a été secrétaire au Commerce du Wisconsin : vrai (confiance : 0,90)\n- Le Wisconsin a connu des hausses d'impôts pour la classe moyenne sur les lits de maison de retraite, l'essence, les téléphones et les déchets pendant le mandat de Jim Doyle et la tenure de Mary Burke en tant que secrétaire au Commerce : incertain (confiance : 0,20)\n\n## Analyse détaillée\nLes preuves soutiennent fortement les deux premières affirmations, avec des sources académiques et gouvernementales fiables confirmant les rôles de Jim Doyle et Mary Burke. Cependant, la troisième affirmation manque de preuves solides, les sources ne fournissant pas d'informations pertinentes pour étayer ou contredire la claim.\n\n## Sources principales\nLes sources utilisées incluent des sources académiques et gouvernementales telles que Harvard University, l'Université du Wisconsin-Madison, Ballotpedia, la National Governors Association, ainsi que des sources de vérification de faits comme Politifact.\n\n## Limites de l'analyse\nLa principale limitation de l'analyse est le manque de preuves solides pour la troisième affirmation, ce qui rend difficile de déterminer sa véracité. De plus, la confiance globale de l'article est de 0,47, ce qui suggère que les preuves ne sont pas entièrement concluantes.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Jim Doyle was governor of Wisconsin",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "Mary Burke was commerce secretary of Wisconsin",
+      "language": "en"
+    },
+    {
+      "id": 3,
+      "text": "Wisconsin saw billions in middle-class tax hikes on nursing home beds, gas, phones and garbage during Jim Doyle's governorship and Mary Burke's tenure as commerce secretary",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Jim Doyle was governor of Wisconsin",
+      "verdict": "vrai",
+      "confidence": 1.0,
+      "reasoning": "The claim that Jim Doyle was governor of Wisconsin is supported by multiple high-reliability sources, including academic_gov sources from Harvard University and the University of Wisconsin-Madison, as well as other reputable sources such as Ballotpedia and the National Governors Association. These sources consistently confirm that Jim Doyle served as the 44th governor of Wisconsin from 2003 to 2011.",
+      "sources_used": [
+        "https://ballotpedia.org/James_Doyle_(Wisconsin)",
+        "https://iop.harvard.edu/fellows/jim-doyle",
+        "https://lafollette.wisc.edu/people/doyle-jim/",
+        "https://www.nga.org/governor/jim-doyle/"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "Mary Burke was commerce secretary of Wisconsin",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that Mary Burke was commerce secretary of Wisconsin is supported by multiple sources, including an academic_gov source (awpc.cattcenter.iastate.edu) and a fact_checker source (politifact.com), which provides strong evidence for the claim. Additionally, other sources (teamlpac.com and archive.jsonline.com) also confirm her position as Wisconsin secretary of commerce.",
+      "sources_used": [
+        "https://awpc.cattcenter.iastate.edu/directory/mary-burke",
+        "https://www.politifact.com/personalities/mary-burke/"
+      ]
+    },
+    {
+      "claim_id": 3,
+      "claim_text": "Wisconsin saw billions in middle-class tax hikes on nursing home beds, gas, phones and garbage during Jim Doyle's governorship and Mary Burke's tenure as commerce secretary",
+      "verdict": "incertain",
+      "confidence": 0.2,
+      "reasoning": "The provided evidence does not directly address the claim about Wisconsin seeing billions in middle-class tax hikes during Jim Doyle's governorship and Mary Burke's tenure as commerce secretary. The snippets from academic_gov and other sources do not contain relevant information to support or contradict the claim. Therefore, the evidence is insufficient to make a determination.",
+      "sources_used": [
+        "https://digitalcommons.library.umaine.edu/context/towndocs/article/9070/viewcontent/2017_Annual_Report_FINAL.pdf",
+        "https://www.wyshradio.com/2015/08/news-archive-before-82/",
+        "https://files.eric.ed.gov/fulltext/ED110394.pdf"
+      ]
+    }
+  ],
+  "evidence_count": 13,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.4066696166992188e-05,
+    "extracteur": 0.4261491298675537,
+    "chercheur": 5.21077299118042,
+    "analyste": 7.732375621795654,
+    "rapporteur": 1.2609350681304932,
+    "total": 14.63584017753601
+  },
+  "errors": [],
+  "pipeline_success": true
+}

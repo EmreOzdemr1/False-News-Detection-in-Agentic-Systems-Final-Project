@@ -1,0 +1,54 @@
+{
+  "article_id": 161,
+  "input": {
+    "id": 161,
+    "input_type": "claim_text",
+    "claim": "Some politicians want to put new taxes on a lot of groceries.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "americans-against-food-taxes"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.7,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,70. Cela signifie que, selon les preuves examinées, il est probable que les affirmations contenues dans l'article soient fausses.\n\n## Résumé des affirmations vérifiées\nSeule une affirmation a été évaluée : « Certains politiciens veulent imposer de nouvelles taxes sur beaucoup d'aliments ». Cette affirmation a été jugée probablement fausse avec une confiance de 0,70.\n\n## Analyse détaillée\nL'affirmation selon laquelle certains politiciens veulent imposer de nouvelles taxes sur beaucoup d'aliments est contredite par les preuves. En effet, les sources examinées suggèrent que les politiciens tentent en réalité de réduire ou d'abroger les taxes existantes sur les aliments dans plusieurs États. Les sources de newsweek.com, wkrn.com et yahoo.com indiquent des efforts pour supprimer ou réduire les taxes sur les aliments, plutôt que d'en introduire de nouvelles.\n\n## Sources principales\nLes sources utilisées pour cette analyse incluent des sites d'information tels que newsweek.com, wkrn.com et yahoo.com, ainsi que des sources de médias sociaux comme youtube.com.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations évaluées. Une analyse plus approfondie, incluant un plus grand nombre de sources et d'affirmations, pourrait fournir une image plus complète de la véracité de l'article.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Some politicians want to put new taxes on a lot of groceries.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Some politicians want to put new taxes on a lot of groceries.",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that some politicians want to put new taxes on a lot of groceries is contradicted by the evidence, which suggests that politicians are actually trying to cut or repeal existing grocery taxes in several states. Sources from newsweek.com, wkrn.com, and yahoo.com indicate efforts to scrap or reduce grocery taxes, rather than introduce new ones. While social media sources like youtube.com mention reintroducing a grocery tax, the context provided suggests this is part of a plan to repeal the state's sales tax on groceries, not to introduce new taxes.",
+      "sources_used": [
+        "https://www.newsweek.com/map-shows-states-trying-scrap-grocery-tax-2042242",
+        "https://www.wkrn.com/news/tennessee-politics/tn-republicans-democrats-push-grocery-tax-clash-how-pay/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.4781951904296875e-05,
+    "extracteur": 0.2859327793121338,
+    "chercheur": 1.1157677173614502,
+    "analyste": 2.874948740005493,
+    "rapporteur": 1.193897008895874,
+    "total": 5.477653741836548
+  },
+  "errors": [],
+  "pipeline_success": true
+}

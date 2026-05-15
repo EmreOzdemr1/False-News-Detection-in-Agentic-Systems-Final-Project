@@ -14,6 +14,7 @@ from dotenv import load_dotenv
 from groq import Groq
 
 from state import PipelineState, Claim
+from agents.groq_limiter import limiter, estimate_tokens
 
 load_dotenv()
 
@@ -64,31 +65,23 @@ def _strip_code_fences(text: str) -> str:
     return text.strip()
 
 
-def _call_groq(article_text: str, max_retries: int = 3) -> str:
-    """Call Groq and return raw text response. Retries on rate limit."""
+def _call_groq(article_text: str) -> str:
+    """Call Groq once. The limiter ensures we're within budget before calling."""
     user_message = f"Article text:\n\n{article_text}\n\nExtract the verifiable factual claims as JSON."
-    for attempt in range(max_retries):
-        try:
-            response = _client.chat.completions.create(
-                model=_MODEL,
-                messages=[
-                    {"role": "system", "content": SYSTEM_PROMPT},
-                    {"role": "user", "content": user_message},
-                ],
-                temperature=0.1,
-                response_format={"type": "json_object"},
-                max_tokens=2000,
-            )
-            return response.choices[0].message.content
-        except Exception as e:
-            err_str = str(e)
-            if "rate_limit" in err_str.lower() or "429" in err_str:
-                wait = 10
-                print(f"  [Extracteur] Rate limit, waiting {wait}s (attempt {attempt+1}/{max_retries})...")
-                time.sleep(wait)
-            else:
-                raise
-    raise RuntimeError(f"Rate limit exceeded after {max_retries} retries")
+    max_out = 2000
+    limiter.wait_if_needed(estimate_tokens(SYSTEM_PROMPT, user_message, max_out))
+    response = _client.chat.completions.create(
+        model=_MODEL,
+        messages=[
+            {"role": "system", "content": SYSTEM_PROMPT},
+            {"role": "user", "content": user_message},
+        ],
+        temperature=0.1,
+        response_format={"type": "json_object"},
+        max_tokens=max_out,
+    )
+    limiter.add(response.usage.total_tokens)
+    return response.choices[0].message.content
 
 
 def extracteur(state: PipelineState) -> PipelineState:

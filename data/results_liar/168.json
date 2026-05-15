@@ -1,0 +1,137 @@
+{
+  "article_id": 168,
+  "input": {
+    "id": 168,
+    "input_type": "claim_text",
+    "claim": "After they bought GST Steel, Mitt Romney and his partners loaded it with debt, closed the Kansas City plant and walked away with a healthy profit, leaving hundreds of employees out of work with their pensions in jeopardy.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "barack-obama"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.6,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement vrai, avec une confiance de 0,60.\n\n## Résumé des affirmations vérifiées\nLes affirmations vérifiées peuvent être résumées comme suit :\n- Mitt Romney et ses partenaires ont acheté GST Steel : probablement vrai (confiance : 0,80)\n- Mitt Romney et ses partenaires ont chargé GST Steel de dettes : probablement vrai (confiance : 0,80)\n- Mitt Romney et ses partenaires ont fermé l'usine GST Steel de Kansas City : probablement vrai (confiance : 0,80)\n- Mitt Romney et ses partenaires ont réalisé un profit sain avec GST Steel : probablement vrai (confiance : 0,70)\n- Des centaines d'employés de GST Steel ont perdu leur emploi après la fermeture de l'usine de Kansas City : probablement vrai (confiance : 0,80)\n- Les pensions de centaines d'employés de GST Steel ont été mises en péril après la fermeture de l'usine de Kansas City : incertain (confiance : 0,40)\n\n## Analyse détaillée\nLes preuves les plus importantes qui soutiennent les affirmations vraies incluent des sources telles que wallstreetoasis.com, youtube.com, politifact.com, cjr.org, huffpost.com, nationalpost.com, qui fournissent des détails spécifiques sur l'acquisition et la situation de GST Steel. Cependant, l'absence de confirmation claire de sources hautement fiables, telles que des médias mainstream ou des sources universitaires, empêche un verdict plus fort.\n\n## Sources principales\nLes sources principales utilisées pour vérifier les affirmations incluent des sites web tels que wallstreetoasis.com, youtube.com, politifact.com, cjr.org, huffpost.com, nationalpost.com, qui fournissent des informations et des détails sur la situation de GST Steel.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent l'absence de confirmation claire de sources hautement fiables pour certaines affirmations, ainsi que la présence de sources de faible fiabilité, ce qui peut affecter la confiance dans les verdicts. De plus, la disponibilité limitée d'informations sur certaines affirmations, telles que la situation des pensions des employés de GST Steel, rend difficile la détermination de l'exactitude de ces affirmations.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Mitt Romney and his partners bought GST Steel.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "Mitt Romney and his partners loaded GST Steel with debt.",
+      "language": "en"
+    },
+    {
+      "id": 3,
+      "text": "Mitt Romney and his partners closed the Kansas City GST Steel plant.",
+      "language": "en"
+    },
+    {
+      "id": 4,
+      "text": "Mitt Romney and his partners made a healthy profit from GST Steel.",
+      "language": "en"
+    },
+    {
+      "id": 5,
+      "text": "Hundreds of GST Steel employees were left out of work after the Kansas City plant closure.",
+      "language": "en"
+    },
+    {
+      "id": 6,
+      "text": "The pensions of hundreds of GST Steel employees were put in jeopardy after the Kansas City plant closure.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Mitt Romney and his partners bought GST Steel.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that Mitt Romney and his partners bought GST Steel is supported by multiple sources, including wallstreetoasis.com and youtube.com, which provide specific details about the acquisition. Although the evidence is not uniformly authoritative, with some sources being of lower reliability, the fact that multiple sources confirm the basic facts of the claim suggests that it is likely true. However, the lack of a clear confirmation from a highly reliable source, such as a mainstream media outlet or an academic_gov source, prevents a stronger verdict.",
+      "sources_used": [
+        "https://www.wallstreetoasis.com/forum/private-equity/did-romney-run-gst-steel-into-bankruptcy",
+        "https://www.youtube.com/watch?v=ZMndjLIQUFw"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "Mitt Romney and his partners loaded GST Steel with debt.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that Mitt Romney and his partners loaded GST Steel with debt is supported by multiple sources, including a fact-checker (Politifact) that does not directly contradict the claim, and other sources (cjr.org, youtube.com, wallstreetoasis.com, wsoctv.com) that provide context and details about the situation. While the evidence is not definitive, the preponderance of information suggests that Romney's involvement with GST Steel was associated with significant debt.",
+      "sources_used": [
+        "https://www.cjr.org/the_audit/reuters_on_romneys_private-equ.php",
+        "https://www.politifact.com/factchecks/2012/may/16/barack-obama/obama-ad-claims-romney-bain-left-misery-wake-gst-s/"
+      ]
+    },
+    {
+      "claim_id": 3,
+      "claim_text": "Mitt Romney and his partners closed the Kansas City GST Steel plant.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that Mitt Romney and his partners closed the Kansas City GST Steel plant is supported by multiple sources, including social media and other types of websites. While there is no direct confirmation from a fact-checker or mainstream media source in the provided evidence, the consistency across various other sources, including YouTube and news outlets like HuffPost and National Post, suggests that the claim is likely true. However, without a confirmation from a highly reliable source, the confidence level is not at its highest.",
+      "sources_used": [
+        "https://www.youtube.com/watch?v=ZMndjLIQUFw",
+        "https://www.huffpost.com/entry/mitt-romney-bain-capital-gst-steel-plant-closure_n_1749296",
+        "https://nationalpost.com/news/romney-company-profited-as-steel-mill-it-owned-closed-government-bailed-out-pension-plan"
+      ]
+    },
+    {
+      "claim_id": 4,
+      "claim_text": "Mitt Romney and his partners made a healthy profit from GST Steel.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.7,
+      "reasoning": "The claim that Mitt Romney and his partners made a healthy profit from GST Steel is supported by several 'other' type sources, including huffpost.com, tampabay.com, and nationalpost.com, which provide information on the closure of the GST Steel plant and the involvement of Romney's company, Bain Capital. Although there are no 'mainstream' or 'fact_checker' sources to confirm this, the consistency across these sources suggests that the claim is likely true. However, the lack of highly reliable sources and the presence of only 'other' type sources reduces the confidence in the verdict.",
+      "sources_used": [
+        "https://www.huffpost.com/entry/mitt-romney-bain-capital-gst-steel-plant-closure_n_1749296",
+        "https://www.tampabay.com/archive/2012/05/16/obama-ad-claims-romney-bain-left-misery-in-wake-of-gst-steel-takeover/",
+        "https://nationalpost.com/news/romney-company-profited-as-steel-mill-it-owned-closed-government-bailed-out-pension-plan"
+      ]
+    },
+    {
+      "claim_id": 5,
+      "claim_text": "Hundreds of GST Steel employees were left out of work after the Kansas City plant closure.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim is supported by a fact-checker source (politifact.com) which provides credible evidence that hundreds of GST Steel employees were left out of work after the Kansas City plant closure. Additionally, other sources (yahoo.com and bizjournals.com) confirm the closure and resulting job losses, although the exact numbers may vary. Social media sources (facebook.com) also mention the closure but are considered low reliability.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2012/may/16/barack-obama/obama-ad-claims-romney-bain-left-misery-wake-gst-s/",
+        "https://www.yahoo.com/news/articles/more-200-workers-laid-off-184408406.html",
+        "https://www.bizjournals.com/kansascity/stories/2001/05/14/story3.html"
+      ]
+    },
+    {
+      "claim_id": 6,
+      "claim_text": "The pensions of hundreds of GST Steel employees were put in jeopardy after the Kansas City plant closure.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim about the pensions of hundreds of GST Steel employees being put in jeopardy after the Kansas City plant closure is not directly supported or contradicted by the provided evidence. While some sources mention layoffs and pension issues, they do not specifically address the situation at GST Steel. The lack of direct evidence from highly reliable sources such as mainstream media or fact-checkers makes it difficult to determine the accuracy of the claim.",
+      "sources_used": [
+        "https://www.youtube.com/watch?v=ZMndjLIQUFw",
+        "https://www.washingtonpost.com/opinions/2026/05/06/unions-campaign-undo-pension-spiking-reforms-bankrupt-new-york/"
+      ]
+    }
+  ],
+  "evidence_count": 30,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.7881393432617188e-05,
+    "extracteur": 0.5314180850982666,
+    "chercheur": 8.592285394668579,
+    "analyste": 114.89015698432922,
+    "rapporteur": 47.21758675575256,
+    "total": 171.23752403259277
+  },
+  "errors": [],
+  "pipeline_success": true
+}

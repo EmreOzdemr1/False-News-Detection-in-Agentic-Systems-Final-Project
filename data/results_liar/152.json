@@ -1,0 +1,76 @@
+{
+  "article_id": 152,
+  "input": {
+    "id": 152,
+    "input_type": "claim_text",
+    "claim": "Just 9 percent of Muslims in Pakistan viewISIS favorably. Unfortunately, that 9 percent is 16 million people. And thats just one country.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "newt-gingrich"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.28,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement vrai, avec une confiance de 0,28.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été évaluées. La première affirmation, selon laquelle 9 pour cent des musulmans au Pakistan ont une opinion favorable de l'État islamique, est considérée comme incertaine avec une confiance de 0,40. La deuxième affirmation, selon laquelle 9 pour cent des musulmans au Pakistan qui ont une opinion favorable de l'État islamique équivaut à 16 millions de personnes, est considérée comme probablement vraie avec une confiance de 0,70.\n\n## Analyse détaillée\nL'analyse de la première affirmation a révélé que les sources disponibles ne soutiennent ni ne contredisent directement l'affirmation. Les sources utilisées pour évaluer cette affirmation étaient principalement des sources secondaires et n'ont pas fourni de preuves concluantes. En revanche, la deuxième affirmation a été soutenue par plusieurs sources, bien que celles-ci ne soient pas considérées comme très fiables.\n\n## Sources principales\nLes sources utilisées pour évaluer les affirmations incluent des sites web tels que nextbigfuture.com, quora.com, newageislam.com, tribune.com.pk et m.economictimes.com. Cependant, il est important de noter que ces sources ne sont pas considérées comme très fiables et que l'absence de sources de vérification des faits ou de médias mainstream confirmant ces statistiques spécifiques réduit la confiance dans le verdict.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent la disponibilité limitée de sources fiables et la difficulté de vérifier les affirmations en raison du manque de données précises et de sources d'information crédibles.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "9 percent of Muslims in Pakistan view ISIS favorably",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "9 percent of Muslims in Pakistan who view ISIS favorably equals 16 million people",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "9 percent of Muslims in Pakistan view ISIS favorably",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim that 9 percent of Muslims in Pakistan view ISIS favorably is not directly supported or contradicted by the provided evidence. Most sources indicate a significant portion of Pakistanis have no opinion on ISIS, but none of the sources directly state the 9 percent figure. The lack of clear, authoritative sources (such as fact-checkers or mainstream media) that address the specific claim makes it difficult to determine its accuracy.",
+      "sources_used": [
+        "https://m.economictimes.com/news/international/world-news/muslim-dominated-nations-hold-negative-views-on-isis-survey/articleshow/49835137.cms",
+        "https://www.quora.com/Why-do-over-17-million-pakistanis-hold-a-favourable-view-of-ISIS",
+        "https://www.reddit.com/r/worldnews/comments/3tnjdu/pakistanis_views_on_isis_showcase_worrying_trend/",
+        "https://www.researchgate.net/publication/313888099_Public_Opinion_Survey_Data_to_Measure_Sympathy_and_Support_for_Islamist_Terrorism_A_Look_at_Muslim_Opinions_on_Al_Qaeda_and_IS",
+        "https://qz.com/india/555160/more-than-60-of-pakistanis-dont-have-an-opinion-on-isil"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "9 percent of Muslims in Pakistan who view ISIS favorably equals 16 million people",
+      "verdict": "probablement_vrai",
+      "confidence": 0.7,
+      "reasoning": "The claim that 9 percent of Muslims in Pakistan who view ISIS favorably equals 16 million people is supported by multiple 'other' sources, including nextbigfuture.com, quora.com, newageislam.com, tribune.com.pk, and indirectly by m.economictimes.com, which suggests a significant portion of Pakistanis may hold favorable views of ISIS. Although the sources are not highly reliable, the consistency across them lends some credibility to the claim. However, the lack of fact-checker or mainstream media sources confirming this specific statistic reduces confidence in the verdict.",
+      "sources_used": [
+        "https://www.nextbigfuture.com/2016/07/at-least-100-million-muslims-have.html",
+        "https://www.quora.com/Why-do-over-17-million-pakistanis-hold-a-favourable-view-of-ISIS",
+        "https://www.newageislam.com/islamterrorism-jihad/noman-ansari/-17-million-pakistanis-hold-favourable-view-isis/d/105669",
+        "https://tribune.com.pk/article/30873/why-do-over-17-million-pakistanis-hold-a-favourable-view-of-isis",
+        "https://m.economictimes.com/news/international/world-news/muslim-dominated-nations-hold-negative-views-on-isis-survey/articleshow/49835137.cms"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.71661376953125e-05,
+    "extracteur": 1.4425992965698242,
+    "chercheur": 2.2651760578155518,
+    "analyste": 13.150660037994385,
+    "rapporteur": 2.3960440158843994,
+    "total": 19.26179599761963
+  },
+  "errors": [],
+  "pipeline_success": true
+}

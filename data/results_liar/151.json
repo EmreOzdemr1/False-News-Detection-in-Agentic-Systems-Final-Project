@@ -1,0 +1,88 @@
+{
+  "article_id": 151,
+  "input": {
+    "id": 151,
+    "input_type": "claim_text",
+    "claim": "Here in California, Donald Trump has given $12,000 to Jerry Brown, Gavin Newsom and Kamala Harris.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "ted-cruz"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.19,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,19. Cela signifie que les affirmations vérifiées ne permettent pas de tirer une conclusion claire sur la véracité de l'article.\n\n## Résumé des affirmations vérifiées\nTrois affirmations ont été vérifiées. L'affirmation selon laquelle Donald Trump a donné 12 000 $ à Jerry Brown est probablement vraie, avec une confiance de 0,80. En revanche, l'affirmation selon laquelle Donald Trump a donné 12 000 $ à Kamala Harris est probablement fausse, avec une confiance de 0,70. L'affirmation selon laquelle Donald Trump a donné 12 000 $ à Gavin Newsom est incertaine, avec une confiance de 0,20.\n\n## Analyse détaillée\nL'affirmation vraie est étayée par une source de vérification des faits (politifact.com), qui fournit des preuves solides. Les autres sources ne contredisent pas cette affirmation, mais ne la confirment pas non plus. Les affirmations incertaines ou fausses sont dues au manque de preuves ou à des preuves contradictoires.\n\n## Sources principales\nLes sources utilisées pour la vérification des affirmations incluent des sites web de vérification des faits, des articles de presse et des réseaux sociaux. Les sources les plus fiables sont les sites web de vérification des faits, tels que politifact.com.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le manque de preuves pour certaines affirmations. Les sources utilisées ne fournissent pas toujours des informations suffisantes pour tirer une conclusion claire. De plus, la confiance dans les verdicts est parfois faible, ce qui signifie que les résultats doivent être interprétés avec prudence.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Donald Trump gave $12,000 to Jerry Brown.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "Donald Trump gave $12,000 to Gavin Newsom.",
+      "language": "en"
+    },
+    {
+      "id": 3,
+      "text": "Donald Trump gave $12,000 to Kamala Harris.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Donald Trump gave $12,000 to Jerry Brown.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that Donald Trump gave $12,000 to Jerry Brown is supported by a fact-checker source (politifact.com), which provides strong evidence for the claim. Although the other sources do not directly confirm the claim, they do not contradict it either. The fact-checker source is authoritative and outweighs the lack of confirmation from other sources.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2016/may/03/ted-cruz/yep-donald-trump-gave-12k-jerry-brown-gavin-newsom/"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "Donald Trump gave $12,000 to Gavin Newsom.",
+      "verdict": "incertain",
+      "confidence": 0.2,
+      "reasoning": "The claim that Donald Trump gave $12,000 to Gavin Newsom is not supported or contradicted by any of the provided evidence pieces. All the sources are either about Donald Trump's biography, presidency, or general information, and none of them mention any donation to Gavin Newsom. Therefore, the evidence is insufficient to make a conclusion.",
+      "sources_used": [
+        "https://www.whitehouse.gov/administration/donald-j-trump/",
+        "https://www.whitehousehistory.org/bios/donald-j-trump",
+        "https://en.wikipedia.org/wiki/Donald_Trump",
+        "https://www.instagram.com/realdonaldtrump/?hl=en",
+        "https://trumpwhitehouse.archives.gov/people/donald-j-trump/"
+      ]
+    },
+    {
+      "claim_id": 3,
+      "claim_text": "Donald Trump gave $12,000 to Kamala Harris.",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that Donald Trump gave $12,000 to Kamala Harris is contradicted by multiple 'other' sources which report that Trump donated thousands of dollars, but not $12,000 specifically. Sources such as people.com and knoe.com provide evidence of donations, but the amounts mentioned are lower than $12,000. The only mention of a similar amount is from a social media post, which is a low-reliability source. Therefore, the claim is likely false due to the lack of credible evidence supporting the exact amount of $12,000.",
+      "sources_used": [
+        "https://people.com/donald-trump-donated-kamala-harris-attorney-general-campaign-8681273",
+        "https://www.knoe.com/2024/07/22/trump-previously-donated-thousands-harris-attorney-general-campaign-records-show/"
+      ]
+    }
+  ],
+  "evidence_count": 15,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 2.288818359375e-05,
+    "extracteur": 0.43157410621643066,
+    "chercheur": 5.110687971115112,
+    "analyste": 56.83869385719299,
+    "rapporteur": 46.898427963256836,
+    "total": 109.28599786758423
+  },
+  "errors": [],
+  "pipeline_success": true
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": 127,
+  "input": {
+    "id": 127,
+    "input_type": "claim_text",
+    "claim": "Seth Magaziner plans to spend billions more of your money.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "ernest-almonte"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,80.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée, à savoir que Seth Magaziner prévoit de dépenser des milliards de dollars de plus de l'argent des contribuables. Cette affirmation a été jugée probablement fausse avec une confiance de 0,80.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé que les sources factuelles, notamment PolitiFact R.I., contredisent cette affirmation et la qualifient de fausse. Les autres sources, notamment les médias sociaux, ne soutiennent pas l'affirmation de dépenser des « milliards » et sont considérées comme moins fiables. Une source académique et gouvernementale mentionne l'adoption d'une législation avec un financement de 289 millions de dollars, ce qui ne correspond pas à des « milliards ».\n\n## Sources principales\nLes sources utilisées pour cette analyse incluent des sources factuelles telles que PolitiFact R.I. et des sources académiques et gouvernementales.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent le nombre limité de sources disponibles et la possibilité que certaines informations ne soient pas accessibles ou à jour.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Seth Magaziner plans to spend billions more of your money.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Seth Magaziner plans to spend billions more of your money.",
+      "verdict": "probablement_faux",
+      "confidence": 0.8,
+      "reasoning": "The claim that Seth Magaziner plans to spend billions more of your money is contradicted by a fact-checking source (PolitiFact R.I.) which rules a similar claim as False. Although some social media posts and other sources mention spending, they do not support the claim of spending 'billions' and are of lower reliability. An academic_gov source mentions passage of legislation with $289 million in funding, which does not equate to 'billions'.",
+      "sources_used": [
+        "https://www.providencejournal.com/story/news/politics/2014/10/29/20141029-politifact-r-i-rules-almonte-claim-that-magaziner-wants-to-spend-billions-false-ece/35217947007/",
+        "https://magaziner.house.gov/media/in-the-news?page=6"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.1920928955078125e-05,
+    "extracteur": 0.22635102272033691,
+    "chercheur": 1.9737298488616943,
+    "analyste": 7.5496251583099365,
+    "rapporteur": 37.375699281692505,
+    "total": 47.13106322288513
+  },
+  "errors": [],
+  "pipeline_success": true
+}

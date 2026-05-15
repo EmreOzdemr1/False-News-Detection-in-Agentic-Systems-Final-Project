@@ -1,0 +1,54 @@
+{
+  "article_id": 160,
+  "input": {
+    "id": 160,
+    "input_type": "claim_text",
+    "claim": "Virginias educational level among whites is higher than Georgias.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "larry-sabato"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.7,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement vrai, avec une confiance de 0,70.\n\n## Résumé des affirmations vérifiées\nUn total de 1 affirmation a été évaluée. L'affirmation selon laquelle le niveau d'éducation des blancs en Virginie est plus élevé que celui de la Géorgie a été jugée probablement vraie, avec une confiance de 0,70.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé que certaines preuves crédibles soutiennent la comparaison entre les niveaux d'éducation en Virginie et en Géorgie. Les sources utilisées, notamment Wikipedia et politifact.com, fournissent des informations qui peuvent être utilisées pour comparer les deux États. Cependant, les sources sociales, telles que reddit.com et facebook.com, ne sont pas fiables pour confirmer l'affirmation.\n\n## Sources principales\nLes sources principales utilisées pour l'analyse sont :\n- Wikipedia\n- politifact.com\n\n## Limites de l'analyse\nLes limites de l'analyse incluent le manque d'informations directes comparant les niveaux d'éducation en Virginie et en Géorgie, ainsi que la fiabilité limitée des sources sociales. Il est donc nécessaire de collecter plus d'informations pour confirmer l'affirmation avec certitude.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Virginia's educational level among whites is higher than Georgia's.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Virginia's educational level among whites is higher than Georgia's.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.7,
+      "reasoning": "The claim that Virginia's educational level among whites is higher than Georgia's is supported by some credible evidence. Wikipedia, an academic_gov source, provides a list of U.S. states and territories by educational attainment, which can be used to compare the two states. Although the provided snippet does not directly compare Virginia and Georgia, it suggests that such a comparison can be made using the list. Additionally, the fact_checker source, politifact.com, discusses the differences in education levels between Virginia and Georgia, but does not provide a clear verdict. Social media sources, such as reddit.com and facebook.com, are not reliable for confirming the claim. Therefore, based on the available evidence, it is probable that the claim is true, but more information is needed to confirm it.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2012/oct/22/larry-sabato/georgia-virginias-education-levels-under-microscop/",
+        "https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_educational_attainment"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.0967254638671875e-05,
+    "extracteur": 0.2519228458404541,
+    "chercheur": 1.4027090072631836,
+    "analyste": 43.72264504432678,
+    "rapporteur": 1.0291080474853516,
+    "total": 46.41178798675537
+  },
+  "errors": [],
+  "pipeline_success": true
+}

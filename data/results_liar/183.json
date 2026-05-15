@@ -1,0 +1,55 @@
+{
+  "article_id": 183,
+  "input": {
+    "id": 183,
+    "input_type": "claim_text",
+    "claim": "This week the House of Representatives voted to remove the word lunatic from federal law.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "allen-west"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,90. Cela signifie que, sur la base des informations vérifiées, l'article est considéré comme étant globalement exact.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans cet article. L'affirmation selon laquelle la Chambre des représentants a voté pour supprimer le mot 'lunatic' de la loi fédérale cette semaine a été vérifiée et considérée comme vraie avec une confiance de 0,90.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé que plusieurs sources fiables, notamment les médias mainstream (BBC) et d'autres sources réputées (Politico), confirment que la Chambre des représentants a voté pour supprimer le mot 'lunatic' de la loi fédérale. De plus, le site de vérification des faits Politifact confirme également cette affirmation, en citant la déclaration pertinente du représentant américain Allen West. La cohérence entre ces sources renforce la confiance dans le verdict.\n\n## Sources principales\nLes sources utilisées pour cette analyse incluent la BBC, Politico et Politifact, totalisant 3 sources.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité d'affirmations et de sources. Cependant, la confiance élevée dans le verdict global suggère que les informations vérifiées sont fiables et cohérentes.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The House of Representatives voted to remove the word 'lunatic' from federal law this week.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The House of Representatives voted to remove the word 'lunatic' from federal law this week.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim is supported by multiple sources, including mainstream media (BBC) and other reliable outlets (Politico), which confirm that the House of Representatives voted to remove the word 'lunatic' from federal law. Fact-checker Politifact also verifies the claim, quoting the relevant statement from U.S. Rep. Allen West. The consistency across these sources strengthens the confidence in the verdict.",
+      "sources_used": [
+        "https://www.bbc.com/news/world-us-canada-20628988",
+        "https://www.politico.com/story/2012/12/congress-votes-to-remove-word-lunatic-from-law-084641",
+        "https://www.politifact.com/factchecks/2012/dec/17/allen-west/allen-west-said-house-voted-remove-word-lunatic-fe/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.4066696166992188e-05,
+    "extracteur": 0.26400017738342285,
+    "chercheur": 1.484833002090454,
+    "analyste": 25.39722990989685,
+    "rapporteur": 20.04292106628418,
+    "total": 47.19447565078735
+  },
+  "errors": [],
+  "pipeline_success": true
+}

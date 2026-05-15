@@ -1,0 +1,902 @@
+[
+  {
+    "id": 102,
+    "input_type": "claim_text",
+    "claim": "I'm probably one of the four or five best-known Americans in the world.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "rudy-giuliani"
+  },
+  {
+    "id": 166,
+    "input_type": "claim_text",
+    "claim": "The Arizona State Board of Educations failure to report teachers whose certifications have been revoked or suspended ... resulted in the death of a student.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "diane-douglas"
+  },
+  {
+    "id": 112,
+    "input_type": "claim_text",
+    "claim": "When Jim Doyle was governor and Mary Burke was commerce secretary, Wisconsin saw billions in middle-class tax hikes on nursing home beds, gas, phones and garbage.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "scott-walker"
+  },
+  {
+    "id": 161,
+    "input_type": "claim_text",
+    "claim": "Some politicians want to put new taxes on a lot of groceries.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "americans-against-food-taxes"
+  },
+  {
+    "id": 195,
+    "input_type": "claim_text",
+    "claim": "In the past two years in Congress, Ive written more bills, passed more amendments on the floor of the House and enacted more of my bills into law than any other member of the House.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "alan-grayson"
+  },
+  {
+    "id": 136,
+    "input_type": "claim_text",
+    "claim": "Bill White ...offered sanctuary to illegal immigrants.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "cathie-adams"
+  },
+  {
+    "id": 122,
+    "input_type": "claim_text",
+    "claim": "The Employment Non-Discrimination Act discriminates against Christian daycare, Christian parents, Christian business owners, and the rights of religious freedom.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "traditional-values-coalition"
+  },
+  {
+    "id": 169,
+    "input_type": "claim_text",
+    "claim": "If we had the same staffing ratio (of officers to residents) as Seattle, wed have 300 more officers in our department.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "michael-reese"
+  },
+  {
+    "id": 153,
+    "input_type": "claim_text",
+    "claim": "Two-thirds of the top-rated hospitals in Florida were our hospitals.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "rick-scott"
+  },
+  {
+    "id": 113,
+    "input_type": "claim_text",
+    "claim": "Any legislative action that is taken now could very well be rendered completely null and void by the decision of the Supreme Court expected this June.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "thomas-tobin"
+  },
+  {
+    "id": 101,
+    "input_type": "claim_text",
+    "claim": "Says Republican candidates in key Wisconsin Assembly races side with those who want to privatize Social Security -- and risk our retirements on Wall Street.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "greater-wisconsin-political-fund"
+  },
+  {
+    "id": 115,
+    "input_type": "claim_text",
+    "claim": "Were the worst state in the country at moving people from welfare to work.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "catherine-hanaway"
+  },
+  {
+    "id": 139,
+    "input_type": "claim_text",
+    "claim": "Birthers have obtained a copy of Obamas Kenyan birth certificate.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "orly-taitz"
+  },
+  {
+    "id": 152,
+    "input_type": "claim_text",
+    "claim": "Just 9 percent of Muslims in Pakistan viewISIS favorably. Unfortunately, that 9 percent is 16 million people. And thats just one country.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "newt-gingrich"
+  },
+  {
+    "id": 125,
+    "input_type": "claim_text",
+    "claim": "If you make more than $250,000 a year you only really take home about $125,000.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "steve-doocy"
+  },
+  {
+    "id": 144,
+    "input_type": "claim_text",
+    "claim": "The White House had a live video feed of the Benghazi attacks as they occurred.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "david-dewhurst"
+  },
+  {
+    "id": 123,
+    "input_type": "claim_text",
+    "claim": "Says union bosses bused protesters to aCentral Florida education protest.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "florida-chamber-commerce"
+  },
+  {
+    "id": 142,
+    "input_type": "claim_text",
+    "claim": "The fiscal cliff agreement was the largest tax increase in history.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "paul-ryan"
+  },
+  {
+    "id": 105,
+    "input_type": "claim_text",
+    "claim": "We will be the first party to elect a bald guy to governor.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "john-thrasher"
+  },
+  {
+    "id": 176,
+    "input_type": "claim_text",
+    "claim": "When McCain was questioned about hiring lobbyists to his campaign staff, \"his top lobbyist actually had the nerve to say, 'The American people won't care about this.' \"",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "barack-obama"
+  },
+  {
+    "id": 155,
+    "input_type": "claim_text",
+    "claim": "My son had to resign his job because of federal regulations that Washington has put on us.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "anita-perry"
+  },
+  {
+    "id": 164,
+    "input_type": "claim_text",
+    "claim": "Says Texas ranks 49th nationally in what we are doing to support our per-pupil investment in education in the state.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "wendy-davis"
+  },
+  {
+    "id": 119,
+    "input_type": "claim_text",
+    "claim": "Dubious taxpayer-funded stimulus spending -- Part II.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "ocean-state-policy-research-institute"
+  },
+  {
+    "id": 130,
+    "input_type": "claim_text",
+    "claim": "Phoenix, Arizona, is the No. 2 kidnapping capital of the world.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "john-mccain"
+  },
+  {
+    "id": 126,
+    "input_type": "claim_text",
+    "claim": "The Jewish holiday Purim is \"their version of Halloween here.\"",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "john-mccain"
+  },
+  {
+    "id": 162,
+    "input_type": "claim_text",
+    "claim": "Says Obama adviser David Plouffe took large piles of cash from a joint venture partner of a company owned by Irans Revolutionary Guard.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "secure-america-now"
+  },
+  {
+    "id": 120,
+    "input_type": "claim_text",
+    "claim": "ISIS camp a few miles from Texas, Mexican authorities confirm.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "judicial-watch"
+  },
+  {
+    "id": 137,
+    "input_type": "claim_text",
+    "claim": "Says Josh Mandel bet against Ohio families",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "workers-voice"
+  },
+  {
+    "id": 103,
+    "input_type": "claim_text",
+    "claim": "Economic inequality in Multnomah County has a face -- and a name. It has 90,000 faces and names -- the number of county residents who are still unemployed, or underemployed, in the wake of the 2008 Wall Street crash.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "jim-francesconi"
+  },
+  {
+    "id": 148,
+    "input_type": "claim_text",
+    "claim": "There were $2 billion in earmarks in fiscal year 2012.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "karl-king"
+  },
+  {
+    "id": 159,
+    "input_type": "claim_text",
+    "claim": "Hobby Lobby provided this (birth control) coverage before they decided to drop it to file suit.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "sally-kohn"
+  },
+  {
+    "id": 167,
+    "input_type": "claim_text",
+    "claim": "While the smoking rate nationally has fallen, more than 18 percent of Georgians still light up.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "atlanta-mayor-kasim-reeds-office"
+  },
+  {
+    "id": 132,
+    "input_type": "claim_text",
+    "claim": "Lindsay Parkhurst wants to take away programs like Social Security and Medicare that seniors have earned throughout their lifetimes.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "katherine-cloonen"
+  },
+  {
+    "id": 149,
+    "input_type": "claim_text",
+    "claim": "The majority of the people that are coming to Arizona and trespassing are now becoming drug mules.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "jan-brewer"
+  },
+  {
+    "id": 147,
+    "input_type": "claim_text",
+    "claim": "Says Many people Ive talked to are angry that because of City Hall inaction we may have to spend a needless $500 million to cover and treat our pure drinking water.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "eileen-brady"
+  },
+  {
+    "id": 175,
+    "input_type": "claim_text",
+    "claim": "Over the last 40 years, this countrys prison population has grown by 500 percent.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "kamala-harris"
+  },
+  {
+    "id": 160,
+    "input_type": "claim_text",
+    "claim": "Virginias educational level among whites is higher than Georgias.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "larry-sabato"
+  },
+  {
+    "id": 157,
+    "input_type": "claim_text",
+    "claim": "During the Bush administration, you actually had a prominent liberal write a book about how Bush was preparing for a fascist takeover of this country.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "rich-lowry"
+  },
+  {
+    "id": 179,
+    "input_type": "claim_text",
+    "claim": "Says Rick Scott gave a deposition in which he invoked the Fifth Amendment 75 times about his dealings as head of Columbia/HCA hospital chain",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "florida-democratic-party"
+  },
+  {
+    "id": 145,
+    "input_type": "claim_text",
+    "claim": "If they made no changes whatsoever, the [state employees pension] plan still had enough money to go forward for approximately the next 16 years.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "philip-keefe"
+  },
+  {
+    "id": 121,
+    "input_type": "claim_text",
+    "claim": "By allowing brewpubs to sell beer, Georgia could become like Mexico with only a couple of manufacturers controlling all aspects of market.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "martin-smith"
+  },
+  {
+    "id": 194,
+    "input_type": "claim_text",
+    "claim": "When a Gallup poll asked about presidential candidate characteristics, When they get to the question on, Would you vote for a socialist, it is even less popular than voting for atheists.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "jennifer-granholm"
+  },
+  {
+    "id": 174,
+    "input_type": "claim_text",
+    "claim": "Says Russ Feingolds campaign is powered by small-dollar contributions like ours.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "bernie-s"
+  },
+  {
+    "id": 198,
+    "input_type": "claim_text",
+    "claim": "Says Dick Cheney supported gay marriage soonerthan Hillary Clinton.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "alternativepac"
+  },
+  {
+    "id": 170,
+    "input_type": "claim_text",
+    "claim": "Says Barack Obama has played nearly 100 rounds of golf as president.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "rick-perry"
+  },
+  {
+    "id": 193,
+    "input_type": "claim_text",
+    "claim": "When he was asked a few years ago whether he could see himself lifting the cap on the payroll tax, (McCain) said, 'I could.' But today he's attacking me for holding the very same position.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "barack-obama"
+  },
+  {
+    "id": 180,
+    "input_type": "claim_text",
+    "claim": "Under economic sanctions, now Iran is suffering 30 percent inflation, 20 percent unemployment.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "robert-reich"
+  },
+  {
+    "id": 100,
+    "input_type": "claim_text",
+    "claim": "The new health care law will force seniors into Barack Obamas government-run health care program.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "dan-coats"
+  },
+  {
+    "id": 135,
+    "input_type": "claim_text",
+    "claim": "[If] you apply for a job, the chances are 1 in 7 that you are going to be denied that job unfairly if everybody is forced to use E-Verify.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "thomas-sgouros-jr"
+  },
+  {
+    "id": 116,
+    "input_type": "claim_text",
+    "claim": "If you give guns to gangs, you can get out of jail free, if (Californias Proposition 57) passes. If you do a drive-by shooting, you can get out of jail free, if Proposition 57 passes. If you discharge guns on a school yard, you can get out of jail free.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "loretta-sanchez"
+  },
+  {
+    "id": 173,
+    "input_type": "claim_text",
+    "claim": "Says 31 percent of Texas physicians accept all new Medicaid patients, down from 67 percent in 2000.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "texas-medical-association"
+  },
+  {
+    "id": 192,
+    "input_type": "claim_text",
+    "claim": "In 2011, NJ economy ranked 47th--at the bottom with Alabama, Mississippi Wyoming. Under Christie, NJ is falling behind.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "lou-greenwald"
+  },
+  {
+    "id": 156,
+    "input_type": "claim_text",
+    "claim": "An effort to repeal voting-reform legislation would be the first time in Ohio history where a bill has been passed to stop a referendum.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "eric-kearney"
+  },
+  {
+    "id": 185,
+    "input_type": "claim_text",
+    "claim": "Women make 77 cents for every dollar a man earns.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "barack-obama"
+  },
+  {
+    "id": 124,
+    "input_type": "claim_text",
+    "claim": "When Mitt Romney chose Paul Ryan as his vice-presidential running mate, that was the end of Romneys chances to win.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "donald-trump"
+  },
+  {
+    "id": 191,
+    "input_type": "claim_text",
+    "claim": "Theres 21 congressmen and senators that have been convicted of felonies that still get their retirement, even in jail. They dont have to wait until theyre 65.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "jesse-ventura"
+  },
+  {
+    "id": 138,
+    "input_type": "claim_text",
+    "claim": "Says Wisconsin Gov. Scott Walker eliminated cancer screenings for uninsured women and offered no alternatives.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "gwen-moore"
+  },
+  {
+    "id": 183,
+    "input_type": "claim_text",
+    "claim": "This week the House of Representatives voted to remove the word lunatic from federal law.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "allen-west"
+  },
+  {
+    "id": 143,
+    "input_type": "claim_text",
+    "claim": "Says Donald Trump is going to go out and carpet bomb the Middle East.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "joe-biden"
+  },
+  {
+    "id": 199,
+    "input_type": "claim_text",
+    "claim": "SaysBernie Sanders has reversed his position on immunity for gun manufacturers and sellers.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "hillary-clinton"
+  },
+  {
+    "id": 110,
+    "input_type": "claim_text",
+    "claim": "Ken Block supports Obamacare.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "allan-fung"
+  },
+  {
+    "id": 184,
+    "input_type": "claim_text",
+    "claim": "47 - New provisions ObamaCare charges the IRS with implementing, according to the Government Accountability Office.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "dave-joyce"
+  },
+  {
+    "id": 109,
+    "input_type": "claim_text",
+    "claim": "Congressman Scott DesJarlais is spending his one year anniversary on vacation -- only working 6 days in all of January.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "democratic-congressional-campaign-committee"
+  },
+  {
+    "id": 114,
+    "input_type": "claim_text",
+    "claim": "When President, then candidate, Obama was asked to disclose some of his donors because there was suspicion of their being the foreign source of money into his campaign, they refused to do it.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "michael-steele"
+  },
+  {
+    "id": 106,
+    "input_type": "claim_text",
+    "claim": "A bill to advance the Keystone XL Pipeline is an earmark under House rules.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "alan-grayson"
+  },
+  {
+    "id": 111,
+    "input_type": "claim_text",
+    "claim": "On mandating health care coverage.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "barack-obama"
+  },
+  {
+    "id": 182,
+    "input_type": "claim_text",
+    "claim": "In the mid 1990s, in our state, (Florida was) No. 1 in violent crime in America. ... The only concern I had was for the citizens of Florida, who were subjected to a violent crime every three minutes and 45 seconds.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "charlie-crist"
+  },
+  {
+    "id": 165,
+    "input_type": "claim_text",
+    "claim": "Salaries for Virginias teachers are below the national average.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "kitty-boitnott"
+  },
+  {
+    "id": 177,
+    "input_type": "claim_text",
+    "claim": "McCain lobbied for (a) $10-million pork project honoring conservative justice.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "barack-obama"
+  },
+  {
+    "id": 196,
+    "input_type": "claim_text",
+    "claim": "Up to 45 percent of illegal immigrants are not people that physically crossed the southern border or northern border. They are visa overstayers.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "julian-castro"
+  },
+  {
+    "id": 146,
+    "input_type": "claim_text",
+    "claim": "Jim Renacci voted repeatedly to end Medicare.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "betty-sutton"
+  },
+  {
+    "id": 189,
+    "input_type": "claim_text",
+    "claim": "We are one of only two states to have eight consecutive months of declining unemployment. Twenty-one states had increased unemployment last month. Ours went down.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "ted-strickland"
+  },
+  {
+    "id": 154,
+    "input_type": "claim_text",
+    "claim": "Says Milken Institute rated San Antonio as nations top-performing local economy.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "julian-castro"
+  },
+  {
+    "id": 178,
+    "input_type": "claim_text",
+    "claim": "Almost every poll has shown that Sanders vs. Trump does a lot better than Clinton vs. Trump and, thats true nationally.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "bernie-s"
+  },
+  {
+    "id": 168,
+    "input_type": "claim_text",
+    "claim": "After they bought GST Steel, Mitt Romney and his partners loaded it with debt, closed the Kansas City plant and walked away with a healthy profit, leaving hundreds of employees out of work with their pensions in jeopardy.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "barack-obama"
+  },
+  {
+    "id": 197,
+    "input_type": "claim_text",
+    "claim": "On using Gov. Scott Walkers collective-bargaining limits to help balance the city of Milwaukee budget",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "tom-barrett"
+  },
+  {
+    "id": 131,
+    "input_type": "claim_text",
+    "claim": "Says Democrats cut $35 million from the state budget for Information Technology improvements.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "chris-christie"
+  },
+  {
+    "id": 117,
+    "input_type": "claim_text",
+    "claim": "If Congress fails to act, the Obama administration intends to give away control of the internet to an international body akin to the United Nations.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "ted-cruz"
+  },
+  {
+    "id": 133,
+    "input_type": "claim_text",
+    "claim": "Says Attorney General Eric Holder recently revealed this idea to have government have gun owners wear special bracelets that would identify you as a gun owner.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "sarah-palin"
+  },
+  {
+    "id": 118,
+    "input_type": "claim_text",
+    "claim": "Obamacare is one big fat VA system.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "kimberly-guilfoyle"
+  },
+  {
+    "id": 158,
+    "input_type": "claim_text",
+    "claim": "Three out of the 18 benchmarks of the (GAO) have been fulfilled. Even among Republican math, that is a failing grade.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "bill-richardson"
+  },
+  {
+    "id": 150,
+    "input_type": "claim_text",
+    "claim": "Says Mitt Romney refused to say whether hed sign the Lilly Ledbetter bill.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "barack-obama"
+  },
+  {
+    "id": 163,
+    "input_type": "claim_text",
+    "claim": "Says 18 states and the District of Columbia have voted Democratic in six consecutive presidential elections.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "george-will"
+  },
+  {
+    "id": 186,
+    "input_type": "claim_text",
+    "claim": "When you have 8,000 veterans a year committing suicide, then you have a serious problem.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "johnny-isakson"
+  },
+  {
+    "id": 190,
+    "input_type": "claim_text",
+    "claim": "A new presidential helicopter is now going to cost as much as Air Force One.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "john-mccain"
+  },
+  {
+    "id": 172,
+    "input_type": "claim_text",
+    "claim": "The United States death rate is two-and-a-half times higher for those who do not have a high school education.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "regina-benjamin"
+  },
+  {
+    "id": 127,
+    "input_type": "claim_text",
+    "claim": "Seth Magaziner plans to spend billions more of your money.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "ernest-almonte"
+  },
+  {
+    "id": 108,
+    "input_type": "claim_text",
+    "claim": "Small businesses (are) going out of business in record numbers.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "ted-cruz"
+  },
+  {
+    "id": 134,
+    "input_type": "claim_text",
+    "claim": "U.S. Reps. Hank Johnson, John Lewis and other members of the Congressional Progressive Caucus are socialists who are openly serving in the U.S. Congress.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "sovereign-citizens-united"
+  },
+  {
+    "id": 151,
+    "input_type": "claim_text",
+    "claim": "Here in California, Donald Trump has given $12,000 to Jerry Brown, Gavin Newsom and Kamala Harris.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "ted-cruz"
+  },
+  {
+    "id": 140,
+    "input_type": "claim_text",
+    "claim": "The reality is that we have roughly 15,000 undocumented immigrants living in the state...",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "jorge-elorza"
+  },
+  {
+    "id": 104,
+    "input_type": "claim_text",
+    "claim": "Says Dow Chemical decided to build a plant in Saudi Arabia rather than Oklahoma due to the impact of environmental regulations on the supply of natural gas.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "mitt-romney"
+  },
+  {
+    "id": 129,
+    "input_type": "claim_text",
+    "claim": "Not only is there no scientific evidence that CO2 is a pollutant, higher CO2 concentrations actually help ecosystems support more plant and animal life.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "plantsneedco2org"
+  },
+  {
+    "id": 107,
+    "input_type": "claim_text",
+    "claim": "Says in regard to providing more tax cuts for the rich, Bill Pascrell said, Republicans had great ideas. I liked some of their ideas.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "steve-rothman"
+  },
+  {
+    "id": 141,
+    "input_type": "claim_text",
+    "claim": "Says Houston National Cemetery is preventing Christian prayers from being said at military funerals.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "america"
+  },
+  {
+    "id": 187,
+    "input_type": "claim_text",
+    "claim": "If the government shuts down, all military personnel will continue to serve and accrue pay but will not actually be paid until appropriations are available.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "cw-bill-young"
+  },
+  {
+    "id": 128,
+    "input_type": "claim_text",
+    "claim": "A bill to save teacher jobs is completely paid for by closing corporate tax loopholes.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "zack-space"
+  },
+  {
+    "id": 171,
+    "input_type": "claim_text",
+    "claim": "Rick Scott tried to slash school funding by $3.3 billion.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "charlie-crist"
+  },
+  {
+    "id": 188,
+    "input_type": "claim_text",
+    "claim": "According to Pew Research, 99 percent of the people in Afghanistan support oppressive Sharia law.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "donald-trump"
+  },
+  {
+    "id": 181,
+    "input_type": "claim_text",
+    "claim": "Under Ted Cruzs tax plan, businesses will now have to pay 16 percent on the money they make. They will also have to pay 16 percent on the money they pay their employees.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "marco-rubio"
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "article_id": 191,
+  "input": {
+    "id": 191,
+    "input_type": "claim_text",
+    "claim": "Theres 21 congressmen and senators that have been convicted of felonies that still get their retirement, even in jail. They dont have to wait until theyre 65.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "jesse-ventura"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.38,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,38. Cela signifie que les affirmations vérifiées ne permettent pas de conclure avec certitude à la véracité de l'article.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été vérifiées. La première, selon laquelle 21 congressmen et sénateurs condamnés pour des crimes graves continuent de recevoir leurs prestations de retraite même en prison, est probablement fausse, avec une confiance de 0,70. La deuxième affirmation, selon laquelle les congressmen et sénateurs condamnés pour des crimes graves n'ont pas à attendre 65 ans pour recevoir leurs prestations de retraite, est probablement vraie, avec une confiance de 0,80.\n\n## Analyse détaillée\nL'analyse de la première affirmation a révélé que les sources mainstream et d'autres sources indiquent que les législateurs condamnés pour certains crimes peuvent être privés de leurs pensions. La deuxième affirmation est étayée par plusieurs sources, y compris des sites web spécialisés dans les questions de retraite et des médias en ligne, qui discutent de projets de loi visant à priver les législateurs condamnés de leurs pensions.\n\n## Sources principales\nLes sources utilisées pour cette analyse incluent des sites web de vérification des faits, des médias en ligne et des sites web spécialisés dans les questions de retraite.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le manque de sources autorisées et de médias mainstream fiables pour étayer certaines des affirmations. Cela a entraîné une confiance limitée dans les verdicts, en particulier pour la deuxième affirmation.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "There are 21 congressmen and senators that have been convicted of felonies and still receive their retirement benefits, even while in jail.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "Congressmen and senators convicted of felonies do not have to wait until they are 65 to receive their retirement benefits.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "There are 21 congressmen and senators that have been convicted of felonies and still receive their retirement benefits, even while in jail.",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that 21 congressmen and senators have been convicted of felonies and still receive their retirement benefits, even while in jail, is contradicted by evidence from mainstream and other sources indicating that lawmakers convicted of certain crimes can be stripped of their pensions. While a fact-checker source (politifact.com) is cited in support of the claim, its snippet actually appears to be quoting someone else's statement rather than verifying it, and other sources (timesargus.com, ntu.org, cbsnews.com, federalnewsnetwork.com) suggest that there are mechanisms in place to forfeit pensions for convicted lawmakers.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2012/oct/25/jesse-ventura/jesse-ventura-says-convicted-congressmen-senators-/",
+        "https://www.timesargus.com/news/congressmen-convicted-of-felonies-to-lose-pensions/article_4d67bb1d-4c3f-598c-a087-56ce9e5570f8.html",
+        "https://www.ntu.org/foundation/detail/congress-moves-to-halt-pensions-for-congressional-convicts",
+        "https://www.cbsnews.com/news/pensions-follow-ex-lawmakers-to-prison/"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "Congressmen and senators convicted of felonies do not have to wait until they are 65 to receive their retirement benefits.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that Congressmen and senators convicted of felonies do not have to wait until they are 65 to receive their retirement benefits is supported by multiple 'other' sources, including ntu.org, fedsmith.com, federalnewsnetwork.com, quiverquant.com, and foxnews.com. These sources discuss various bills and proposals aimed at stripping pensions from lawmakers convicted of certain crimes, implying that current laws may not require them to wait until 65 to receive benefits. However, the lack of authoritative fact-checker sources or highly reliable mainstream media sources means the confidence level is not higher.",
+      "sources_used": [
+        "https://www.ntu.org/foundation/detail/congress-moves-to-halt-pensions-for-congressional-convicts",
+        "https://www.fedsmith.com/2026/05/05/senators-push-to-end-federal-pensions-for-sex-offenders/",
+        "https://federalnewsnetwork.com/congress/2026/05/congress-already-strips-pensions-for-some-crimes-a-new-bill-would-expand-the-list/",
+        "https://www.quiverquant.com/bills/119/s-4343",
+        "https://www.foxnews.com/politics/sex-crimes-could-cost-lawmakers-taxpayer-funded-pensions-under-hawleys-new-proposal"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.9073486328125e-05,
+    "extracteur": 28.279969930648804,
+    "chercheur": 4.093597888946533,
+    "analyste": 14.743201971054077,
+    "rapporteur": 61.340415954589844,
+    "total": 108.4631769657135
+  },
+  "errors": [],
+  "pipeline_success": true
+}

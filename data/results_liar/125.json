@@ -1,0 +1,54 @@
+{
+  "article_id": 125,
+  "input": {
+    "id": 125,
+    "input_type": "claim_text",
+    "claim": "If you make more than $250,000 a year you only really take home about $125,000.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "steve-doocy"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.7,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,70.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée, à savoir que les personnes qui gagnent plus de 250 000 $ par an rapportent environ 125 000 $. Cette affirmation a été jugée probablement fausse avec une confiance de 0,70.\n\n## Analyse détaillée\nL'analyse détaillée de l'affirmation a révélé que les sources fiables, telles que les vérificateurs de faits et des sites web comme smartasset.com, indiquent que le salaire net réel pourrait être inférieur, autour de 106 768 $, en raison d'un taux d'imposition de 36,4 %. Les publications sur les réseaux sociaux ne sont pas fiables pour confirmer cette affirmation.\n\n## Sources principales\nLes sources principales utilisées pour l'analyse comprennent des vérificateurs de faits et des sites web spécialisés dans les finances, tels que smartasset.com.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent le fait que seules deux sources ont été utilisées pour vérifier l'affirmation, et que les taux d'imposition et les salaires nets peuvent varier en fonction de facteurs tels que l'emplacement et la situation personnelle.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "People who make more than $250,000 a year take home about $125,000.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "People who make more than $250,000 a year take home about $125,000.",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that people who make more than $250,000 a year take home about $125,000 is contradicted by a fact_checker source, which is authoritative. Although some other sources suggest varying take-home pay, the fact checker's information and other reliable sources like smartasset.com indicate that the actual take-home pay could be lower, around $106,768, due to a 36.4% tax rate. Social media posts are not reliable for confirming this claim.",
+      "sources_used": [
+        "https://www.factcheck.org/2008/04/americans-making-more-than-250000/",
+        "https://smartasset.com/data-studies/250k-income-2024"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.6927719116210938e-05,
+    "extracteur": 1.3439321517944336,
+    "chercheur": 1.1167879104614258,
+    "analyste": 6.824989080429077,
+    "rapporteur": 2.2885899543762207,
+    "total": 11.581841230392456
+  },
+  "errors": [],
+  "pipeline_success": true
+}

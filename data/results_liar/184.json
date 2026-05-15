@@ -1,0 +1,54 @@
+{
+  "article_id": 184,
+  "input": {
+    "id": 184,
+    "input_type": "claim_text",
+    "claim": "47 - New provisions ObamaCare charges the IRS with implementing, according to the Government Accountability Office.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "dave-joyce"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,90. Cela signifie que, dans l'ensemble, les affirmations contenues dans l'article sont considérées comme étant vraies.\n\n## Résumé des affirmations vérifiées\nSeule une affirmation a été évaluée dans cet article. Elle concerne le rôle de l'IRS dans la mise en œuvre de nouvelles dispositions dans le cadre d'ObamaCare, selon le Government Accountability Office. Cette affirmation a été jugée vraie avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation selon laquelle ObamaCare charge l'IRS de la mise en œuvre de nouvelles dispositions est étayée par des preuves provenant de sources académiques et gouvernementales, notamment irs.gov. Ces sources fournissent des lignes directrices sur les nouveaux avantages fiscaux pour les participants aux comptes d'épargne en santé et détaillent les dispositions fiscales de l'Affordable Care Act. D'autres sources, comme worldinsurance.com et thehill.com, offrent un contexte sur les ajustements de l'ACA et la réaffectation de fonds par l'administration Obama à l'IRS pour la mise en œuvre.\n\n## Sources principales\nLes sources utilisées pour évaluer cette affirmation incluent des sites web gouvernementaux et des publications en ligne spécialisées dans les domaines de la santé et de la fiscalité.\n\n## Limites de l'analyse\nLa principale limite de cette analyse réside dans le nombre restreint d'affirmations évaluées. Une évaluation plus approfondie, incluant un plus grand nombre d'affirmations et de sources, pourrait fournir une image plus complète de l'exactitude de l'article dans son ensemble.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "ObamaCare charges the IRS with implementing new provisions, according to the Government Accountability Office.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "ObamaCare charges the IRS with implementing new provisions, according to the Government Accountability Office.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that ObamaCare charges the IRS with implementing new provisions is supported by evidence from academic_gov sources, specifically irs.gov, which provides guidance on new tax benefits for health savings account participants and outlines Affordable Care Act tax provisions. Additionally, other sources such as worldinsurance.com and thehill.com provide context on ACA adjustments and the Obama administration's diversion of funds to the IRS for implementation. While some sources may not directly address the claim, the presence of academic_gov sources confirming the IRS's role in implementing ObamaCare provisions strengthens the verdict.",
+      "sources_used": [
+        "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-on-new-tax-benefits-for-health-savings-account-participants-under-the-one-big-beautiful-bill",
+        "https://www.irs.gov/affordable-care-act/affordable-care-act-tax-provisions"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.3113021850585938e-05,
+    "extracteur": 0.2558448314666748,
+    "chercheur": 2.316547155380249,
+    "analyste": 0.8255050182342529,
+    "rapporteur": 44.234291315078735,
+    "total": 47.638251066207886
+  },
+  "errors": [],
+  "pipeline_success": true
+}

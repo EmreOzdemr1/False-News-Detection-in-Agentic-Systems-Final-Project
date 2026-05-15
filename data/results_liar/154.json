@@ -1,0 +1,55 @@
+{
+  "article_id": 154,
+  "input": {
+    "id": 154,
+    "input_type": "claim_text",
+    "claim": "Says Milken Institute rated San Antonio as nations top-performing local economy.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "julian-castro"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.7,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement vrai, avec une confiance de 0,70.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée, qui est que le Milken Institute a classé San Antonio comme l'économie locale la mieux performante du pays. Cette affirmation a été jugée probablement vraie avec une confiance de 0,70.\n\n## Analyse détaillée\nL'affirmation a été vérifiée à l'aide de plusieurs sources, notamment mysanantonio.com et ksat.com, qui confirment que le Milken Institute a classé San Antonio comme l'économie locale la mieux performante du pays. Bien que le site de vérification des faits politifact.com ne confirme pas explicitement l'affirmation, il ne la contredit pas non plus. Les rapports du Milken Institute lui-même ne fournissent pas de preuve directe pour l'année spécifique en question, mais ils montrent que San Antonio a été classée parmi les meilleures dans le passé.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent mysanantonio.com, ksat.com et les rapports du Milken Institute.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est que les rapports du Milken Institute ne fournissent pas de preuve directe pour l'année spécifique en question, ce qui pourrait affecter la confiance dans le verdict.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The Milken Institute rated San Antonio as the nation's top-performing local economy.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The Milken Institute rated San Antonio as the nation's top-performing local economy.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.7,
+      "reasoning": "The claim is supported by multiple sources, including mysanantonio.com and ksat.com, which state that the Milken Institute ranked San Antonio as the nation's top-performing local economy. Although the politifact.com fact-checker does not explicitly confirm the claim, it does not contradict it either. The Milken Institute's own reports do not provide direct evidence for the specific year in question, but they do show that San Antonio has been ranked highly in the past.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2012/sep/05/julian-castro/julian-castro-says-milken-institute-named-san-anto/",
+        "https://www.ksat.com/news/2013/01/18/think-tank-ranks-sa-22nd-among-top-performing-cities/",
+        "https://www.mysanantonio.com/news/local_news/article/S-A-is-named-nation-s-top-performing-city-2405315.php"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "fr"
+  },
+  "timings": {
+    "collecteur": 1.2159347534179688e-05,
+    "extracteur": 0.23822689056396484,
+    "chercheur": 1.2168769836425781,
+    "analyste": 0.9205150604248047,
+    "rapporteur": 44.74694514274597,
+    "total": 47.1286518573761
+  },
+  "errors": [],
+  "pipeline_success": true
+}

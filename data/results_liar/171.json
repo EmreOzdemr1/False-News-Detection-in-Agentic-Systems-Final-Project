@@ -1,0 +1,54 @@
+{
+  "article_id": 171,
+  "input": {
+    "id": 171,
+    "input_type": "claim_text",
+    "claim": "Rick Scott tried to slash school funding by $3.3 billion.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "charlie-crist"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.7,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,70. Cela signifie que, sur la base des preuves examinées, il est probable que les affirmations contenues dans l'article soient fausses.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été vérifiée : « Rick Scott a tenté de réduire le financement des écoles de 3,3 milliards de dollars ». Cette affirmation a été jugée probablement fausse avec une confiance de 0,70.\n\n## Analyse détaillée\nL'affirmation selon laquelle Rick Scott a tenté de réduire le financement des écoles de 3,3 milliards de dollars est contredite par plusieurs sources, notamment le Département de l'éducation de la Floride et le média NPR, qui rapportent que les propositions budgétaires de Scott comprenaient un financement record pour les écoles publiques. Bien que certaines sources mentionnent une réduction de 1,3 milliard de dollars pour l'éducation de la maternelle à la 12e année dans la première année de Scott, il n'y a aucune preuve pour étayer le chiffre de 3,3 milliards de dollars.\n\n## Sources principales\nLes sources utilisées pour cette analyse incluent le Département de l'éducation de la Floride et le média NPR.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations vérifiées. Une analyse plus approfondie pourrait nécessiter l'examen de davantage de sources et de preuves pour confirmer ou infirmer les conclusions tirées ici.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Rick Scott tried to slash school funding by $3.3 billion.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Rick Scott tried to slash school funding by $3.3 billion.",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that Rick Scott tried to slash school funding by $3.3 billion is contradicted by several sources, including the Florida Department of Education and mainstream media outlet NPR, which report that Scott's budget proposals included record funding for public schools. While some sources mention a $1.3 billion cut to K-12 education in Scott's first year, there is no evidence to support the $3.3 billion figure. The lack of credible sources supporting the claim and the presence of contradictory evidence from reliable sources lead to the conclusion that the claim is likely false.",
+      "sources_used": [
+        "https://www.tampabay.com/news/politics/stateroundup/politifact-florida-rick-scott-says-his-k-12-education-budget-proposal-is/2163848/",
+        "https://stateimpact.npr.org/florida/2015/06/01/gov-scott-pushes-lawmakers-on-school-funding/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.811981201171875e-05,
+    "extracteur": 0.6966221332550049,
+    "chercheur": 1.6629438400268555,
+    "analyste": 0.9243769645690918,
+    "rapporteur": 44.23793935775757,
+    "total": 47.529792070388794
+  },
+  "errors": [],
+  "pipeline_success": true
+}

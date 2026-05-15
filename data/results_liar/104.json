@@ -1,0 +1,73 @@
+{
+  "article_id": 104,
+  "input": {
+    "id": 104,
+    "input_type": "claim_text",
+    "claim": "Says Dow Chemical decided to build a plant in Saudi Arabia rather than Oklahoma due to the impact of environmental regulations on the supply of natural gas.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "mitt-romney"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.75,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement vrai, avec une confiance de 0,75. Cela signifie que, sur la base des affirmations vérifiées, l'article semble contenir des informations généralement fiables.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été évaluées dans cet article. La première affirmation, selon laquelle Dow Chemical a décidé de construire une usine en Arabie saoudite plutôt qu'au Oklahoma, a été jugée probablement vraie avec une confiance de 0,80. La deuxième affirmation, qui stipule que les réglementations environnementales ont impacté l'approvisionnement en gaz naturel, a également été considérée comme probablement vraie, mais avec une confiance légèrement inférieure de 0,70.\n\n## Analyse détaillée\nL'affirmation concernant Dow Chemical est étayée par plusieurs sources, dont des sites web d'information spécialisés et des sites officiels de l'entreprise, qui rapportent les investissements et les partenariats de Dow en Arabie saoudite. Même si ces sources ne comparent pas directement cette décision à d'autres options comme l'Oklahoma, elles suggèrent que l'Arabie saoudite a été choisie pour des raisons stratégiques. Pour la deuxième affirmation, les sources académiques et gouvernementales fournissent des preuves de l'impact des réglementations environnementales sur l'approvisionnement en gaz naturel, bien que ces preuves soient moins directes et moins nombreuses.\n\n## Sources principales\nLes sources utilisées pour cette évaluation comprennent des sites web d'information spécialisés, des sites officiels d'entreprises, des sources académiques et des sources gouvernementales. Ces sources ont été jugées crédibles et ont fourni des informations utiles pour évaluer les affirmations.\n\n## Limites de l'analyse\nIl est important de noter que cette évaluation est basée sur un nombre limité d'affirmations et de sources. Une analyse plus approfondie, incluant un plus grand éventail de sources et d'affirmations, pourrait fournir des conclusions plus détaillées et plus précises. De plus, la confiance accordée à certaines affirmations pourrait varier en fonction de la disponibilité de preuves plus directes ou de sources plus diversifiées.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Dow Chemical decided to build a plant in Saudi Arabia rather than Oklahoma.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "Environmental regulations impacted the supply of natural gas.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Dow Chemical decided to build a plant in Saudi Arabia rather than Oklahoma.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that Dow Chemical decided to build a plant in Saudi Arabia rather than Oklahoma is supported by multiple 'other' type sources, including cen.acs.org, sa.dow.com, arabnews.com, and manufacturing.net, which all report on Dow's investments and partnerships in Saudi Arabia. While there is no direct comparison to Oklahoma in these sources, the fact that Dow is investing in a plant in Saudi Arabia suggests that this location was chosen over others, potentially including Oklahoma. The presence of a 'fact_checker' type source from reuters.com, although not directly addressing the claim, adds to the credibility of the information about Dow's activities in Saudi Arabia.",
+      "sources_used": [
+        "https://cen.acs.org/articles/95/i22/Dow-plans-investments-Saudi-Arabia.html",
+        "https://sa.dow.com/documents/location/903-200-01-dow-in-saudi-arabia.pdf",
+        "https://www.arabnews.com/node/2131266/business-economy",
+        "https://www.manufacturing.net/operations/news/13205755/dow-chemical-to-invest-in-saudi-arabia-plant",
+        "https://www.reuters.com/article/business/saudi-aramco-dow-to-sign-new-plant-mou-soon-idUSL19438664/"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "Environmental regulations impacted the supply of natural gas.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.7,
+      "reasoning": "The claim that environmental regulations impacted the supply of natural gas is supported by various sources, including academic_gov source eia.gov, which explains the relationship between natural gas and the environment. Other sources, such as mdpi.com and frontiersin.org, also discuss the environmental impact of natural gas and the role of regulations. While the evidence is not definitive, it suggests a connection between environmental regulations and the supply of natural gas.",
+      "sources_used": [
+        "https://www.mdpi.com/2071-1050/12/8/3354",
+        "https://www.eia.gov/energyexplained/natural-gas/natural-gas-and-the-environment.php"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 2.193450927734375e-05,
+    "extracteur": 0.31565022468566895,
+    "chercheur": 2.9603631496429443,
+    "analyste": 43.42388105392456,
+    "rapporteur": 20.787476062774658,
+    "total": 67.49398708343506
+  },
+  "errors": [],
+  "pipeline_success": true
+}

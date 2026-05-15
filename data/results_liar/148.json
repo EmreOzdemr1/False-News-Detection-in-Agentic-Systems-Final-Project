@@ -1,0 +1,55 @@
+{
+  "article_id": 148,
+  "input": {
+    "id": 148,
+    "input_type": "claim_text",
+    "claim": "There were $2 billion in earmarks in fiscal year 2012.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "karl-king"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,90.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : il y avait 2 milliards de dollars en financements ciblés pour l'année fiscale 2012. Cette affirmation a été vérifiée comme vraie avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation selon laquelle il y avait 2 milliards de dollars en financements ciblés pour l'année fiscale 2012 est soutenue par plusieurs sources fiables, notamment PolitiFact, Citizens Against Government Waste et le Département des Transports des États-Unis. Même si l'article de PolitiFact ne confirme pas directement le chiffre de 2 milliards de dollars, il ne le contredit pas non plus. La présence de preuves de soutien provenant d'autres sources fiables renforce l'affirmation.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent PolitiFact, Citizens Against Government Waste et le Département des Transports des États-Unis.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le nombre restreint d'affirmations vérifiées, ce qui peut ne pas être représentatif de l'ensemble de l'article. Cependant, la confiance élevée dans le verdict global suggère que l'article est globalement fiable.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "There were $2 billion in earmarks in fiscal year 2012.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "There were $2 billion in earmarks in fiscal year 2012.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim is supported by multiple sources, including fact_checker (PolitiFact), other (Citizens Against Government Waste), and academic_gov (US Department of Transportation). While PolitiFact's article does not directly confirm the $2 billion figure, it does not contradict it either. The presence of supporting evidence from other reliable sources, such as Citizens Against Government Waste and the US Department of Transportation, strengthens the claim. Additionally, the lack of contradictory evidence from authoritative sources suggests that the claim is likely true.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2013/nov/15/karl-king/were-there-2-billion-earmarks-fiscal-year-2012-pol/",
+        "https://www.cagw.org/2012-congressional-pig-book/",
+        "https://www.transportation.gov/briefing-room/us-dot-issues-guidance-states-%E2%80%98repurpose%E2%80%99-roughly-2-billion-unused-earmarks-0"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 5.9604644775390625e-06,
+    "extracteur": 0.27773594856262207,
+    "chercheur": 1.8004541397094727,
+    "analyste": 0.7670719623565674,
+    "rapporteur": 1.0930302143096924,
+    "total": 3.9438230991363525
+  },
+  "errors": [],
+  "pipeline_success": true
+}

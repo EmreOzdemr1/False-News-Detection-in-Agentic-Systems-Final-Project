@@ -1,0 +1,53 @@
+{
+  "article_id": 149,
+  "input": {
+    "id": 149,
+    "input_type": "claim_text",
+    "claim": "The majority of the people that are coming to Arizona and trespassing are now becoming drug mules.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "jan-brewer"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,80. Cela signifie que, selon les informations disponibles, il est peu probable que les affirmations contenues dans l'article soient vraies.\n\n## Résumé des affirmations vérifiées\nSeule une affirmation a été évaluée dans cet article. Elle concerne la majorité des personnes entrant en Arizona et pénétrant illégalement devenant des mules de drogue. Cette affirmation a été jugée probablement fausse avec une confiance de 0,80.\n\n## Analyse détaillée\nL'affirmation selon laquelle la majorité des personnes entrant en Arizona et pénétrant illégalement deviennent des mules de drogue est contredite par le vérificateur de faits Politifact. Ce dernier suggère que la déclaration faite par la gouverneure de l'Arizona, Jan Brewer, n'est pas exacte. Même si certaines sources rapportent la déclaration de Brewer, elles ne fournissent pas de preuves pour étayer l'affirmation. La contradiction du vérificateur de faits pèse plus lourd que les rapports des autres sources, ce qui conduit à la conclusion que l'affirmation est probablement fausse.\n\n## Sources principales\nLes sources utilisées pour évaluer cette affirmation incluent des vérificateurs de faits tels que Politifact, qui ont fourni des informations cruciales pour déterminer la véracité de l'affirmation.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur une seule affirmation et une source de vérification des faits. Une analyse plus approfondie avec davantage de sources et d'affirmations pourrait fournir une image plus complète de la véracité de l'article dans son ensemble.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The majority of people coming to Arizona and trespassing are becoming drug mules.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The majority of people coming to Arizona and trespassing are becoming drug mules.",
+      "verdict": "probablement_faux",
+      "confidence": 0.8,
+      "reasoning": "The claim that the majority of people coming to Arizona and trespassing are becoming drug mules is contradicted by fact-checker Politifact, which suggests that the statement made by Arizona Gov. Jan Brewer is not accurate. Although some mainstream and other sources report on Brewer's statement, they do not provide evidence to support the claim. The fact-checker's contradiction holds more weight than the reports from other sources, leading to the conclusion that the claim is likely false.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2010/jun/30/jan-brewer/arizona-gov-brewer-says-majority-illegals-are-drug/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.6927719116210938e-05,
+    "extracteur": 0.3959310054779053,
+    "chercheur": 1.1582117080688477,
+    "analyste": 43.829920053482056,
+    "rapporteur": 1.4256019592285156,
+    "total": 46.81581497192383
+  },
+  "errors": [],
+  "pipeline_success": true
+}

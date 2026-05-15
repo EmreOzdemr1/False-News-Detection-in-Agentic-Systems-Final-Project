@@ -8,10 +8,17 @@ Compute evaluation metrics from data/results/.
 - Saves a JSON report and prints a human-readable summary
 """
 import json
+import sys
 from pathlib import Path
 from collections import Counter
 
-RESULTS_DIR = Path("data/results")
+DATASET = sys.argv[1] if len(sys.argv) > 1 else "manual"
+
+if DATASET == "liar":
+    RESULTS_DIR = Path("data/results_liar")
+else:
+    RESULTS_DIR = Path("data/results")
+
 SUMMARY_FILE = RESULTS_DIR / "_summary.json"
 METRICS_FILE = RESULTS_DIR / "_metrics.json"
 
@@ -26,10 +33,39 @@ def to_binary(verdict: str) -> str:
     return "uncertain"
 
 
+def _rebuild_summary() -> list:
+    """Rebuild summary from individual result files (fallback if _summary.json is stale)."""
+    rows = []
+    for f in sorted(RESULTS_DIR.glob("[0-9]*.json")):
+        d = json.loads(f.read_text())
+        rows.append({
+            "article_id": d["article_id"],
+            "source": d["input"].get("source", "unknown"),
+            "category": d["input"].get("category", "unknown"),
+            "ground_truth": d["ground_truth"],
+            "predicted_verdict": d["predicted_verdict"],
+            "predicted_confidence": d["predicted_confidence"],
+            "n_claims": len(d.get("claims", [])),
+            "n_evidence": d.get("evidence_count", 0),
+            "n_errors": len(d.get("errors", [])),
+            "total_time": d.get("timings", {}).get("total", 0),
+        })
+    return rows
+
+
 def main():
-    # Load summary
-    with open(SUMMARY_FILE, "r", encoding="utf-8") as f:
-        summary = json.load(f)
+    if not SUMMARY_FILE.exists():
+        print(f"_summary.json bulunamadı, sonuç dosyalarından rebuild ediliyor...")
+        summary = _rebuild_summary()
+    else:
+        with open(SUMMARY_FILE, "r", encoding="utf-8") as f:
+            summary = json.load(f)
+        # Eğer summary'de olmayan yeni dosyalar varsa rebuild et
+        done_ids = {s["article_id"] for s in summary}
+        result_ids = {int(f.stem) for f in RESULTS_DIR.glob("[0-9]*.json")}
+        if result_ids - done_ids:
+            print(f"Summary güncel değil, rebuild ediliyor...")
+            summary = _rebuild_summary()
 
     n = len(summary)
     print(f"Loaded {n} evaluation results.\n")

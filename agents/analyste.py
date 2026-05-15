@@ -15,6 +15,7 @@ from dotenv import load_dotenv
 from groq import Groq
 
 from state import PipelineState, Verdict, Evidence, Claim
+from agents.groq_limiter import limiter, estimate_tokens
 
 load_dotenv()
 
@@ -107,7 +108,7 @@ def _build_evidence_prompt(claim_text: str, evidence_list: List[Evidence]) -> st
             f"\n[{i}] Source: {ev['source_domain']} (type: {source_type})\n"
             f"    URL: {ev['source_url']}\n"
             f"    Title: {ev['source_title']}\n"
-            f"    Snippet: {ev['snippet'][:500]}"
+            f"    Snippet: {ev['snippet'][:200]}"
         )
     lines.append("\n\nProduce your verdict as JSON.")
     return "\n".join(lines)
@@ -120,8 +121,8 @@ def _strip_code_fences(text: str) -> str:
     return text.strip()
 
 
-def _evaluate_claim(claim_text: str, evidence_list: List[Evidence], max_retries: int = 3) -> Dict:
-    """Call Groq to evaluate one claim. Retries on rate limit."""
+def _evaluate_claim(claim_text: str, evidence_list: List[Evidence]) -> Dict:
+    """Call Groq once. The limiter ensures we're within budget before calling."""
     if not evidence_list:
         return {
             "verdict": "incertain",
@@ -131,30 +132,21 @@ def _evaluate_claim(claim_text: str, evidence_list: List[Evidence], max_retries:
         }
 
     user_message = _build_evidence_prompt(claim_text, evidence_list)
-
-    for attempt in range(max_retries):
-        try:
-            response = _client.chat.completions.create(
-                model=_MODEL,
-                messages=[
-                    {"role": "system", "content": SYSTEM_PROMPT},
-                    {"role": "user", "content": user_message},
-                ],
-                temperature=0.1,
-                response_format={"type": "json_object"},
-                max_tokens=1500,
-            )
-            cleaned = _strip_code_fences(response.choices[0].message.content)
-            return json.loads(cleaned)
-        except Exception as e:
-            err_str = str(e)
-            if "rate_limit" in err_str.lower() or "429" in err_str:
-                wait = 10
-                print(f"    Rate limit, waiting {wait}s (attempt {attempt+1}/{max_retries})...")
-                time.sleep(wait)
-            else:
-                raise
-    raise RuntimeError(f"Rate limit exceeded after {max_retries} retries")
+    max_out = 1500
+    limiter.wait_if_needed(estimate_tokens(SYSTEM_PROMPT, user_message, max_out))
+    response = _client.chat.completions.create(
+        model=_MODEL,
+        messages=[
+            {"role": "system", "content": SYSTEM_PROMPT},
+            {"role": "user", "content": user_message},
+        ],
+        temperature=0.1,
+        response_format={"type": "json_object"},
+        max_tokens=max_out,
+    )
+    limiter.add(response.usage.total_tokens)
+    cleaned = _strip_code_fences(response.choices[0].message.content)
+    return json.loads(cleaned)
 
 
 def analyste(state: PipelineState) -> PipelineState:
@@ -210,7 +202,7 @@ def analyste(state: PipelineState) -> PipelineState:
                 sources_used=[],
             ))
 
-        time.sleep(2)  # Light throttle, Groq is fast but be polite
+        # No fixed sleep — the rate limiter handles inter-claim throttling
 
     print(f"  [Analyste] OK. Produced {len(verdicts)} verdicts.")
 

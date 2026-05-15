@@ -1,0 +1,53 @@
+{
+  "article_id": 156,
+  "input": {
+    "id": 156,
+    "input_type": "claim_text",
+    "claim": "An effort to repeal voting-reform legislation would be the first time in Ohio history where a bill has been passed to stop a referendum.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "eric-kearney"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.4,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,40. Cela signifie que les preuves disponibles ne permettent pas de confirmer ou d'infirmer de manière définitive les affirmations contenues dans l'article.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée dans cet article. L'affirmation selon laquelle une tentative d'abrogation de la législation de réforme du vote en Ohio serait la première fois dans l'histoire de l'Ohio où un projet de loi a été adopté pour arrêter un référendum a reçu un verdict incertain, avec une confiance de 0,40.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé que les preuves disponibles ne soutiennent ni ne contredisent directement l'affirmation. Les sources utilisées, y compris des sources de médias sociaux et d'autres sources, ne fournissent pas de réponse claire.\n\n## Sources principales\nLes sources utilisées pour l'analyse comprennent des sources de médias sociaux et d'autres sources, mais aucune source de média mainstream ou de sources hautement fiables n'a pu être trouvée pour confirmer ou infirmer l'affirmation.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le manque de preuves claires et fiables pour soutenir ou contredire l'affirmation. Les sources disponibles ne fournissent pas d'informations suffisantes pour prendre une décision éclairée sur la véracité de l'affirmation.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "An effort to repeal voting-reform legislation in Ohio would be the first time in Ohio history where a bill has been passed to stop a referendum.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "An effort to repeal voting-reform legislation in Ohio would be the first time in Ohio history where a bill has been passed to stop a referendum.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim that an effort to repeal voting-reform legislation in Ohio would be the first time in Ohio history where a bill has been passed to stop a referendum is not directly supported or contradicted by the provided evidence. While fact-checker PolitiFact discusses a related topic, it does not directly address the claim. Mainstream media and highly reliable sources are not present to confirm the claim, and the available evidence from 'other' and social media sources does not provide a clear answer.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2012/apr/09/eric-kearney/eric-kearney-says-repeal-voter-reform-legislation-/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 2.002716064453125e-05,
+    "extracteur": 0.2735147476196289,
+    "chercheur": 1.9952709674835205,
+    "analyste": 0.7897558212280273,
+    "rapporteur": 44.27095890045166,
+    "total": 47.33452391624451
+  },
+  "errors": [],
+  "pipeline_success": true
+}

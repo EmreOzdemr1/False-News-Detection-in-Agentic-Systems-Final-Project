@@ -1,0 +1,55 @@
+{
+  "article_id": 175,
+  "input": {
+    "id": 175,
+    "input_type": "claim_text",
+    "claim": "Over the last 40 years, this countrys prison population has grown by 500 percent.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "kamala-harris"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.8,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est probablement_vrai, avec une confiance de 0,80.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée, qui concerne la croissance de la population carcérale dans le pays. Cette affirmation a été jugée probablement vraie avec une confiance de 0,80.\n\n## Analyse détaillée\nL'affirmation selon laquelle la population carcérale du pays a augmenté de 500 pour cent au cours des 40 dernières années est étayée par plusieurs sources, notamment eji.org et aclu.org, qui fournissent des statistiques et des calendriers spécifiques qui correspondent à l'affirmation. Bien que ces sources ne soient pas issues de médias traditionnels ou de vérificateurs de faits, la cohérence entre les sources, y compris celles axées sur la justice et l'incarcération comme vera.org, confère une crédibilité à l'affirmation.\n\n## Sources principales\nLes sources utilisées pour cette évaluation incluent eji.org, aclu.org et vera.org, totalisant 3 sources.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est l'absence de confirmation de sources hautement fiables, telles que les médias traditionnels ou les sources universitaires et gouvernementales, qui pourraient renforcer le verdict.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "This country's prison population has grown by 500 percent over the last 40 years.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "This country's prison population has grown by 500 percent over the last 40 years.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that the country's prison population has grown by 500 percent over the last 40 years is supported by multiple 'other' type sources, including eji.org and aclu.org, which provide specific statistics and timeframes that match the claim. Although none of the sources are from 'fact_checker' or 'mainstream' media, the consistency across 'other' sources, including those focused on justice and incarceration like vera.org, lends credibility to the claim. However, the lack of confirmation from highly reliable sources such as 'mainstream' media or 'academic_gov' sources (which do discuss mass incarceration but do not specifically confirm the 500% growth) prevents a stronger verdict.",
+      "sources_used": [
+        "https://eji.org/news/united-states-still-has-highest-incarceration-rate-world/",
+        "https://www.aclu.org/issues/smart-justice/mass-incarceration",
+        "https://www.vera.org/ending-mass-incarceration/causes-of-mass-incarceration"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.4066696166992188e-05,
+    "extracteur": 0.2619047164916992,
+    "chercheur": 1.498034954071045,
+    "analyste": 43.93189096450806,
+    "rapporteur": 1.435990571975708,
+    "total": 47.13316202163696
+  },
+  "errors": [],
+  "pipeline_success": true
+}

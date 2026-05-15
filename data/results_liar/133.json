@@ -1,0 +1,54 @@
+{
+  "article_id": 133,
+  "input": {
+    "id": 133,
+    "input_type": "claim_text",
+    "claim": "Says Attorney General Eric Holder recently revealed this idea to have government have gun owners wear special bracelets that would identify you as a gun owner.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "sarah-palin"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 0,90. Cela signifie que, sur la base des preuves examinées, il est peu probable que les affirmations contenues dans l'article soient vraies.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans cet article. L'affirmation selon laquelle le procureur général Eric Holder a récemment révélé l'idée d'obliger les propriétaires d'armes à feu à porter des bracelets spéciaux pour les identifier en tant que propriétaires d'armes à feu a été jugée fausse avec une confiance de 0,90.\n\n## Analyse détaillée\nL'analyse a révélé qu'il n'y a aucune preuve crédible provenant de sources fiables pour étayer cette affirmation. Les pièces de preuve fournies ne mentionnent pas cette affirmation, et la majorité des sources discutent de l'opération 'Fast and Furious' et des enquêtes connexes, qui n'ont aucun rapport avec l'affirmation. Étant donné qu'il n'y a pas de preuve à l'appui et que l'affirmation semble infondée, il est probable qu'elle soit fausse.\n\n## Sources principales\nDeux sources ont été utilisées pour évaluer cette affirmation. Malheureusement, aucune de ces sources ne fournit de preuve crédible pour étayer l'affirmation.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le manque de preuves disponibles pour étayer ou contredire l'affirmation. Cependant, sur la base des informations disponibles, il est clair que l'affirmation est très probablement fausse.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Attorney General Eric Holder recently revealed the idea of having gun owners wear special bracelets to identify them as gun owners.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Attorney General Eric Holder recently revealed the idea of having gun owners wear special bracelets to identify them as gun owners.",
+      "verdict": "faux",
+      "confidence": 0.9,
+      "reasoning": "There is no credible evidence from reliable sources (mainstream, academic_gov, or fact_checker) to support the claim that Attorney General Eric Holder recently revealed the idea of having gun owners wear special bracelets to identify them as gun owners. The provided evidence pieces do not mention this claim, and the majority of the sources discuss the 'Fast and Furious' operation and related investigations, which are unrelated to the claim. Since there is no supporting evidence and the claim seems unfounded, it is likely false.",
+      "sources_used": [
+        "https://en.wikipedia.org/wiki/ATF_gunwalking_scandal",
+        "https://www.nbcnews.com/news/investigations/investigation-finds-no-evidence-ag-eric-holder-knew-fast-furious-flna1b5986897"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.9073486328125e-05,
+    "extracteur": 41.57740807533264,
+    "chercheur": 2.455880880355835,
+    "analyste": 1.024886131286621,
+    "rapporteur": 1.3295772075653076,
+    "total": 46.39382195472717
+  },
+  "errors": [],
+  "pipeline_success": true
+}

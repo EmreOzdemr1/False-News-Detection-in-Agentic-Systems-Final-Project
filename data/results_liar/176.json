@@ -1,0 +1,71 @@
+{
+  "article_id": 176,
+  "input": {
+    "id": 176,
+    "input_type": "claim_text",
+    "claim": "When McCain was questioned about hiring lobbyists to his campaign staff, \"his top lobbyist actually had the nerve to say, 'The American people won't care about this.' \"",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "barack-obama"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.3,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement vrai, avec une confiance de 0,30.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été évaluées. La première affirmation, selon laquelle McCain a embauché des lobbyistes pour son équipe de campagne, est probablement vraie avec une confiance de 0,80. La deuxième affirmation, concernant une déclaration d'un lobbyiste de premier plan de la campagne de McCain, est incertaine avec une confiance de 0,40.\n\n## Analyse détaillée\nL'affirmation concernant l'embauche de lobbyistes par McCain est soutenue par plusieurs sources médiatiques de premier plan, notamment NBC News et The Wall Street Journal. Ces sources rapportent les liens de McCain avec les lobbyistes et la controverse qui les entoure. Même si McCain lui-même et certaines sources tentent de réfuter ces allégations, la prépondérance des preuves provenant de sources fiables suggère que l'affirmation est probablement vraie. La deuxième affirmation, en revanche, n'est pas directement soutenue ou contredite par les preuves fournies.\n\n## Sources principales\nLes sources utilisées pour évaluer les affirmations incluent des sources médiatiques de premier plan, des sources académiques et des sites de vérification des faits.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent le manque de preuves directes pour soutenir ou contredire certaines affirmations, ainsi que la confiance limitée dans les verdicts. De plus, la disponibilité des sources et leur type peuvent avoir un impact sur la fiabilité des résultats.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "McCain hired lobbyists to his campaign staff",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "A top lobbyist for McCain's campaign said, 'The American people won't care about this'",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "McCain hired lobbyists to his campaign staff",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that McCain hired lobbyists to his campaign staff is supported by multiple mainstream sources, including NBC News and The Wall Street Journal, which report on McCain's ties to lobbyists and the controversy surrounding it. While McCain himself and some sources attempt to rebut these allegations, the preponderance of evidence from reliable sources suggests that the claim is likely true. Wikipedia, an academic source, also documents the 'John McCain lobbyist controversy', further supporting the claim.",
+      "sources_used": [
+        "https://www.nbcnews.com/id/wbna23295787",
+        "https://www.wsj.com/articles/SB121124225499205475",
+        "https://en.wikipedia.org/wiki/John_McCain_lobbyist_controversy"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "A top lobbyist for McCain's campaign said, 'The American people won't care about this'",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim about a top lobbyist for McCain's campaign making a statement is not directly supported or contradicted by the provided evidence. While the evidence pieces discuss controversies and allegations surrounding John McCain and lobbyists during his campaign, none of them directly quote a lobbyist saying 'The American people won't care about this'. The fact-checker source (politifact.com) discusses Obama's attacks on McCain about lobbyists but does not mention the specific quote in question. Mainstream media sources are not present to confirm the claim, and the available sources are either of 'other' type or do not directly address the claim.",
+      "sources_used": [
+        "https://en.wikipedia.org/wiki/John_McCain_lobbyist_controversy",
+        "https://www.politifact.com/article/2008/may/23/caution-lobbyists-loose/"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 2.47955322265625e-05,
+    "extracteur": 1.4506711959838867,
+    "chercheur": 2.4523000717163086,
+    "analyste": 11.841343879699707,
+    "rapporteur": 2.285841941833496,
+    "total": 18.037612915039062
+  },
+  "errors": [],
+  "pipeline_success": true
+}

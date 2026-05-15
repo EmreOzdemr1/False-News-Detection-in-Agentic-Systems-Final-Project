@@ -1,0 +1,67 @@
+{
+  "article_id": 169,
+  "input": {
+    "id": 169,
+    "input_type": "claim_text",
+    "claim": "If we had the same staffing ratio (of officers to residents) as Seattle, wed have 300 more officers in our department.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "michael-reese"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.2,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement_vrai, avec une confiance de 0,20. Cela signifie que, dans l'ensemble, les affirmations de l'article sont probablement vraies, mais avec une marge d'incertitude importante.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été vérifiées. La première affirmation, selon laquelle Seattle a un certain ratio d'agents de police par résidents, est probablement vraie avec une confiance de 0,80. La deuxième affirmation, selon laquelle le département actuel aurait 300 agents de police supplémentaires s'il avait le même ratio de personnel que Seattle, est incertaine en raison du manque de preuves pertinentes.\n\n## Analyse détaillée\nL'affirmation concernant le ratio d'agents de police à Seattle est étayée par plusieurs sources, notamment governing.com, qui fournit un ratio spécifique de 18,5 agents de police par 10 000 résidents. Cependant, le manque de confirmation d'une part d'un vérificateur de faits ou d'un média mainstream réduit la confiance dans le verdict. En revanche, aucune preuve pertinente n'a été trouvée pour étayer ou contredire la deuxième affirmation.\n\n## Sources principales\nLes sources utilisées pour vérifier les affirmations incluent governing.com, king5.com et komonews.com. Cependant, aucune source n'a été utilisée pour vérifier la deuxième affirmation en raison du manque de preuves pertinentes.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le manque de preuves pertinentes pour certaines affirmations, ce qui rend difficile l'évaluation de leur véracité. De plus, la confiance dans les verdicts est parfois faible en raison de la qualité variable des sources utilisées.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Seattle has a certain staffing ratio of officers to residents.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "If the current department had the same staffing ratio as Seattle, it would have 300 more officers.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Seattle has a certain staffing ratio of officers to residents.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that Seattle has a certain staffing ratio of officers to residents is supported by multiple sources, including governing.com, which provides a specific ratio of 18.5 police officers per 10,000 residents. While the sources are not all highly reliable, the consistency of the information across different sources, including other news outlets like king5.com and komonews.com, suggests that the claim is likely true. However, the lack of confirmation from a fact-checker or mainstream media source reduces the confidence in the verdict.",
+      "sources_used": [
+        "https://www.governing.com/finance/Seattles-Police-Officer-Count-Is-Low-and-Could-Drop-More.html",
+        "https://www.king5.com/article/news/local/seattle-police-staffing-shortage-action-needed-councilmembers-say/281-c3f43855-f877-4ba9-a37b-aeaf27e1ec67"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "If the current department had the same staffing ratio as Seattle, it would have 300 more officers.",
+      "verdict": "incertain",
+      "confidence": 0.0,
+      "reasoning": "The provided evidence does not address the claim about the department's staffing ratio or the number of officers. All the evidence pieces are related to a film called 'IF' and do not provide any relevant information to support or contradict the claim. Therefore, the verdict is 'incertain' due to the lack of relevant evidence.",
+      "sources_used": []
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 2.09808349609375e-05,
+    "extracteur": 1.440248966217041,
+    "chercheur": 3.407275676727295,
+    "analyste": 10.37070107460022,
+    "rapporteur": 2.562591075897217,
+    "total": 17.787601947784424
+  },
+  "errors": [],
+  "pipeline_success": true
+}

@@ -1,0 +1,40 @@
+{
+  "article_id": 111,
+  "input": {
+    "id": 111,
+    "input_type": "claim_text",
+    "claim": "On mandating health care coverage.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "barack-obama"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.0,
+  "final_report": "## Rapport indisponible\n\nAucune affirmation n'a pu être évaluée.",
+  "claims": [],
+  "verdicts": [],
+  "evidence_count": 0,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "fr"
+  },
+  "timings": {
+    "collecteur": 9.059906005859375e-06,
+    "extracteur": 0.1891310214996338,
+    "chercheur": 4.0531158447265625e-06,
+    "analyste": 4.0531158447265625e-06,
+    "rapporteur": 7.152557373046875e-06,
+    "total": 0.19281220436096191
+  },
+  "errors": [
+    "Chercheur: no claims to research",
+    "Analyste: no claims to evaluate",
+    "Rapporteur: no verdicts to synthesize"
+  ],
+  "pipeline_success": true
+}

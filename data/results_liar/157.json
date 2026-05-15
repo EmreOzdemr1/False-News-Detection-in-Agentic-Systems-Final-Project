@@ -1,0 +1,54 @@
+{
+  "article_id": 157,
+  "input": {
+    "id": 157,
+    "input_type": "claim_text",
+    "claim": "During the Bush administration, you actually had a prominent liberal write a book about how Bush was preparing for a fascist takeover of this country.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "rich-lowry"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.7,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement vrai, avec une confiance de 0,70.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée, qui concerne un livre écrit par un libéral éminent sur la préparation de Bush pour une prise de pouvoir fasciste aux États-Unis pendant l'administration Bush. Cette affirmation est considérée comme probablement vraie, avec une confiance de 0,70.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé que des sources telles que politifact.com apportent un soutien à la claim. D'autres sources comme amazon.com et atlassociety.org fournissent un contexte sur les livres qui discutent des prises de pouvoir fascistes, même si elles ne confirment pas directement l'affirmation. Les publications sur les réseaux sociaux, comme celle de facebook.com, ne sont pas des sources fiables mais reflètent les discussions sur les prises de pouvoir fascistes. La source académique en.wikipedia.org discute d'un complot fasciste historique, fournissant des informations de contexte.\n\n## Sources principales\nLes sources principales utilisées pour l'analyse incluent politifact.com, amazon.com, atlassociety.org, facebook.com et en.wikipedia.org.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent le nombre limité de sources utilisées et la fiabilité variable des sources, en particulier les publications sur les réseaux sociaux.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "A prominent liberal wrote a book about Bush preparing for a fascist takeover of the United States during the Bush administration.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "A prominent liberal wrote a book about Bush preparing for a fascist takeover of the United States during the Bush administration.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.7,
+      "reasoning": "The claim is supported by evidence from fact_checker source politifact.com, which mentions a book about Bush preparing for a fascist takeover. Additionally, other sources like amazon.com and atlassociety.org provide context about books discussing fascist takeovers, although they do not directly confirm the claim. Social media posts like the one from facebook.com are not reliable sources but do reflect discussions about fascist takeovers. The academic_gov source en.wikipedia.org discusses a historical fascist plot, providing some background information.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2015/may/12/rich-lowry/did-liberal-writer-warn-about-bush-fascist-takeove/",
+        "https://www.amazon.com/Takeover-Imperial-Presidency-Subversion-Democracy/dp/0316118052"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.6927719116210938e-05,
+    "extracteur": 0.2952280044555664,
+    "chercheur": 2.430584669113159,
+    "analyste": 43.05314016342163,
+    "rapporteur": 1.150650978088379,
+    "total": 46.93478488922119
+  },
+  "errors": [],
+  "pipeline_success": true
+}

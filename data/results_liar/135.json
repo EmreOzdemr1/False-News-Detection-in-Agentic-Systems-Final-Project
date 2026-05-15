@@ -1,0 +1,54 @@
+{
+  "article_id": 135,
+  "input": {
+    "id": 135,
+    "input_type": "claim_text",
+    "claim": "[If] you apply for a job, the chances are 1 in 7 that you are going to be denied that job unfairly if everybody is forced to use E-Verify.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "thomas-sgouros-jr"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.7,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement vrai, avec une confiance de 0,70.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : les chances d'être refusé un emploi de manière injuste lors de l'utilisation d'E-Verify sont de 1 sur 7. Cette affirmation a été jugée probablement vraie avec une confiance de 0,70.\n\n## Analyse détaillée\nL'affirmation selon laquelle les chances d'être refusé un emploi de manière injuste lors de l'utilisation d'E-Verify sont de 1 sur 7 est étayée par une source de vérification des faits (politifact.com), qui fournit une déclaration directe de l'affirmation. Bien que d'autres sources fournissent des informations sur les taux d'erreur et l'efficacité d'E-Verify, elles ne contredisent pas directement l'affirmation. La source académique et gouvernementale (e-verify.gov) fournit un rapport sur la précision d'E-Verify, mais ne déclare pas explicitement les chances d'être refusé un emploi de manière injuste.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent politifact.com et e-verify.gov.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le nombre limité de sources utilisées pour vérifier l'affirmation. Une analyse plus approfondie pourrait nécessiter l'examen de davantage de sources pour confirmer ou infirmer l'affirmation.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The chances of being denied a job unfairly when using E-Verify are 1 in 7.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The chances of being denied a job unfairly when using E-Verify are 1 in 7.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.7,
+      "reasoning": "The claim that the chances of being denied a job unfairly when using E-Verify are 1 in 7 is supported by a fact_checker source (politifact.com), which provides a direct statement of the claim. Although other sources provide information on error rates and effectiveness of E-Verify, they do not directly contradict the claim. The academic_gov source (e-verify.gov) provides a report on the accuracy of E-Verify, but does not explicitly state the chances of being denied a job unfairly.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2012/jan/10/thomas-sgouros-jr/columnist-thomas-sgouros-jr-says-federal-e-verify-/",
+        "https://www.e-verify.gov/sites/default/files/everify/data/FindingsEVerifyAccuracyEval2012.pdf"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.52587890625e-05,
+    "extracteur": 0.3117067813873291,
+    "chercheur": 1.3503687381744385,
+    "analyste": 25.738696813583374,
+    "rapporteur": 19.72888493537903,
+    "total": 47.134783029556274
+  },
+  "errors": [],
+  "pipeline_success": true
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": 198,
+  "input": {
+    "id": 198,
+    "input_type": "claim_text",
+    "claim": "Says Dick Cheney supported gay marriage soonerthan Hillary Clinton.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "alternativepac"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,90. Cela signifie que, dans l'ensemble, les affirmations contenues dans l'article sont considérées comme étant vraies.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans le cadre de cette analyse. L'affirmation selon laquelle Dick Cheney a soutenu le mariage gay plus tôt que Hillary Clinton a été vérifiée et considérée comme vraie avec une confiance de 0,90.\n\n## Analyse détaillée\nL'analyse de l'affirmation selon laquelle Dick Cheney a soutenu le mariage gay plus tôt que Hillary Clinton a révélé que cette affirmation est étayée par plusieurs sources, notamment des sources de vérification des faits et des sources gouvernementales universitaires. Les sources utilisées, dont PolitiFact et Wikipedia, confirment que Cheney a soutenu le mariage entre personnes de même sexe en 2004, ce qui soutient l'affirmation.\n\n## Sources principales\nLes sources principales utilisées pour cette analyse incluent des sources de vérification des faits telles que PolitiFact et des sources gouvernementales universitaires comme Wikipedia. Ces sources ont fourni des informations essentielles pour évaluer l'affirmation et déterminer sa véracité.\n\n## Limites de l'analyse\nLes limites de cette analyse incluent le nombre limité d'affirmations évaluées et la dépendance à l'égard des sources disponibles. Cependant, avec une confiance de 0,90, les résultats suggèrent que l'affirmation est vraie, et les preuves disponibles étayent cette conclusion.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Dick Cheney supported gay marriage sooner than Hillary Clinton.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Dick Cheney supported gay marriage sooner than Hillary Clinton.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that Dick Cheney supported gay marriage sooner than Hillary Clinton is supported by multiple sources, including fact_checker and academic_gov sources. PolitiFact, a fact_checker source, confirms the claim, and Wikipedia, an academic_gov source, notes that Cheney supported same-sex marriage in 2004. While the sources are not entirely uniform, the preponderance of evidence suggests the claim is true.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2016/sep/08/alternativepac/pac-backing-gary-johnson-says-dick-cheney-supporte/",
+        "https://en.wikipedia.org/wiki/Dick_Cheney"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "fr"
+  },
+  "timings": {
+    "collecteur": 1.2636184692382812e-05,
+    "extracteur": 0.2603311538696289,
+    "chercheur": 1.3862831592559814,
+    "analyste": 0.6435031890869141,
+    "rapporteur": 47.90533900260925,
+    "total": 50.20096397399902
+  },
+  "errors": [],
+  "pipeline_success": true
+}

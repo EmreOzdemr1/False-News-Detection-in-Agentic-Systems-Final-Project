@@ -1,0 +1,54 @@
+{
+  "article_id": 146,
+  "input": {
+    "id": 146,
+    "input_type": "claim_text",
+    "claim": "Jim Renacci voted repeatedly to end Medicare.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "betty-sutton"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,80. Cela signifie que, selon nos vérifications, il est probable que les affirmations contenues dans l'article soient fausses.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée : Jim Renacci a voté à plusieurs reprises pour mettre fin à Medicare. Cette affirmation a été jugée probablement fausse avec une confiance de 0,80.\n\n## Analyse détaillée\nL'affirmation selon laquelle Jim Renacci a voté pour mettre fin à Medicare est contredite par des sources de vérification des faits (politifact.com), qui indiquent que même si Renacci a voté pour des mesures qui modifieraient considérablement Medicare, il n'a pas voté pour le supprimer. Les publications sur les réseaux sociaux (facebook.com) soutiennent l'affirmation, mais sont considérées comme des sources de faible fiabilité. Les sources de vérification des faits, étant autorisées, l'emportent sur les publications sur les réseaux sociaux.\n\n## Sources principales\nLes sources utilisées pour cette évaluation incluent des sites web de vérification des faits (politifact.com) et des réseaux sociaux (facebook.com), totalisant 2 sources.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le nombre restreint d'affirmations évaluées, ce qui pourrait ne pas refléter l'ensemble des informations contenues dans l'article. De plus, la fiabilité des sources utilisées peut varier, ce qui pourrait influencer la confiance dans les verdicts.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Jim Renacci voted repeatedly to end Medicare.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Jim Renacci voted repeatedly to end Medicare.",
+      "verdict": "probablement_faux",
+      "confidence": 0.8,
+      "reasoning": "The claim that Jim Renacci voted repeatedly to end Medicare is contradicted by fact-checker sources (politifact.com), which state that while Renacci voted for measures that would significantly change Medicare, he did not vote to end it. Social media posts (facebook.com) support the claim, but are considered low-reliability sources. The fact-checker sources, being authoritative, outweigh the social media posts.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2012/may/11/betty-sutton/betty-sutton-says-jim-renacci-has-voted-repeatedly/",
+        "https://www.politifact.com/factchecks/2012/may/21/jim-renacci/jim-renacci-says-betty-sutton-gutted-medicare-500-/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.811981201171875e-05,
+    "extracteur": 24.114693880081177,
+    "chercheur": 1.3228418827056885,
+    "analyste": 20.07189178466797,
+    "rapporteur": 1.3283588886260986,
+    "total": 46.844626903533936
+  },
+  "errors": [],
+  "pipeline_success": true
+}

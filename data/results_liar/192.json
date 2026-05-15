@@ -1,0 +1,75 @@
+{
+  "article_id": 192,
+  "input": {
+    "id": 192,
+    "input_type": "claim_text",
+    "claim": "In 2011, NJ economy ranked 47th--at the bottom with Alabama, Mississippi Wyoming. Under Christie, NJ is falling behind.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "lou-greenwald"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.3,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement_vrai, avec une confiance de 0,30. Cela signifie que, dans l'ensemble, les affirmations de l'article sont vraisemblables, mais qu'il existe encore des incertitudes.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été vérifiées. La première affirmation, selon laquelle l'économie du New Jersey était classée 47e en 2011, est probablement vraie avec une confiance de 0,80. La deuxième affirmation, concernant les économies de l'Alabama, du Mississippi et du Wyoming étant classées près du fond avec le New Jersey en 2011, est incertaine avec une confiance de 0,40.\n\n## Analyse détaillée\nL'affirmation concernant le classement de l'économie du New Jersey en 2011 est étayée par plusieurs sources, notamment des sources fiables telles que PolitiFact, nj.com, nbcnewyork.com et njspotlightnews.org. Cependant, le manque d'une source hautement fiable empêche un verdict plus fort. L'affirmation concernant les économies de l'Alabama, du Mississippi et du Wyoming est incertaine en raison du manque de preuves directes et de l'utilisation de sources récentes qui ne traitent pas spécifiquement de 2011.\n\n## Sources principales\nLes sources utilisées pour vérifier les affirmations incluent des sources fiables telles que PolitiFact, nj.com, nbcnewyork.com et njspotlightnews.org, ainsi que d'autres sources d'information.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent le manque de sources hautement fiables pour certaines affirmations et l'utilisation de sources récentes qui ne traitent pas spécifiquement de la période en question. Cela peut affecter la confiance dans les verdicts et souligne la nécessité de poursuivre les recherches pour obtenir des informations plus précises.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "In 2011, New Jersey's economy ranked 47th.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "In 2011, Alabama, Mississippi, and Wyoming had economies ranked near the bottom along with New Jersey.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "In 2011, New Jersey's economy ranked 47th.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that New Jersey's economy ranked 47th in 2011 is supported by multiple sources, including fact_checker (PolitiFact) and other reliable sources (nj.com, nbcnewyork.com, njspotlightnews.org). Although the sources are not all highly reliable, the consistency of the information across different sources increases the confidence in the claim. However, the lack of a highly reliable source (such as mainstream media or academic_gov) that directly confirms the claim prevents a stronger verdict.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2012/jun/19/lou-greenwald/chris-christie-targeted-democrats-over-new-jersey-/",
+        "https://www.nj.com/news/index.ssf/2012/06/njs_economic_output_slipped_in.html",
+        "https://www.nbcnewyork.com/news/local/there_is_no__new_jersey_comeback_/1956058/",
+        "https://www.njspotlightnews.org/2013/01/13-01-16-sandy-aid-is-big-win-but-don-t-expect-a-katrina-sized-boom/"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "In 2011, Alabama, Mississippi, and Wyoming had economies ranked near the bottom along with New Jersey.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim about the economies of Alabama, Mississippi, and Wyoming being ranked near the bottom along with New Jersey in 2011 is not directly supported or contradicted by the provided evidence. Most of the evidence snippets discuss more recent economic data (2018, 2024, 2025) and do not specifically address the ranking in 2011. The sources are also mostly of 'other' type, which requires case-by-case judgment and does not provide a clear, authoritative stance on the claim.",
+      "sources_used": [
+        "https://countryeconomy.com/countries/usa-states/compare/alabama/new-jersey",
+        "https://www.reddit.com/r/MapPorn/comments/1munfvh/world_rank_of_us_states_in_gdp/",
+        "https://nchstats.com/us-states-ranked-by-gdp/",
+        "https://www.clarionledger.com/story/news/2025/06/28/california-biggest-us-state-gdp-how-mississippi-rank-best-economy/84307450007/",
+        "https://www.visualcapitalist.com/mapped-the-worlds-largest-economies-including-u-s-states/"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.3113021850585938e-05,
+    "extracteur": 0.43675708770751953,
+    "chercheur": 3.1224498748779297,
+    "analyste": 43.36671781539917,
+    "rapporteur": 43.009825706481934,
+    "total": 89.94100189208984
+  },
+  "errors": [],
+  "pipeline_success": true
+}

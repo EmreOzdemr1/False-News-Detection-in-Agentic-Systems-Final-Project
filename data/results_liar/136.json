@@ -1,0 +1,54 @@
+{
+  "article_id": 136,
+  "input": {
+    "id": 136,
+    "input_type": "claim_text",
+    "claim": "Bill White ...offered sanctuary to illegal immigrants.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "cathie-adams"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 0,90. Cela signifie que, selon les preuves examinées, les affirmations contenues dans l'article sont fausses.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée dans cet article. L'affirmation selon laquelle Bill White a offert un sanctuaire aux immigrants illégaux a été vérifiée et jugée fausse avec une confiance de 0,90.\n\n## Analyse détaillée\nL'analyse de l'affirmation concernant Bill White a révélé que les sources telles que pahousegop.com et repwhite.com suggèrent des efforts pour tenir les villes sanctuaires responsables des dommages et les arrêter, plutôt que de leur offrir un sanctuaire. De plus, des sources académiques et gouvernementales comme whitehouse.gov et congress.gov discutent des mesures pour faire appliquer la loi fédérale dans les juridictions qui restent des villes sanctuaires, ce qui implique que l'offre de sanctuaire n'est pas soutenue. Les preuves ne soutiennent pas l'affirmation, ce qui conduit à un verdict de 'faux'.\n\n## Sources principales\nLes sources utilisées pour cette analyse incluent des sites web gouvernementaux et des sources académiques, notamment pahousegop.com, repwhite.com, whitehouse.gov et congress.gov.\n\n## Limites de l'analyse\nLa principale limitation de cette analyse est qu'elle se base sur une seule affirmation et un nombre limité de sources. Une analyse plus approfondie avec davantage de sources et d'affirmations pourrait fournir une image plus complète de la véracité de l'article.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Bill White offered sanctuary to illegal immigrants.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Bill White offered sanctuary to illegal immigrants.",
+      "verdict": "faux",
+      "confidence": 0.9,
+      "reasoning": "The claim that Bill White offered sanctuary to illegal immigrants is contradicted by the evidence. Sources such as pahousegop.com and repwhite.com suggest that there are efforts to hold sanctuary cities liable for damages and stop them, rather than offering sanctuary. Additionally, academic_gov sources like whitehouse.gov and congress.gov discuss measures to enforce federal law in jurisdictions that remain sanctuary jurisdictions, implying that offering sanctuary is not supported. The evidence does not support the claim, leading to a verdict of 'faux'.",
+      "sources_used": [
+        "https://www.pahousegop.com/News-Print/1745/Latest-News/White-Bill-to-Hold-Sanctuary-Cities-Liable-for-Damages-Passes-State-House",
+        "https://www.whitehouse.gov/presidential-actions/2025/04/protecting-american-communities-from-criminal-aliens/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.4066696166992188e-05,
+    "extracteur": 0.2133469581604004,
+    "chercheur": 1.4082450866699219,
+    "analyste": 2.7013871669769287,
+    "rapporteur": 1.3116741180419922,
+    "total": 5.641422986984253
+  },
+  "errors": [],
+  "pipeline_success": true
+}

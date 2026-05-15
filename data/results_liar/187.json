@@ -1,0 +1,72 @@
+{
+  "article_id": 187,
+  "input": {
+    "id": 187,
+    "input_type": "claim_text",
+    "claim": "If the government shuts down, all military personnel will continue to serve and accrue pay but will not actually be paid until appropriations are available.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "cw-bill-young"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.75,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,75. Cela signifie que, sur la base des affirmations vérifiées, il est probable que l'article contienne des informations incorrectes.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été évaluées. La première affirmation, selon laquelle tous les militaires continueront à servir et à percevoir leur salaire en cas de fermeture du gouvernement, a été jugée probablement fausse avec une confiance de 0,80. La deuxième affirmation, selon laquelle les militaires ne seront pas payés jusqu'à ce que des fonds soient disponibles en cas de fermeture du gouvernement, a également été jugée probablement fausse, mais avec une confiance de 0,70.\n\n## Analyse détaillée\nL'analyse des sources utilisées pour vérifier ces affirmations montre que plusieurs sources, notamment des sources d'information mainstream et des sources gouvernementales, contredisent la première affirmation. Pour la deuxième affirmation, les sources sont mitigées, avec certaines sources suggérant que les militaires serviraient sans salaire jusqu'à ce que des fonds soient disponibles, tandis que d'autres sources contredisent cette affirmation.\n\n## Sources principales\nLes sources utilisées pour cette évaluation incluent des sites d'information en ligne tels que cbsnews.com, des sources gouvernementales telles que latta.house.gov, ainsi que des sources sociales telles que reddit.com.\n\n## Limites de l'analyse\nIl est important de noter que cette évaluation est basée sur un nombre limité d'affirmations et de sources. Il est possible que d'autres sources ou affirmations puissent modifier le verdict global de l'article. De plus, la confiance dans les verdicts peut varier en fonction de la qualité et de la fiabilité des sources utilisées.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "All military personnel will continue to serve and accrue pay if the government shuts down.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "Military personnel will not be paid until appropriations are available if the government shuts down.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "All military personnel will continue to serve and accrue pay if the government shuts down.",
+      "verdict": "probablement_faux",
+      "confidence": 0.8,
+      "reasoning": "The claim that all military personnel will continue to serve and accrue pay if the government shuts down is contradicted by multiple sources, including a mainstream news outlet (cbsnews.com) and academic_gov source (latta.house.gov), which state that military members would not receive pay during a shutdown but would be entitled to back pay after Congress passes funding. Other sources (usar.army.mil, thehill.com) also support this contradiction, while only one source (cbsnews.com) mentions the promise of back pay, indicating that accrual of pay during the shutdown is not guaranteed.",
+      "sources_used": [
+        "https://www.cbsnews.com/news/government-shutdown-impact-u-s-military/",
+        "https://www.usar.army.mil/Featured/Family-Programs/Government-Shutdown-Info-Resources/",
+        "https://latta.house.gov/faqgovernmentshutdown/military.htm",
+        "https://thehill.com/homenews/5536946-do-military-members-still-get-paid-during-a-government-shutdown/"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "Military personnel will not be paid until appropriations are available if the government shuts down.",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that military personnel will not be paid until appropriations are available if the government shuts down is contradicted by a social media post from a potentially knowledgeable source (reddit.com) and partially supported by other sources. However, an academic_gov source (latta.house.gov) suggests that military personnel would serve without pay until funds are available, which aligns with the claim. Given the mixed evidence, the verdict leans towards probablement_faux due to the presence of contradictory information from a source that claims personal experience with government shutdowns.",
+      "sources_used": [
+        "https://latta.house.gov/faqgovernmentshutdown/military.htm",
+        "https://www.reddit.com/r/AirForce/comments/1nq2cgy/if_the_government_shuts_down_on_sept_30_would_we/"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.9788742065429688e-05,
+    "extracteur": 0.3798251152038574,
+    "chercheur": 2.964625120162964,
+    "analyste": 43.41964888572693,
+    "rapporteur": 42.49524974822998,
+    "total": 89.26758217811584
+  },
+  "errors": [],
+  "pipeline_success": true
+}

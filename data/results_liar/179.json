@@ -1,0 +1,54 @@
+{
+  "article_id": 179,
+  "input": {
+    "id": 179,
+    "input_type": "claim_text",
+    "claim": "Says Rick Scott gave a deposition in which he invoked the Fifth Amendment 75 times about his dealings as head of Columbia/HCA hospital chain",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "florida-democratic-party"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement_vrai, avec une confiance de 0,80.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée, qui concerne le fait que Rick Scott a invoqué la Cinquième Amendment 75 fois lors d'une déposition en tant que chef de la chaîne d'hôpitaux Columbia/HCA. Cette affirmation a été jugée probablement vraie avec une confiance de 0,80.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé que plusieurs sources, notamment un vérificateur de faits (PolitiFact) et d'autres sources en ligne, soutiennent la claim. Bien que le vérificateur de faits ne confirme pas explicitement le nombre exact, il mentionne que Scott a pris la Cinquième Amendment à plusieurs reprises lors d'une déposition. Les publications sur les réseaux sociaux soutiennent également cette affirmation, mais leur fiabilité est plus faible.\n\n## Sources principales\nLes sources utilisées pour l'analyse incluent des vérificateurs de faits et des sources en ligne, mais pas de sources de médias mainstream de haute fiabilité.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est l'absence de sources de médias mainstream de haute fiabilité pour confirmer l'affirmation avec certitude. De plus, la fiabilité des publications sur les réseaux sociaux est plus faible, ce qui peut affecter la confiance dans le verdict.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Rick Scott gave a deposition in which he invoked the Fifth Amendment 75 times about his dealings as head of Columbia/HCA hospital chain",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Rick Scott gave a deposition in which he invoked the Fifth Amendment 75 times about his dealings as head of Columbia/HCA hospital chain",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that Rick Scott invoked the Fifth Amendment 75 times is supported by multiple sources, including a fact-checker (PolitiFact) and other online sources. While the fact-checker does not explicitly confirm the exact number, it does mention that Scott took the Fifth Amendment multiple times during a deposition. Social media posts also support this claim, but their reliability is lower. Mainstream media sources are not present in the evidence list to provide high reliability confirmation.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2014/jun/17/florida-democratic-party/rick-scott-took-5th-75-times-democratic-party-ad-s/",
+        "https://www.facebook.com/dvandygriff/posts/rick-scott-invoked-his-fifth-amendment-right-against-self-incrimination-75-times/26277874585183997/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.5974044799804688e-05,
+    "extracteur": 0.2644808292388916,
+    "chercheur": 1.8973991870880127,
+    "analyste": 43.52271890640259,
+    "rapporteur": 1.228281021118164,
+    "total": 46.91874289512634
+  },
+  "errors": [],
+  "pipeline_success": true
+}

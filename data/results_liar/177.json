@@ -1,0 +1,54 @@
+{
+  "article_id": 177,
+  "input": {
+    "id": 177,
+    "input_type": "claim_text",
+    "claim": "McCain lobbied for (a) $10-million pork project honoring conservative justice.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "barack-obama"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,80. Cela signifie que, selon les preuves disponibles, il est probable que les affirmations contenues dans l'article soient fausses.\n\n## Résumé des affirmations vérifiées\nSeule une affirmation a été évaluée dans cet article. Elle concerne le prétendu lobbying de McCain pour un projet de 10 millions de dollars pour honorer un juge conservateur. Cette affirmation a été jugée probablement fausse avec une confiance de 0,80.\n\n## Analyse détaillée\nL'affirmation selon laquelle McCain a plaidé en faveur d'un projet de 10 millions de dollars pour honorer un juge conservateur est contredite par des preuves provenant de sources de vérification des faits et de sources médiatiques principales. Ces sources décrivent McCain comme un opposant aux dépenses de type « pork-barrel ». Même si un post sur les réseaux sociaux suggère que McCain était impliqué dans un projet pour honorer le juge Rehnquist, cela est contrebalancé par les preuves contradictoires provenant de sources plus fiables.\n\n## Sources principales\nLes sources utilisées pour évaluer cette affirmation comprennent des sources de vérification des faits et des sources médiatiques principales, totalisant 2 sources.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations évaluées. Une analyse plus approfondie, incluant un plus grand éventail de sources et d'affirmations, pourrait fournir une image plus complète de l'exactitude de l'article.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "McCain lobbied for a $10-million pork project honoring a conservative justice.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "McCain lobbied for a $10-million pork project honoring a conservative justice.",
+      "verdict": "probablement_faux",
+      "confidence": 0.8,
+      "reasoning": "The claim that McCain lobbied for a $10-million pork project honoring a conservative justice is contradicted by evidence from fact_checker and mainstream sources, which portray McCain as an opponent of pork-barrel spending. While a social_media post suggests McCain was involved in a project to honor Justice Rehnquist, this is outweighed by the contradictory evidence from more reliable sources.",
+      "sources_used": [
+        "https://www.politifact.com/article/2008/sep/16/mccains-pork-project/",
+        "https://www.cbsnews.com/news/mccain-mocks-farm-bill-pork-on-senate-floor/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "fr"
+  },
+  "timings": {
+    "collecteur": 1.0013580322265625e-05,
+    "extracteur": 0.42589592933654785,
+    "chercheur": 1.8351631164550781,
+    "analyste": 2.8708550930023193,
+    "rapporteur": 1.432474136352539,
+    "total": 6.570373296737671
+  },
+  "errors": [],
+  "pipeline_success": true
+}

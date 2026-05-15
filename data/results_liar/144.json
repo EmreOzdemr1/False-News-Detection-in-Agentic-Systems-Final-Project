@@ -1,0 +1,54 @@
+{
+  "article_id": 144,
+  "input": {
+    "id": 144,
+    "input_type": "claim_text",
+    "claim": "The White House had a live video feed of the Benghazi attacks as they occurred.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "david-dewhurst"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 0,90. Cela signifie que les affirmations contenues dans l'article sont fausses ou trompeuses.\n\n## Résumé des affirmations vérifiées\nSeule une affirmation a été évaluée dans cet article. L'affirmation selon laquelle la Maison Blanche avait un flux vidéo en direct des attaques de Benghazi au fur et à mesure qu'elles se produisaient a été jugée fausse avec une confiance de 0,90.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé que les sources de vérification des faits, notamment Snopes et PolitiFact, ont contradictoirement l'affirmation. Ces sources ont mené une enquête approfondie et n'ont trouvé aucune preuve pour étayer cette affirmation. Les sources principales et universitaires ne fournissent pas non plus de preuve directe pour étayer l'affirmation.\n\n## Sources principales\nLes sources utilisées pour évaluer l'affirmation incluent des sites de vérification des faits tels que Snopes et PolitiFact, ainsi que des sources universitaires et gouvernementales.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur une seule affirmation évaluée. Il est possible que d'autres affirmations contenues dans l'article soient vraies ou fausses, mais elles n'ont pas été évaluées dans le cadre de cette analyse.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The White House had a live video feed of the Benghazi attacks as they occurred.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The White House had a live video feed of the Benghazi attacks as they occurred.",
+      "verdict": "faux",
+      "confidence": 0.9,
+      "reasoning": "The claim that the White House had a live video feed of the Benghazi attacks as they occurred is contradicted by fact-checker sources, including Snopes and PolitiFact, which have thoroughly investigated the matter and found no evidence to support this claim. Mainstream and academic_gov sources do not provide any direct evidence to support the claim, and their snippets do not address the specific issue of a live video feed. Given the authoritative nature of fact-checker sources, their contradiction of the claim outweighs any potential support from other sources.",
+      "sources_used": [
+        "https://www.snopes.com/fact-check/white-house-benghazi-response/",
+        "https://www.politifact.com/article/2014/may/16/fact-checking-benghazi-our-most-recent-round/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.71661376953125e-05,
+    "extracteur": 0.23594903945922852,
+    "chercheur": 1.2602272033691406,
+    "analyste": 6.9599549770355225,
+    "rapporteur": 2.2973570823669434,
+    "total": 10.760867834091187
+  },
+  "errors": [],
+  "pipeline_success": true
+}

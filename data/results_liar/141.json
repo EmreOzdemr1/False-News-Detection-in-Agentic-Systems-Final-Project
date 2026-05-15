@@ -1,0 +1,53 @@
+{
+  "article_id": 141,
+  "input": {
+    "id": 141,
+    "input_type": "claim_text",
+    "claim": "Says Houston National Cemetery is preventing Christian prayers from being said at military funerals.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "america"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 0.9,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 0,90. Cela signifie que les affirmations contenues dans l'article sont fausses.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans le cadre de cette vérification. L'affirmation selon laquelle le cimetière national de Houston empêche les prières chrétiennes d'être dites lors des funérailles militaires a été jugée fausse avec une confiance de 0,90.\n\n## Analyse détaillée\nL'analyse a révélé que l'affirmation selon laquelle le cimetière national de Houston empêche les prières chrétiennes d'être dites lors des funérailles militaires est contredite par le vérificateur de faits Politifact, qui a déterminé que cette affirmation est fausse. Bien que certains posts sur les réseaux sociaux et d'autres sources puissent soutenir l'affirmation, le verdict du vérificateur de faits autorisé prime.\n\n## Sources principales\nLes sources utilisées pour cette vérification incluent des vérificateurs de faits tels que Politifact, ainsi que des sources médiatiques mainstream fiables.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur une seule affirmation évaluée. Il est possible que d'autres affirmations contenues dans l'article soient vraies ou fausses, mais elles n'ont pas été évaluées dans le cadre de cette vérification.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Houston National Cemetery is preventing Christian prayers from being said at military funerals.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Houston National Cemetery is preventing Christian prayers from being said at military funerals.",
+      "verdict": "faux",
+      "confidence": 0.9,
+      "reasoning": "The claim that Houston National Cemetery is preventing Christian prayers from being said at military funerals is contradicted by fact-checker Politifact, which determined that this statement is false. While some social media posts and other sources may support the claim, the authoritative fact-checker's verdict takes precedence. Mainstream media and other reliable sources also do not confirm the claim, further supporting the conclusion that it is false.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2013/aug/06/america/foramerica-says-houston-national-cemetery-preventi/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.7881393432617188e-05,
+    "extracteur": 0.25948500633239746,
+    "chercheur": 1.6935560703277588,
+    "analyste": 24.52288007736206,
+    "rapporteur": 20.783764123916626,
+    "total": 47.26715612411499
+  },
+  "errors": [],
+  "pipeline_success": true
+}

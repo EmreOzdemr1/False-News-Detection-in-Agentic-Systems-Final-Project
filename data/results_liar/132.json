@@ -1,0 +1,54 @@
+{
+  "article_id": 132,
+  "input": {
+    "id": 132,
+    "input_type": "claim_text",
+    "claim": "Lindsay Parkhurst wants to take away programs like Social Security and Medicare that seniors have earned throughout their lifetimes.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "katherine-cloonen"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,80. Cela signifie que, selon les informations vérifiées, il est probable que les affirmations contenues dans l'article soient fausses.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans cet article. L'affirmation selon laquelle Lindsay Parkhurst veut supprimer des programmes comme la Sécurité sociale et Medicare a été jugée probablement fausse avec une confiance de 0,80.\n\n## Analyse détaillée\nL'analyse de l'affirmation concernant Lindsay Parkhurst a révélé que les sources de vérification des faits (comme politifact.com) contredisent cette affirmation, suggérant qu'elle est probablement fausse. Même si plusieurs publications sur les réseaux sociaux soutiennent l'affirmation, leur faible fiabilité par rapport aux sources de vérification des faits conduit à la conclusion que l'affirmation est probablement fausse.\n\n## Sources principales\nLes sources utilisées pour cette évaluation incluent des sites de vérification des faits tels que politifact.com, qui offrent une évaluation plus crédible de la situation.\n\n## Limites de l'analyse\nLes limites de cette analyse incluent le nombre limité d'affirmations évaluées et la dépendance à l'égard de sources spécifiques pour la vérification des faits. Une analyse plus approfondie avec plus de sources et d'affirmations pourrait fournir une image plus complète de la véracité de l'article.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Lindsay Parkhurst wants to take away programs like Social Security and Medicare.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Lindsay Parkhurst wants to take away programs like Social Security and Medicare.",
+      "verdict": "probablement_faux",
+      "confidence": 0.8,
+      "reasoning": "The claim that Lindsay Parkhurst wants to take away programs like Social Security and Medicare is contradicted by fact-checker sources (politifact.com), which suggests that such claims are likely false. Although multiple social media posts support the claim, their low reliability compared to fact-checkers leads to the conclusion that the claim is probably false. The fact-checker sources provide a more credible assessment of the situation, outweighing the social media posts.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2016/oct/13/katherine-cloonen/cloonen-says-her-gop-opponent-wants-strip-seniors/",
+        "https://www.politifact.com/personalities/lindsay-parkhurst/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.5020370483398438e-05,
+    "extracteur": 0.24509787559509277,
+    "chercheur": 1.2373559474945068,
+    "analyste": 42.98326230049133,
+    "rapporteur": 1.332840919494629,
+    "total": 45.804320096969604
+  },
+  "errors": [],
+  "pipeline_success": true
+}

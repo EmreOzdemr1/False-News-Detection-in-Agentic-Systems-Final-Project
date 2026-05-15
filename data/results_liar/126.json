@@ -1,0 +1,54 @@
+{
+  "article_id": 126,
+  "input": {
+    "id": 126,
+    "input_type": "claim_text",
+    "claim": "The Jewish holiday Purim is \"their version of Halloween here.\"",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "john-mccain"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,80. Cela signifie que, selon nos vérifications, il est peu probable que les affirmations contenues dans l'article soient exactes.\n\n## Résumé des affirmations vérifiées\nSeule une affirmation a été évaluée dans cet article, à savoir que la fête juive de Pourim est la version juive d'Halloween. Cette affirmation a été jugée probablement fausse avec une confiance de 0,80.\n\n## Analyse détaillée\nL'affirmation selon laquelle Pourim est la version juive d'Halloween a été analysée en profondeur. Bien que certaines sources, notamment sur les réseaux sociaux et quelques sites web, fassent cette comparaison en raison de similitudes dans le port de costumes, la majorité des sources fiables, telles que Chabad.org et d'autres sites éducatifs juifs, contredisent cette affirmation. Ces sources soulignent la signification unique et les traditions de Pourim, au-delà du simple port de costumes, et mettent en évidence la distinction entre les deux fêtes.\n\n## Sources principales\nLes sources utilisées pour cette analyse incluent des sites web éducatifs juifs tels que Chabad.org, qui fournissent des informations précises et fiables sur la fête de Pourim et ses traditions.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le nombre restreint d'affirmations évaluées. Une analyse plus approfondie avec un plus grand nombre d'affirmations pourrait fournir une image plus complète de l'exactitude de l'article.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The Jewish holiday Purim is their version of Halloween.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The Jewish holiday Purim is their version of Halloween.",
+      "verdict": "probablement_faux",
+      "confidence": 0.8,
+      "reasoning": "While some sources, including social media and a few other websites, compare Purim to Halloween due to similarities in dressing up, the majority of reliable sources, such as Chabad.org and other Jewish educational websites, contradict this claim, stating that Purim has its own unique significance and traditions beyond mere costume-wearing. These sources emphasize the distinction between the two holidays, suggesting that the comparison to Halloween oversimplifies or misrepresents the nature of Purim.",
+      "sources_used": [
+        "https://18doors.org/purim-is-not-a-jewish-halloween/",
+        "https://www.chabad.org/holidays/purim/article_cdo/aid/5846097/jewish/Why-Purim-Isnt-The-Jewish-Halloween.htm"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.6927719116210938e-05,
+    "extracteur": 1.3001489639282227,
+    "chercheur": 1.2553400993347168,
+    "analyste": 6.777246952056885,
+    "rapporteur": 1.3138480186462402,
+    "total": 10.653517961502075
+  },
+  "errors": [],
+  "pipeline_success": true
+}

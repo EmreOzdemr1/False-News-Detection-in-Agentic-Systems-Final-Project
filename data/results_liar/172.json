@@ -1,0 +1,57 @@
+{
+  "article_id": 172,
+  "input": {
+    "id": 172,
+    "input_type": "claim_text",
+    "claim": "The United States death rate is two-and-a-half times higher for those who do not have a high school education.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "regina-benjamin"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.4,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,40. Cela signifie que les preuves disponibles ne permettent pas de confirmer ou d'infirmer de manière définitive les affirmations présentées.\n\n## Résumé des affirmations vérifiées\nUn total de 1 affirmation a été évaluée. L'affirmation selon laquelle le taux de mortalité aux États-Unis est deux fois et demi plus élevé pour ceux qui n'ont pas de diplôme d'études secondaires a reçu un verdict incertain, avec une confiance de 0,40.\n\n## Analyse détaillée\nL'analyse a révélé que les sources utilisées pour évaluer l'affirmation sont de fiabilité mixte et ne comprennent pas de vérificateurs de faits ou de sources universitaires hautement fiables qui abordent directement l'affirmation. Les sources disponibles discutent des disparités dans les taux de mortalité liées à l'éducation ou à d'autres facteurs, mais aucune ne traite spécifiquement de l'affirmation concernant le taux de mortalité aux États-Unis et le diplôme d'études secondaires.\n\n## Sources principales\nLes sources utilisées pour l'analyse sont au nombre de 5, mais aucune d'entre elles n'est considérée comme une source de haute fiabilité ou un vérificateur de faits.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le manque de sources fiables et directes qui traitent spécifiquement de l'affirmation en question. Cela rend difficile l'établissement d'un verdict définitif sur la véracité de l'affirmation.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The United States death rate is two-and-a-half times higher for those who do not have a high school education.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The United States death rate is two-and-a-half times higher for those who do not have a high school education.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim that the United States death rate is two-and-a-half times higher for those who do not have a high school education is not directly supported or contradicted by the provided evidence. While some sources discuss disparities in death rates related to education or other factors, none directly address the specific claim about the US death rate and high school education. The sources used are of mixed reliability, with no fact-checkers or highly reliable academic sources directly addressing the claim.",
+      "sources_used": [
+        "https://www.foxnews.com/us/cancer-death-rate-gap-widens-based-on-education",
+        "https://www.sciencedaily.com/releases/2012/12/121205200208.htm",
+        "https://pubmed.ncbi.nlm.nih.gov/30817955",
+        "https://www.prb.org/resource/education-and-occupation-separates-two-kinds-of-immigrants-in-the-united-states",
+        "https://www.theguardian.com/australia-news/2022/feb/17/covid-death-rate-three-times-higher-among-migrants-than-those-born-in-australia"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.5020370483398438e-05,
+    "extracteur": 0.30478787422180176,
+    "chercheur": 8.817831039428711,
+    "analyste": 1.1394388675689697,
+    "rapporteur": 37.066770792007446,
+    "total": 47.33476972579956
+  },
+  "errors": [],
+  "pipeline_success": true
+}

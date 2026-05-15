@@ -1,0 +1,54 @@
+{
+  "article_id": 137,
+  "input": {
+    "id": 137,
+    "input_type": "claim_text",
+    "claim": "Says Josh Mandel bet against Ohio families",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "workers-voice"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.4,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,40. Cela signifie que les preuves fournies ne permettent pas de confirmer ou d'infirmer de manière définitive les affirmations contenues dans l'article.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée : « Josh Mandel a parié contre les familles de l'Ohio ». Le verdict pour cette affirmation est également incertain, avec une confiance de 0,40. Les preuves fournies ne soutiennent ni ne contredisent directement cette affirmation.\n\n## Analyse détaillée\nL'analyse a révélé que les sources utilisées sont de fiabilité variable. Les sources principales et universitaires/gouvernementales fournissent des informations plus crédibles, mais elles ne sont pas directement pertinentes pour l'affirmation. Les sources des médias sociaux sont de faible fiabilité et ne fournissent pas de preuves concluantes.\n\n## Sources principales\nLes sources utilisées pour l'analyse comprennent des sources principales, des sources universitaires/gouvernementales et des sources de médias sociaux. Cependant, aucune de ces sources ne fournit de preuves directes pour soutenir ou contredire l'affirmation.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le manque de preuves directes pour soutenir ou contredire l'affirmation. Les sources utilisées sont de fiabilité variable et ne fournissent pas d'informations suffisantes pour prendre une décision éclairée sur la véracité de l'affirmation.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Josh Mandel bet against Ohio families",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Josh Mandel bet against Ohio families",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim that Josh Mandel bet against Ohio families is not directly supported or contradicted by the provided evidence. While there are mentions of Josh Mandel's personal and professional life, including his divorce case and political campaigns, none of the evidence pieces directly address the claim. The sources used are of varying reliability, with mainstream and academic_gov sources providing more credible information, but not directly relevant to the claim. Social media sources are of low reliability and do not provide conclusive evidence.",
+      "sources_used": [
+        "https://www.cbsnews.com/pittsburgh/news/ex-ohio-treasurer-josh-mandel-has-been-threatened-with-jail-time-in-his-divorce-case-2/",
+        "https://www.nbc4i.com/news/politics/republican-josh-mandel-drops-out-of-ohio-senate-race-for-family-health-issue/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "fr"
+  },
+  "timings": {
+    "collecteur": 1.1920928955078125e-05,
+    "extracteur": 0.2574770450592041,
+    "chercheur": 1.0675678253173828,
+    "analyste": 7.849387884140015,
+    "rapporteur": 1.2708837985992432,
+    "total": 10.4527268409729
+  },
+  "errors": [],
+  "pipeline_success": true
+}

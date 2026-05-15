@@ -1,0 +1,105 @@
+{
+  "article_id": 122,
+  "input": {
+    "id": 122,
+    "input_type": "claim_text",
+    "claim": "The Employment Non-Discrimination Act discriminates against Christian daycare, Christian parents, Christian business owners, and the rights of religious freedom.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "traditional-values-coalition"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 0.56,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 0,56. Cela signifie que, après avoir évalué les quatre affirmations, nous concluons que l'article contient des informations incorrectes.\n\n## Résumé des affirmations vérifiées\nLes quatre affirmations ont été évaluées et les verdicts sont les suivants :\n- L'affirmation selon laquelle la loi sur la non-discrimination en matière d'emploi discrimine contre les garderies chrétiennes est probablement fausse (confiance : 0,70).\n- L'affirmation selon laquelle la loi sur la non-discrimination en matière d'emploi discrimine contre les parents chrétiens est probablement fausse (confiance : 0,70).\n- L'affirmation selon laquelle la loi sur la non-discrimination en matière d'emploi discrimine contre les propriétaires d'entreprises chrétiens est probablement fausse (confiance : 0,70).\n- L'affirmation selon laquelle la loi sur la non-discrimination en matière d'emploi discrimine contre les droits de la liberté religieuse est fausse (confiance : 0,90).\n\n## Analyse détaillée\nLes sources utilisées pour évaluer ces affirmations incluent des sites gouvernementaux, des sources universitaires et des sites web d'information. Les preuves suggèrent que la loi sur la non-discrimination en matière d'emploi vise à protéger les employés contre la discrimination fondée sur l'orientation sexuelle et l'identité de genre, tout en considérant les droits des organisations religieuses.\n\n## Sources principales\nLes sources principales utilisées pour cette évaluation incluent des sites gouvernementaux tels que eeoc.gov, firstamendment.mtsu.edu et lira.bc.edu, ainsi que des sites web d'information tels que childcarenj.gov et employmentlawletter.com.\n\n## Limites de l'analyse\nLes limites de cette analyse incluent la disponibilité des sources et la fiabilité des informations trouvées en ligne. Il est possible que certaines informations ne soient pas accessibles ou ne soient pas représentatives de la situation actuelle.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The Employment Non-Discrimination Act discriminates against Christian daycare.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "The Employment Non-Discrimination Act discriminates against Christian parents.",
+      "language": "en"
+    },
+    {
+      "id": 3,
+      "text": "The Employment Non-Discrimination Act discriminates against Christian business owners.",
+      "language": "en"
+    },
+    {
+      "id": 4,
+      "text": "The Employment Non-Discrimination Act discriminates against the rights of religious freedom.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The Employment Non-Discrimination Act discriminates against Christian daycare.",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that the Employment Non-Discrimination Act discriminates against Christian daycare is not supported by the evidence. While some sources suggest that religious schools may have certain exemptions or limitations on discrimination claims, there is no clear indication that the Act itself discriminates against Christian daycare. In fact, sources like childcarenj.gov and employmentlawletter.com provide information on non-discrimination policies and laws that protect against discrimination, rather than promoting it. Social media sources like reddit.com and youtube.com provide anecdotal evidence but are not reliable for verifying the claim.",
+      "sources_used": [
+        "https://www.childcarenj.gov/Footer/Division/Non-Discrimination",
+        "https://www.acsi.org/docs/default-source/website-publishing/school-services/steps-to-school-improvement/standard-4/religious_hiring-llu-kasper-and-johnson.pdf?sfvrsn=d9b18dff_2",
+        "https://www.employmentlawletter.com/2020/07/u-s-supreme-court-limits-employees-rights-to-bring-discrimination-claims-against-religious-schools/"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "The Employment Non-Discrimination Act discriminates against Christian parents.",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that the Employment Non-Discrimination Act discriminates against Christian parents is not supported by the evidence. The academic_gov sources (eeoc.gov, firstamendment.mtsu.edu, lira.bc.edu) provide information on employment discrimination and the protections provided by Title VII, but do not suggest that the Act discriminates against Christian parents. In fact, the sources suggest that the Act aims to protect employees from discrimination based on sexual orientation and gender identity, while also considering the rights of religious organizations. The other sources (fedsoc.org, au.org) provide some context, but do not provide conclusive evidence to support the claim.",
+      "sources_used": [
+        "https://www.eeoc.gov/religious-discrimination",
+        "https://firstamendment.mtsu.edu/article/discrimination-by-religious-organizations/",
+        "https://lira.bc.edu/work/ns/3d6f5261-e638-4f9c-a3c7-733e365ed017"
+      ]
+    },
+    {
+      "claim_id": 3,
+      "claim_text": "The Employment Non-Discrimination Act discriminates against Christian business owners.",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that the Employment Non-Discrimination Act discriminates against Christian business owners is contradicted by evidence from academic_gov and other sources, which indicate that federal laws protect employees from discrimination based on religion and require employers to accommodate religious practices. While some social_media and other sources suggest instances of discrimination against Christian groups, these do not necessarily imply that the Act itself discriminates against Christian business owners. The weight of evidence from more reliable sources suggests that the claim is likely false.",
+      "sources_used": [
+        "https://www.commerce.gov/cr/reports-and-resources/discrimination-quick-facts/religious-discrimination",
+        "https://sanfordheisler.com/employment-law/discrimination-harassment/religious-discrimination/"
+      ]
+    },
+    {
+      "claim_id": 4,
+      "claim_text": "The Employment Non-Discrimination Act discriminates against the rights of religious freedom.",
+      "verdict": "faux",
+      "confidence": 0.9,
+      "reasoning": "The claim that the Employment Non-Discrimination Act discriminates against the rights of religious freedom is contradicted by multiple academic_gov sources, including the U.S. Department of Commerce, the U.S. Department of Justice, and the U.S. Department of Labor, which all emphasize the protection of religious freedom in the workplace. These sources indicate that it is illegal to discriminate based on religion in employment and that employers must make reasonable accommodations for employees' religious beliefs.",
+      "sources_used": [
+        "https://www.commerce.gov/cr/reports-and-resources/discrimination-quick-facts/religious-discrimination",
+        "https://www.justice.gov/crt/combating-religious-discrimination-and-protecting-religious-freedom-16",
+        "https://www.dol.gov/agencies/oasam/civil-rights-center/internal/policies/religious-discrimination-accommodation"
+      ]
+    }
+  ],
+  "evidence_count": 20,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.0251998901367188e-05,
+    "extracteur": 0.3928060531616211,
+    "chercheur": 4.842752933502197,
+    "analyste": 16.1396541595459,
+    "rapporteur": 4.546437978744507,
+    "total": 25.927963972091675
+  },
+  "errors": [],
+  "pipeline_success": true
+}

@@ -1,0 +1,86 @@
+{
+  "article_id": 195,
+  "input": {
+    "id": 195,
+    "input_type": "claim_text",
+    "claim": "In the past two years in Congress, Ive written more bills, passed more amendments on the floor of the House and enacted more of my bills into law than any other member of the House.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "alan-grayson"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.4,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,40. Cela signifie que les affirmations vérifiées ne sont ni clairement vraies ni clairement fausses, et qu'il est difficile de déterminer leur exactitude en raison du manque de preuves solides.\n\n## Résumé des affirmations vérifiées\nLes trois affirmations vérifiées concernent les réalisations du speaker de la Chambre des représentants au Congrès. Les affirmations portent sur le nombre de projets de loi écrits, de amendements adoptés et de lois promulguées. Malheureusement, les preuves disponibles sont insuffisantes pour confirmer ou infirmer ces affirmations, ce qui conduit à un verdict incertain pour chacune d'elles.\n\n## Analyse détaillée\nL'analyse détaillée des affirmations montre que les sources utilisées sont souvent de faible fiabilité ou ne fournissent pas d'informations directes sur les affirmations. Les sources autorisées, telles que congress.gov, ne fournissent pas de preuves concluantes, tandis que les sources de réseaux sociaux sont considérées comme peu fiables. Il est donc difficile de déterminer l'exactitude des affirmations en raison du manque de preuves solides.\n\n## Sources principales\nLes sources principales utilisées pour cette analyse sont limitées et ne fournissent pas d'informations suffisantes pour confirmer ou infirmer les affirmations. Il est nécessaire de consulter des sources plus autorisées et plus complètes pour déterminer l'exactitude des affirmations.\n\n## Limites de l'analyse\nLes limites de l'analyse sont principalement liées au manque de preuves solides et à la faible fiabilité des sources utilisées. Il est donc important de poursuivre les recherches et de consulter des sources plus autorisées pour déterminer l'exactitude des affirmations et fournir un verdict plus clair.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "In the past two years in Congress, the speaker has written more bills than any other member of the House.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "In the past two years in Congress, the speaker has passed more amendments on the floor of the House than any other member of the House.",
+      "language": "en"
+    },
+    {
+      "id": 3,
+      "text": "In the past two years in Congress, the speaker has enacted more of their bills into law than any other member of the House.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "In the past two years in Congress, the speaker has written more bills than any other member of the House.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim that the speaker has written more bills than any other member of the House in the past two years is not supported by authoritative fact-checker sources. While some sources provide information on the number of bills introduced in Congress, they do not specifically address the claim about the speaker. The evidence is mixed and mostly from low-reliability sources, making it difficult to determine the accuracy of the claim.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2015/jul/14/alan-grayson/alan-grayson-says-he-holds-record-passing-bills-an",
+        "https://rollcall.com/2020/01/22/congress-saw-more-bills-introduced-in-2019-than-it-has-in-40-years-but-few-passed"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "In the past two years in Congress, the speaker has passed more amendments on the floor of the House than any other member of the House.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim about the speaker passing more amendments on the floor of the House than any other member is not directly supported or contradicted by the provided evidence. While some sources like congress.gov could potentially hold relevant information, the snippets do not directly address the claim. Social media sources, which are of low reliability, do not provide conclusive evidence. Therefore, the evidence is insufficient to make a definitive judgment.",
+      "sources_used": [
+        "https://www.congress.gov/congressional-record/volume-167/issue-195/house-section/article/H6213-1",
+        "https://www.youtube.com/watch?v=kkJqil6bapU"
+      ]
+    },
+    {
+      "claim_id": 3,
+      "claim_text": "In the past two years in Congress, the speaker has enacted more of their bills into law than any other member of the House.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim that the speaker has enacted more of their bills into law than any other member of the House is not directly supported or contradicted by the provided evidence. While some sources discuss the productivity of the 118th Congress, none specifically compare the speaker's record to other members. The only relevant information comes from source [3], which mentions a different congressman having the 2nd most laws enacted, but does not provide information about the speaker. Therefore, the evidence is insufficient to make a definitive judgment.",
+      "sources_used": [
+        "https://www.newsnationnow.com/politics/118th-congress-least-productive-over-30-years/",
+        "http://neguse.house.gov/media/press-releases/rep-neguse-recognized-nationally-having-2nd-most-laws-enacted-entire-house"
+      ]
+    }
+  ],
+  "evidence_count": 15,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 2.2172927856445312e-05,
+    "extracteur": 0.5058920383453369,
+    "chercheur": 9.516962766647339,
+    "analyste": 8.153029203414917,
+    "rapporteur": 1.6814138889312744,
+    "total": 19.864192008972168
+  },
+  "errors": [],
+  "pipeline_success": true
+}

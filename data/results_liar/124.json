@@ -1,0 +1,54 @@
+{
+  "article_id": 124,
+  "input": {
+    "id": 124,
+    "input_type": "claim_text",
+    "claim": "When Mitt Romney chose Paul Ryan as his vice-presidential running mate, that was the end of Romneys chances to win.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "donald-trump"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.95,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,95.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : Mitt Romney a choisi Paul Ryan comme colistier pour la vice-présidence. Cette affirmation a été vérifiée comme vraie avec une confiance de 0,95.\n\n## Analyse détaillée\nL'affirmation selon laquelle Mitt Romney a choisi Paul Ryan comme colistier pour la vice-présidence est étayée par de multiples sources mainstream, notamment NPR et The Guardian, qui sont très fiables pour confirmer les événements. Les sources de médias sociaux, telles que YouTube, soutiennent également l'affirmation, mais leur fiabilité est plus faible. Cependant, le consensus entre les pièces de preuve, en particulier celles provenant de sources mainstream, confirme l'affirmation.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent NPR et The Guardian, qui sont considérées comme des sources fiables.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle ne prend en compte qu'une seule affirmation et deux sources. Une analyse plus approfondie pourrait nécessiter l'examen de davantage de sources et d'affirmations pour obtenir une image plus complète de la véracité de l'article.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Mitt Romney chose Paul Ryan as his vice-presidential running mate",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Mitt Romney chose Paul Ryan as his vice-presidential running mate",
+      "verdict": "vrai",
+      "confidence": 0.95,
+      "reasoning": "The claim that Mitt Romney chose Paul Ryan as his vice-presidential running mate is supported by multiple mainstream sources, including NPR and The Guardian, which are highly reliable for confirming events. Social media sources, such as YouTube, also support the claim, but their reliability is lower. However, the consensus among the evidence pieces, particularly from mainstream sources, confirms the claim.",
+      "sources_used": [
+        "https://www.npr.org/sections/thetwo-way/2012/08/10/158606908/mitt-romney-to-announce-running-mate-saturday",
+        "https://www.theguardian.com/world/2012/aug/11/romney-vice-president-paul-ryan"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.4781951904296875e-05,
+    "extracteur": 0.2370150089263916,
+    "chercheur": 1.2284629344940186,
+    "analyste": 0.5863690376281738,
+    "rapporteur": 1.0451147556304932,
+    "total": 3.10227108001709
+  },
+  "errors": [],
+  "pipeline_success": true
+}

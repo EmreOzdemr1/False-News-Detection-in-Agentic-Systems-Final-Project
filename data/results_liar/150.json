@@ -1,0 +1,54 @@
+{
+  "article_id": 150,
+  "input": {
+    "id": 150,
+    "input_type": "claim_text",
+    "claim": "Says Mitt Romney refused to say whether hed sign the Lilly Ledbetter bill.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "barack-obama"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement_vrai, avec une confiance de 0,80. Cela signifie que, sur la base des informations disponibles, il est probable que les affirmations contenues dans l'article soient vraies.\n\n## Résumé des affirmations vérifiées\nUn total de 1 affirmation a été évaluée. L'affirmation selon laquelle Mitt Romney a refusé de dire s'il signerait le projet de loi Lilly Ledbetter a été jugée probablement_vrai avec une confiance de 0,80.\n\n## Analyse détaillée\nL'analyse de l'affirmation concernant Mitt Romney et le projet de loi Lilly Ledbetter révèle que plusieurs sources, y compris des vérificateurs de faits comme Politifact et d'autres médias, corroborent cette affirmation. Même si les publications sur les réseaux sociaux, comme celle du compte Twitter de Barack Obama, ne sont pas très fiables en elles-mêmes, le fait qu'elles soient corroborées par des sources plus autorisées confère une crédibilité à l'affirmation.\n\n## Sources principales\nLes sources utilisées pour évaluer cette affirmation comprennent des vérificateurs de faits et des médias d'information, totalisant 2 sources.\n\n## Limites de l'analyse\nLes limites de cette analyse incluent la disponibilité des sources et la fiabilité des informations accessibles au moment de l'évaluation. Il est possible que de nouvelles informations ou des sources supplémentaires puissent modifier le verdict ou la confiance dans le verdict.\n",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Mitt Romney refused to say whether he would sign the Lilly Ledbetter bill.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Mitt Romney refused to say whether he would sign the Lilly Ledbetter bill.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that Mitt Romney refused to say whether he would sign the Lilly Ledbetter bill is supported by multiple sources, including fact-checkers like Politifact and other news outlets. While social media posts like the one from Barack Obama's Twitter account may not be highly reliable on their own, the fact that they are corroborated by more authoritative sources lends credibility to the claim. The presence of fact-checker sources that do not outright contradict the claim but rather provide context to Romney's stance on the Lilly Ledbetter Act suggests that the claim has a basis in truth.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2012/oct/17/barack-obama/obama-mitt-romney-refused-say-whether-he-supports-/",
+        "https://www.huffpost.com/entry/mitt-romney-lilly-ledbetter_n_1973446"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.1920928955078125e-05,
+    "extracteur": 0.3307819366455078,
+    "chercheur": 1.6326642036437988,
+    "analyste": 39.84019207954407,
+    "rapporteur": 5.467676877975464,
+    "total": 47.277501344680786
+  },
+  "errors": [],
+  "pipeline_success": true
+}

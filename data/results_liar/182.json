@@ -1,0 +1,70 @@
+{
+  "article_id": 182,
+  "input": {
+    "id": 182,
+    "input_type": "claim_text",
+    "claim": "In the mid 1990s, in our state, (Florida was) No. 1 in violent crime in America. ... The only concern I had was for the citizens of Florida, who were subjected to a violent crime every three minutes and 45 seconds.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "charlie-crist"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.33,
+  "final_report": "\n# Rapport de vérification des faits\n## Verdict global\nLe verdict global de l'article est probablement_vrai, avec une confiance de 0,33.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été évaluées. La première affirmation, selon laquelle la Floride était en tête des crimes violents en Amérique au milieu des années 1990, a été jugée vraie avec une confiance de 0,90. La deuxième affirmation, selon laquelle un crime violent se produisait tous les trois minutes et 45 secondes en Floride au milieu des années 1990, est considérée comme incertaine avec une confiance de 0,40.\n\n## Analyse détaillée\nL'affirmation selon laquelle la Floride était en tête des crimes violents en Amérique au milieu des années 1990 est étayée par des preuves provenant de sources telles que politifact.com et sun-sentinel.com, qui fournissent des statistiques provenant des rapports uniformes de criminalité du FBI. L'affirmation selon laquelle un crime violent se produisait tous les trois minutes et 45 secondes en Floride au milieu des années 1990 n'est pas directement étayée ou contredite par les preuves fournies.\n\n## Sources principales\nLes sources utilisées pour évaluer les affirmations incluent politifact.com, sun-sentinel.com, leg.state.nv.us et en.wikipedia.org.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent le manque de preuves directes pour étayer ou contredire certaines affirmations, ainsi que la variabilité de la qualité et de la fiabilité des sources utilisées.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "In the mid 1990s, Florida was No. 1 in violent crime in America.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "In the mid 1990s, a violent crime occurred every three minutes and 45 seconds in Florida.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "In the mid 1990s, Florida was No. 1 in violent crime in America.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that Florida was No. 1 in violent crime in America in the mid 1990s is supported by evidence from fact_checker source politifact.com and other sources such as sun-sentinel.com, which provide statistics from the FBI's Uniform Crime Reports. While the sources used are not all fact-checkers or mainstream media, the consistency of the information across multiple sources, including one fact-checker, lends credibility to the claim. The evidence from leg.state.nv.us and en.wikipedia.org further corroborates the high crime rates in Florida during that period.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2016/sep/20/charlie-crist/charlie-crist-says-florida-was-no-1-violent-crime/",
+        "https://www.sun-sentinel.com/1991/08/13/florida-crimes-top-in-us-lauderdale-third-among-major-cities/"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "In the mid 1990s, a violent crime occurred every three minutes and 45 seconds in Florida.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim that a violent crime occurred every three minutes and 45 seconds in Florida in the mid 1990s is not directly supported or contradicted by the provided evidence. While fact-checker Politifact discusses Florida's ranking in violent crime, it does not address the specific frequency of violent crimes. Social media and other sources either do not provide direct evidence or contradict the claim with different statistics. Therefore, the evidence is insufficient to confirm or deny the claim.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2016/sep/20/charlie-crist/charlie-crist-says-florida-was-no-1-violent-crime/",
+        "https://www.miamipersonalinjuryattorneyblog.net/floridas-crime-clock/"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.5974044799804688e-05,
+    "extracteur": 0.3676631450653076,
+    "chercheur": 3.100537061691284,
+    "analyste": 28.22970700263977,
+    "rapporteur": 41.266289949417114,
+    "total": 72.9713180065155
+  },
+  "errors": [],
+  "pipeline_success": true
+}

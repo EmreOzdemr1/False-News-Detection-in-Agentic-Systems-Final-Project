@@ -1,0 +1,54 @@
+{
+  "article_id": 128,
+  "input": {
+    "id": 128,
+    "input_type": "claim_text",
+    "claim": "A bill to save teacher jobs is completely paid for by closing corporate tax loopholes.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "zack-space"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.4,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,40. Cela signifie que les preuves disponibles ne permettent pas de confirmer ou d'infirmer de manière claire les affirmations contenues dans l'article.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée : « Un projet de loi pour sauver les emplois d'enseignants est entièrement financé par la fermeture des failles fiscales des entreprises ». Le verdict pour cette affirmation est également incertain, avec une confiance de 0,40.\n\n## Analyse détaillée\nL'analyse détaillée de l'affirmation a révélé que les sources disponibles ne fournissent pas de preuves solides pour la confirmer ou la contredire. Les sources utilisées sont principalement de type « autre », ce qui nécessite un jugement au cas par cas. De plus, il n'y a pas de vérificateur de faits autorisé ou de source de média mainstream hautement fiable pour fournir un verdict clair.\n\n## Sources principales\nLes sources utilisées pour l'analyse sont au nombre de 2, mais elles ne fournissent pas d'informations suffisantes pour prendre une décision éclairée sur la véracité de l'affirmation.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent le manque de sources fiables et le caractère incertain des preuves disponibles. Il est donc difficile de prendre une position ferme sur la véracité de l'affirmation.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "A bill to save teacher jobs is completely paid for by closing corporate tax loopholes.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "A bill to save teacher jobs is completely paid for by closing corporate tax loopholes.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim that a bill to save teacher jobs is completely paid for by closing corporate tax loopholes is not strongly supported or contradicted by the evidence. While some sources mention bills related to education and tax loopholes, none directly confirm the claim. The sources are mostly of 'other' type, which requires case-by-case judgment, and there is no authoritative fact-checker or highly reliable mainstream media source to provide a clear verdict.",
+      "sources_used": [
+        "https://www.ksbw.com/article/bill-cuts-tuition-by-closing-corporate-loophole/1049520",
+        "https://www.fox13seattle.com/news/lawmakers-yes-to-schools-money-no-to-closing-tax-loopholes"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.2874603271484375e-05,
+    "extracteur": 0.2525489330291748,
+    "chercheur": 1.499795913696289,
+    "analyste": 2.4799320697784424,
+    "rapporteur": 42.986852169036865,
+    "total": 47.225295066833496
+  },
+  "errors": [],
+  "pipeline_success": true
+}

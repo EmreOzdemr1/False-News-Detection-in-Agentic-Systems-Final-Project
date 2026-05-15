@@ -1,0 +1,54 @@
+{
+  "article_id": 167,
+  "input": {
+    "id": 167,
+    "input_type": "claim_text",
+    "claim": "While the smoking rate nationally has fallen, more than 18 percent of Georgians still light up.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "atlanta-mayor-kasim-reeds-office"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.7,
+  "final_report": "\n## Verdict global\nL'article est probablement faux, avec une confiance de 0,70.\n\n## Résumé des affirmations vérifiées\nSeule une affirmation a été évaluée, à savoir que plus de 18 pour cent des Géorgiens fument. Cette affirmation a été jugée probablement fausse, avec une confiance de 0,70.\n\n## Analyse détaillée\nL'affirmation selon laquelle plus de 18 pour cent des Géorgiens fument est contredite par une statistique récente d'une source (thr101.org) indiquant qu'en 2023, 12 pour cent des adultes en Géorgie fumaient. Bien qu'une source académique et gouvernementale (dph.georgia.gov) mentionne un pourcentage plus élevé (17,4 %) en 2014, les données plus récentes suggèrent un taux de tabagisme plus faible.\n\n## Sources principales\nLes sources utilisées pour évaluer cette affirmation incluent thr101.org et dph.georgia.gov.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'informations. De plus, les données sur le tabagisme peuvent varier en fonction de la source et de la méthode de collecte des données.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "More than 18 percent of Georgians smoke.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "More than 18 percent of Georgians smoke.",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that more than 18 percent of Georgians smoke is contradicted by a recent statistic from an 'other' source (thr101.org) stating that in 2023, 12 percent of Georgia adults were currently smoking. Although an 'academic_gov' source (dph.georgia.gov) mentions a higher percentage (17.4%) in 2014, the more recent data suggests a lower smoking rate. Other sources provide information on smoking habits but do not directly support the claim of more than 18 percent of Georgians smoking.",
+      "sources_used": [
+        "https://www.thr101.org/georgia",
+        "https://dph.georgia.gov/document/document/tobacco-use/download"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 2.002716064453125e-05,
+    "extracteur": 42.57517695426941,
+    "chercheur": 1.3717880249023438,
+    "analyste": 0.687309980392456,
+    "rapporteur": 2.389492988586426,
+    "total": 47.029305934906006
+  },
+  "errors": [],
+  "pipeline_success": true
+}

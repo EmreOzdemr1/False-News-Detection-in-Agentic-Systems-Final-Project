@@ -1,0 +1,54 @@
+{
+  "article_id": 140,
+  "input": {
+    "id": 140,
+    "input_type": "claim_text",
+    "claim": "The reality is that we have roughly 15,000 undocumented immigrants living in the state...",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "jorge-elorza"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.7,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est probablement_vrai, avec une confiance de 0,70. Cela signifie que, sur la base des informations disponibles, il est probable que les affirmations contenues dans l'article soient vraies.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans le cadre de cette vérification. L'affirmation selon laquelle il y a environ 15 000 immigrés sans papiers vivant dans l'État a été jugée probablement vraie, avec une confiance de 0,70.\n\n## Analyse détaillée\nL'affirmation concernant les 15 000 immigrés sans papiers vivant dans l'État est soutenue par une source de vérification de faits (politifact.com), qui fournit des preuves crédibles. Même si d'autres sources ne confirment pas directement le nombre exact, elles fournissent des estimations dans une fourchette similaire. Le manque de contradiction directe de la part de sources très fiables et la présence d'une source de vérification de faits soutenant l'affirmation conduisent à un verdict de probablement_vrai.\n\n## Sources principales\nLes sources utilisées pour cette vérification incluent des sites web de vérification de faits tels que politifact.com, ainsi que d'autres sources qui fournissent des estimations sur le nombre d'immigrés sans papiers dans l'État.\n\n## Limites de l'analyse\nLes limites de cette analyse incluent le fait que seules deux sources ont été utilisées pour évaluer l'affirmation, et que les estimations sur le nombre d'immigrés sans papiers peuvent varier en fonction des sources et des méthodes utilisées. De plus, la vérification de faits ne peut pas toujours fournir des réponses définitives, en particulier lorsque les informations sont limitées ou contradictoires.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "There are roughly 15,000 undocumented immigrants living in the state.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "There are roughly 15,000 undocumented immigrants living in the state.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.7,
+      "reasoning": "The claim is supported by a fact_checker source (politifact.com) which provides credible evidence. Although other sources do not directly confirm the exact number, they do provide estimates within a similar range. The lack of direct contradiction from highly reliable sources and the presence of a fact_checker source supporting the claim leads to a probablement_vrai verdict.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2011/oct/11/jorge-elorza/law-professor-says-ri-has-roughly-15000-undocument/",
+        "https://newhampshirebulletin.com/2024/04/22/republicans-have-made-illegal-immigration-a-top-issue-in-nh-sometimes-with-misinformation/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 2.9087066650390625e-05,
+    "extracteur": 0.5204119682312012,
+    "chercheur": 1.6570420265197754,
+    "analyste": 0.711306095123291,
+    "rapporteur": 44.632636070251465,
+    "total": 47.52903199195862
+  },
+  "errors": [],
+  "pipeline_success": true
+}

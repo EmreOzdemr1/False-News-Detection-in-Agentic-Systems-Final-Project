@@ -1,0 +1,53 @@
+{
+  "article_id": 101,
+  "input": {
+    "id": 101,
+    "input_type": "claim_text",
+    "claim": "Says Republican candidates in key Wisconsin Assembly races side with those who want to privatize Social Security -- and risk our retirements on Wall Street.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "greater-wisconsin-political-fund"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.7,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,70. Cela signifie que, selon les informations disponibles, il est probable que les allégations contenues dans l'article soient fausses.\n\n## Résumé des affirmations vérifiées\nUn total de 1 affirmation a été évaluée. L'affirmation selon laquelle les candidats républicains aux élections de l'Assemblée du Wisconsin soutiennent ceux qui veulent privatiser la Sécurité sociale a été jugée probablement fausse, avec une confiance de 0,70.\n\n## Analyse détaillée\nL'analyse a révélé que l'affirmation concernant la privatisation de la Sécurité sociale est contredite par des sources fiables, notamment politifact.com, qui suggère que de telles allégations sont des attaques plutôt que des positions factuelles des candidats. Les autres sources, y compris les médias sociaux, n'apportent pas de preuves solides pour étayer cette affirmation.\n\n## Sources principales\nLes sources utilisées pour cette évaluation incluent des sites web de vérification des faits tels que politifact.com.\n\n## Limites de l'analyse\nLes limites de cette analyse incluent le nombre limité de sources disponibles et la fiabilité variable des sources utilisées. Les médias sociaux, en particulier, sont considérés comme des sources de faible fiabilité et n'ont pas eu d'impact significatif sur le verdict.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Republican candidates in key Wisconsin Assembly races side with those who want to privatize Social Security",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Republican candidates in key Wisconsin Assembly races side with those who want to privatize Social Security",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that Republican candidates in key Wisconsin Assembly races side with those who want to privatize Social Security is contradicted by a fact_checker source, politifact.com, which suggests that such claims are attacks rather than factual positions of the candidates. While there are other sources discussing the 2026 Wisconsin state legislative races, none of them directly support the claim about privatizing Social Security. Social media sources are considered low reliability and do not significantly impact the verdict.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2010/oct/28/greater-wisconsin-political-fund/group-says-wisconsin-republican-assembly-candidate/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 2.002716064453125e-05,
+    "extracteur": 1.3091528415679932,
+    "chercheur": 1.8826351165771484,
+    "analyste": 6.8129918575286865,
+    "rapporteur": 1.172584056854248,
+    "total": 11.183969020843506
+  },
+  "errors": [],
+  "pipeline_success": true
+}

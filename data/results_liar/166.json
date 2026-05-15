@@ -1,0 +1,53 @@
+{
+  "article_id": 166,
+  "input": {
+    "id": 166,
+    "input_type": "claim_text",
+    "claim": "The Arizona State Board of Educations failure to report teachers whose certifications have been revoked or suspended ... resulted in the death of a student.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "diane-douglas"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.7,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,70. Cela signifie que, selon nos vérifications, il est probable que les affirmations contenues dans l'article soient fausses.\n\n## Résumé des affirmations vérifiées\nSeule une affirmation a été évaluée dans cet article. Elle concerne la prétendue conséquence de la non-déclaration par le Conseil de l'éducation de l'État de l'Arizona des enseignants dont les certifications ont été révoquées ou suspendues, qui aurait abouti au décès d'un élève. Cette affirmation a été jugée probablement fausse avec une confiance de 0,70.\n\n## Analyse détaillée\nL'analyse détaillée de l'affirmation a révélé que les sources fiables, telles que politifact.com, contredisent la prétendue causalité entre la non-déclaration des enseignants par le Conseil de l'éducation et le décès d'un élève. Les autres sources, bien qu'abordant des questions liées à la conduite et à la discipline des enseignants, ne fournissent pas de preuves solides pour étayer l'affirmation. Les sources des médias sociaux, considérées comme peu fiables, n'ont pas eu d'impact significatif sur le verdict.\n\n## Sources principales\nLes sources utilisées pour cette évaluation incluent des sites web de vérification des faits tels que politifact.com.\n\n## Limites de l'analyse\nLes limites de cette analyse incluent le nombre limité de sources examinées et la possibilité que certaines informations pertinentes n'aient pas été prises en compte. De plus, la confiance dans le verdict pourrait être améliorée par une analyse plus approfondie et une considération de sources supplémentaires.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The Arizona State Board of Education's failure to report teachers whose certifications have been revoked or suspended resulted in the death of a student.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The Arizona State Board of Education's failure to report teachers whose certifications have been revoked or suspended resulted in the death of a student.",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that the Arizona State Board of Education's failure to report teachers whose certifications have been revoked or suspended resulted in the death of a student is contradicted by a fact_checker source (politifact.com), which suggests that the link between the board's failures and a student's death is not supported. While other sources discuss issues related to teacher misconduct and discipline, they do not provide strong evidence to support the claim. Social media sources are considered low reliability and do not significantly impact the verdict.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2016/feb/19/diane-douglas/arizonas-schools-chief-links-2009-murder-boards-fa/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.4066696166992188e-05,
+    "extracteur": 0.3020510673522949,
+    "chercheur": 2.0026497840881348,
+    "analyste": 2.660281181335449,
+    "rapporteur": 1.5796470642089844,
+    "total": 6.550829172134399
+  },
+  "errors": [],
+  "pipeline_success": true
+}

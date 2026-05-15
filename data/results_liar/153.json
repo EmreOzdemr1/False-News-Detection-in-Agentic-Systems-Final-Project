@@ -1,0 +1,57 @@
+{
+  "article_id": 153,
+  "input": {
+    "id": 153,
+    "input_type": "claim_text",
+    "claim": "Two-thirds of the top-rated hospitals in Florida were our hospitals.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "rick-scott"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.4,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,40. Cela signifie que les preuves disponibles ne sont pas suffisantes pour confirmer ou infirmer les affirmations présentées.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée, à savoir que deux tiers des hôpitaux les mieux notés en Floride étaient nos hôpitaux. Le verdict pour cette affirmation est également incertain, avec une confiance de 0,40.\n\n## Analyse détaillée\nL'analyse a révélé que les sources utilisées (health.usnews.com, rankings.newsweek.com, healthgrades.com, castleconnolly.com, jacksonville.com) fournissent des classements et des évaluations des hôpitaux en Floride, mais ne contiennent pas d'informations suffisantes pour étayer ou contredire l'affirmation. Les preuves sont donc insuffisantes pour porter un jugement définitif.\n\n## Sources principales\nLes sources principales utilisées pour l'analyse sont :\n- health.usnews.com\n- rankings.newsweek.com\n- healthgrades.com\n- castleconnolly.com\n- jacksonville.com\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le manque de preuves suffisantes pour confirmer ou infirmer l'affirmation. Les sources disponibles ne fournissent pas d'informations précises sur la proportion d'hôpitaux les mieux notés qui appartiennent à une entité spécifique.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Two-thirds of the top-rated hospitals in Florida were our hospitals.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Two-thirds of the top-rated hospitals in Florida were our hospitals.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim that two-thirds of the top-rated hospitals in Florida were our hospitals cannot be verified with the given evidence, as none of the sources explicitly state the proportion of top-rated hospitals that belong to a specific entity. The evidence pieces from various sources (health.usnews.com, rankings.newsweek.com, healthgrades.com, castleconnolly.com, jacksonville.com) provide rankings and ratings of hospitals in Florida but do not provide sufficient information to support or contradict the claim. Therefore, the evidence is insufficient to make a definitive judgment.",
+      "sources_used": [
+        "https://health.usnews.com/best-hospitals/area/fl",
+        "https://rankings.newsweek.com/americas-best-state-hospitals-2026/florida",
+        "https://www.healthgrades.com/quality/americas-best-hospitals/florida",
+        "https://www.castleconnolly.com/top-hospitals/rankings/fl",
+        "https://www.jacksonville.com/story/news/2025/07/30/florida-hospitals-medical-center-us-news-world-report-orlando/85436034007/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.2874603271484375e-05,
+    "extracteur": 1.294875144958496,
+    "chercheur": 1.4027128219604492,
+    "analyste": 7.950570106506348,
+    "rapporteur": 1.0674870014190674,
+    "total": 11.723158121109009
+  },
+  "errors": [],
+  "pipeline_success": true
+}

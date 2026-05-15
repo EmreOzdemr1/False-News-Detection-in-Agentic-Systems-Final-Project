@@ -1,0 +1,54 @@
+{
+  "article_id": 196,
+  "input": {
+    "id": 196,
+    "input_type": "claim_text",
+    "claim": "Up to 45 percent of illegal immigrants are not people that physically crossed the southern border or northern border. They are visa overstayers.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "julian-castro"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement vrai, avec une confiance de 0,80.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : jusqu'à 45 pour cent des immigrants illégaux sont des dépassants de visa, et non des personnes qui ont physiquement traversé la frontière sud ou nord. Cette affirmation a été jugée probablement vraie avec une confiance de 0,80.\n\n## Analyse détaillée\nL'affirmation est soutenue par plusieurs sources principales, notamment NBC News et Statista, qui rapportent que les dépassants de visa représentent un pourcentage significatif d'immigrants illégaux. De plus, un vérificateur de faits, PolitiFact, confirme que les dépassants de visa représentent une partie substantielle des immigrants illégaux, même si le pourcentage exact peut varier. Les publications sur les réseaux sociaux, bien que peu fiables, soutiennent également l'affirmation. La seule incohérence concerne le pourcentage exact, mais la tendance générale est cohérente entre les sources.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent des sources d'information principales et des vérificateurs de faits.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le manque de données précises sur le pourcentage exact de dépassants de visa parmi les immigrants illégaux. Cependant, l'analyse a pu établir une tendance générale cohérente à partir de plusieurs sources.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Up to 45 percent of illegal immigrants are visa overstayers, not people who physically crossed the southern or northern border.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Up to 45 percent of illegal immigrants are visa overstayers, not people who physically crossed the southern or northern border.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim is supported by multiple mainstream and other sources, including NBC News and Statista, which report that visa overstays account for a significant percentage of illegal immigrants. Additionally, a fact-checker source, PolitiFact, confirms that visa overstays account for a substantial portion of illegal immigrants, although the exact percentage may vary. Social media posts, while not highly reliable, also support the claim. The only inconsistency is in the exact percentage, but the overall trend is consistent across sources.",
+      "sources_used": [
+        "https://www.nbcnews.com/news/latino/visa-overstays-outnumber-illegal-border-crossings-trend-expected-continue-n730216",
+        "https://www.politifact.com/factchecks/2018/aug/24/kevin-mccarthy/mostly-true-visa-overstays-account-half-all-people/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.7881393432617188e-05,
+    "extracteur": 24.80714702606201,
+    "chercheur": 2.246617078781128,
+    "analyste": 18.642484188079834,
+    "rapporteur": 1.1876628398895264,
+    "total": 46.890034914016724
+  },
+  "errors": [],
+  "pipeline_success": true
+}

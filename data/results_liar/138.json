@@ -1,0 +1,71 @@
+{
+  "article_id": 138,
+  "input": {
+    "id": 138,
+    "input_type": "claim_text",
+    "claim": "Says Wisconsin Gov. Scott Walker eliminated cancer screenings for uninsured women and offered no alternatives.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "gwen-moore"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.4,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,40. Cela signifie que les affirmations vérifiées ne permettent pas de conclure avec certitude à la véracité de l'article.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été vérifiées. La première affirmation, selon laquelle le gouverneur du Wisconsin Scott Walker a éliminé les dépistages du cancer pour les femmes non assurées, est probablement vraie avec une confiance de 0,70. La deuxième affirmation, selon laquelle le gouverneur Scott Walker n'a offert aucune alternative aux dépistages du cancer pour les femmes non assurées, est fausse avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation selon laquelle le gouverneur Scott Walker a éliminé les dépistages du cancer pour les femmes non assurées est soutenue par plusieurs sources, notamment urbanmilwaukee.com, huffpost.com et forbes.com. Cependant, la seule source de vérification des faits, politifact.com, ne contredit pas directement l'affirmation, mais examine plutôt une déclaration liée à la fin d'un contrat avec Planned Parenthood. L'affirmation selon laquelle le gouverneur Scott Walker n'a offert aucune alternative aux dépistages du cancer pour les femmes non assurées est contredite par la source de vérification des faits politifact.com.\n\n## Sources principales\nLes sources utilisées pour vérifier les affirmations incluent urbanmilwaukee.com, huffpost.com, forbes.com et politifact.com.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent le manque de confirmation de sources très fiables et le fait que certaines sources utilisées sont de type 'autre', ce qui peut affecter la confiance dans les résultats.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Wisconsin Gov. Scott Walker eliminated cancer screenings for uninsured women.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "Wisconsin Gov. Scott Walker offered no alternatives to cancer screenings for uninsured women.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Wisconsin Gov. Scott Walker eliminated cancer screenings for uninsured women.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.7,
+      "reasoning": "The claim that Wisconsin Gov. Scott Walker eliminated cancer screenings for uninsured women is supported by multiple 'other' sources, including urbanmilwaukee.com, huffpost.com, and forbes.com, which all report on Walker's actions affecting women's health care and cancer screenings. However, the only fact-checker source, politifact.com, does not directly contradict the claim but rather examines a related statement about Walker ending a Planned Parenthood contract. Given the preponderance of evidence from various sources, the claim is probablement_vrai, but the confidence is not higher due to the lack of confirmation from highly reliable mainstream media or academic_gov sources.",
+      "sources_used": [
+        "https://urbanmilwaukee.com/2016/05/22/op-ed-walker-has-slashed-womens-health-care/",
+        "https://www.huffpost.com/entry/scott-walker-cuts-cancer-_n_1161496",
+        "https://www.forbes.com/sites/rickungar/2011/12/17/scott-walker-kills-womens-cancer-screening-program-for-political-gain/",
+        "https://www.politifact.com/factchecks/2012/jan/06/gwen-moore/wisconsin-gov-scott-walker-ended-planned-parenthoo/"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "Wisconsin Gov. Scott Walker offered no alternatives to cancer screenings for uninsured women.",
+      "verdict": "faux",
+      "confidence": 0.9,
+      "reasoning": "The claim that Wisconsin Gov. Scott Walker offered no alternatives to cancer screenings for uninsured women is contradicted by a fact-checker source, politifact.com, which labels the statement as 'true' but with a 'pants-fire' correction, indicating the claim is false. Although other sources support the claim that Walker ended or attempted to end cancer screening programs, the fact-checker's contradiction takes precedence. The other sources, being of type 'other', do not outweigh the authoritative fact-checker source.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2012/jan/06/gwen-moore/wisconsin-gov-scott-walker-ended-planned-parenthoo/"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.8835067749023438e-05,
+    "extracteur": 0.32700204849243164,
+    "chercheur": 2.8622658252716064,
+    "analyste": 43.629170179367065,
+    "rapporteur": 19.567112922668457,
+    "total": 66.3908441066742
+  },
+  "errors": [],
+  "pipeline_success": true
+}

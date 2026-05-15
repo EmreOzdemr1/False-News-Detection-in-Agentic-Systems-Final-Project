@@ -1,0 +1,54 @@
+{
+  "article_id": 139,
+  "input": {
+    "id": 139,
+    "input_type": "claim_text",
+    "claim": "Birthers have obtained a copy of Obamas Kenyan birth certificate.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "orly-taitz"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 0,90. Cela signifie que les affirmations contenues dans l'article sont très probablement fausses.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée : « Les birthers ont obtenu une copie de l'acte de naissance kényan d'Obama ». Cette affirmation a été jugée fausse avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation selon laquelle les birthers ont obtenu une copie de l'acte de naissance kényan d'Obama est contredite par des sources de vérification des faits telles que Reuters et PolitiFact, qui déclarent que l'acte de naissance est fabriqué et qu'Obama est né aux États-Unis. Les sources de médias grand public comme la BBC et NPR confirment également que le lieu de naissance d'Obama est généralement considéré comme sans importance pour son éligibilité à servir de président des États-Unis et qu'il a publié son acte de naissance long-forme.\n\n## Sources principales\nLes sources utilisées pour évaluer cette affirmation incluent Reuters, PolitiFact, la BBC et NPR.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations évaluées. Cependant, les sources utilisées sont fiables et les conclusions tirées sont claires et cohérentes.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Birthers have obtained a copy of Obama's Kenyan birth certificate.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Birthers have obtained a copy of Obama's Kenyan birth certificate.",
+      "verdict": "faux",
+      "confidence": 0.9,
+      "reasoning": "The claim that birthers have obtained a copy of Obama's Kenyan birth certificate is contradicted by fact-checker sources such as Reuters and PolitiFact, which state that the birth certificate is fabricated and that Obama was born in the United States. Mainstream media sources like BBC and NPR also confirm that the location of Obama's birth is generally considered irrelevant to his eligibility to serve as US president and that he has released his long-form birth certificate. The only source that seems to support the claim is of type 'other' and is actually debunking the claim, which further supports the conclusion that the claim is false.",
+      "sources_used": [
+        "https://www.reuters.com/article/world/fact-check-old-fabricated-obama-kenyan-birth-certificate-resurfaces-idUSKBN23O2P2/",
+        "https://www.politifact.com/obama-birth-certificate/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.621246337890625e-05,
+    "extracteur": 1.2917470932006836,
+    "chercheur": 1.201063871383667,
+    "analyste": 6.918741941452026,
+    "rapporteur": 2.3991122245788574,
+    "total": 11.81810712814331
+  },
+  "errors": [],
+  "pipeline_success": true
+}

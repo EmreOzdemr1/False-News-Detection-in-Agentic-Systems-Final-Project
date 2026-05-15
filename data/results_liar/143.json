@@ -1,0 +1,53 @@
+{
+  "article_id": 143,
+  "input": {
+    "id": 143,
+    "input_type": "claim_text",
+    "claim": "Says Donald Trump is going to go out and carpet bomb the Middle East.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "joe-biden"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 0,90. Cela signifie que l'article contient des informations qui sont probablement fausses.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été vérifiée dans cet article. L'affirmation selon laquelle Donald Trump allait bombarder le Moyen-Orient au tapis a été jugée fausse avec une confiance de 0,90.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé que les sources de vérification des faits, telles que politifact.com, contredisent cette affirmation. Même si d'autres sources suggèrent que Trump a fait des déclarations agressives sur les bombardements, elles ne soutiennent pas spécifiquement l'affirmation de bombarder le Moyen-Orient au tapis. Les sources de vérification des faits prévalent sur d'autres types de sources, ce qui conduit à la conclusion que l'affirmation est probablement fausse.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent des sites de vérification des faits tels que politifact.com.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur une seule affirmation vérifiée. Pour obtenir une image plus complète de l'exactitude de l'article, il faudrait vérifier davantage d'affirmations.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Donald Trump is going to carpet bomb the Middle East.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Donald Trump is going to carpet bomb the Middle East.",
+      "verdict": "faux",
+      "confidence": 0.9,
+      "reasoning": "The claim that Donald Trump is going to carpet bomb the Middle East is contradicted by a fact-checker source, politifact.com, which states that Trump has not called for carpet bombing. Although some other sources suggest Trump has made aggressive statements about bombing, they do not specifically support the claim of carpet bombing the Middle East. The fact-checker source takes precedence over other types of sources, leading to the conclusion that the claim is likely false.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2016/aug/02/joe-biden/joe-biden-wrong-say-donald-trump-has-called-carpet/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 6.9141387939453125e-06,
+    "extracteur": 0.31957006454467773,
+    "chercheur": 1.7075090408325195,
+    "analyste": 0.72062087059021,
+    "rapporteur": 1.2267770767211914,
+    "total": 3.9813830852508545
+  },
+  "errors": [],
+  "pipeline_success": true
+}

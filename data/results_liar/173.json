@@ -1,0 +1,72 @@
+{
+  "article_id": 173,
+  "input": {
+    "id": 173,
+    "input_type": "claim_text",
+    "claim": "Says 31 percent of Texas physicians accept all new Medicaid patients, down from 67 percent in 2000.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "texas-medical-association"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement_vrai, avec une confiance de 0,80. Cela signifie que, sur la base des affirmations vérifiées, l'article est probablement vrai dans l'ensemble.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été évaluées. La première affirmation, selon laquelle 31 pour cent des médecins du Texas acceptent tous les nouveaux patients Medicaid, est considérée comme probablement vraie avec une confiance de 0,80. La deuxième affirmation, qui indique que 67 pour cent des médecins du Texas acceptaient tous les nouveaux patients Medicaid en 2000, est également considérée comme probablement vraie avec une confiance de 0,80.\n\n## Analyse détaillée\nL'analyse des affirmations a révélé que les deux claims sont soutenues par des sources fiables. Pour la première affirmation, des sources telles que politifact.com, cbsnews.com et houstonpublicmedia.org fournissent un contexte qui soutient la claim. Pour la deuxième affirmation, des sources telles que law360.com, texastribune.org et macpac.gov fournissent des informations qui soutiennent la claim, même si certaines sources ne confirment pas directement le chiffre spécifique.\n\n## Sources principales\nLes sources principales utilisées pour cette analyse incluent des sites web de vérification des faits tels que politifact.com, des médias grand public tels que cbsnews.com, ainsi que des sources académiques et gouvernementales telles que macpac.gov.\n\n## Limites de l'analyse\nLes limites de cette analyse incluent le fait que les chiffres exacts peuvent varier légèrement entre les sources, et que certaines sources ne fournissent pas de confirmation directe pour les claims spécifiques. Cependant, sur la base des informations disponibles, les deux affirmations sont considérées comme probablement vraies.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "31 percent of Texas physicians accept all new Medicaid patients",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "67 percent of Texas physicians accepted all new Medicaid patients in 2000",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "31 percent of Texas physicians accept all new Medicaid patients",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim is supported by fact-checker sources (politifact.com) which found the statement to be true. Additionally, mainstream media (cbsnews.com) and other sources (houstonpublicmedia.org) provide context that suggests a decline in the number of Texas doctors accepting Medicaid patients, aligning with the claim. While the exact percentage might vary slightly across sources, the overall trend supports the claim.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2013/jan/08/texas-medical-association/medical-group-says-31-percent-texas-doctors-accept/",
+        "https://www.cbsnews.com/texas/news/texas-docs-cut-back-on-poor-patients/"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "67 percent of Texas physicians accepted all new Medicaid patients in 2000",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that 67 percent of Texas physicians accepted all new Medicaid patients in 2000 is supported by multiple sources, including law360.com and texastribune.org, which both report the same statistic. Although fact-checker politifact.com does not directly confirm this specific claim, it does mention the 67 percent figure in the context of discussing changes in Medicaid acceptance rates over time. The academic_gov source macpac.gov provides related information on physician acceptance of new Medicaid patients but does not directly address the 2000 statistic. Given the consistency across the supporting sources and the lack of direct contradiction from authoritative fact-checkers, the claim is considered probablement_vrai.",
+      "sources_used": [
+        "https://www.law360.com/articles/358020/fewer-texas-docs-than-ever-take-medicaid-survey-shows",
+        "https://www.texastribune.org/2015/02/19/fix-medicaid-doctors-say-it-must-pay-out-more/",
+        "https://www.politifact.com/factchecks/2013/jan/08/texas-medical-association/medical-group-says-31-percent-texas-doctors-accept/",
+        "https://www.macpac.gov/wp-content/uploads/2021/06/Physician-Acceptance-of-New-Medicaid-Patients-Findings-from-the-National-Electronic-Health-Records-Survey.pdf"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.3113021850585938e-05,
+    "extracteur": 0.4316089153289795,
+    "chercheur": 2.9642038345336914,
+    "analyste": 43.62704110145569,
+    "rapporteur": 19.557202100753784,
+    "total": 66.58478331565857
+  },
+  "errors": [],
+  "pipeline_success": true
+}

@@ -1,0 +1,57 @@
+{
+  "article_id": 109,
+  "input": {
+    "id": 109,
+    "input_type": "claim_text",
+    "claim": "Congressman Scott DesJarlais is spending his one year anniversary on vacation -- only working 6 days in all of January.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "democratic-congressional-campaign-committee"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.4,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,40. Cela signifie que les informations fournies ne permettent pas de confirmer ou d'infirmer les affirmations avec certitude.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée : le congressman Scott DesJarlais a travaillé 6 jours en janvier. Le verdict pour cette affirmation est également incertain, en raison du manque d'informations pertinentes.\n\n## Analyse détaillée\nL'analyse a révélé que les pièces de preuve fournies ne contiennent pas d'informations spécifiques sur l'horaire de travail du congressman Scott DesJarlais en janvier. Les sources utilisées fournissent principalement des informations biographiques sur le congressman ou discutent de son mandat et de ses activités de manière générale.\n\n## Sources principales\nLes sources utilisées pour l'analyse sont au nombre de 5, mais aucune d'entre elles ne fournit d'informations spécifiques sur l'horaire de travail du congressman en janvier.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le manque d'informations pertinentes sur l'horaire de travail du congressman Scott DesJarlais en janvier. Cela rend impossible la confirmation ou l'infirmation de l'affirmation avec certitude.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Congressman Scott DesJarlais worked 6 days in January.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Congressman Scott DesJarlais worked 6 days in January.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim that Congressman Scott DesJarlais worked 6 days in January is not supported or contradicted by any of the provided evidence pieces. The evidence pieces primarily provide biographical information about the congressman or discuss his tenure and activities in a general sense, without specifically addressing his work schedule in January. Therefore, the claim remains uncertain due to the lack of relevant information.",
+      "sources_used": [
+        "https://www.govtrack.us/congress/members/scott_desjarlais/412477",
+        "https://en.wikipedia.org/wiki/Scott_DesJarlais",
+        "https://www.facebook.com/christopherfortennessee/posts/tennessee-congressman-scott-desjarlais-has-been-in-office-for-3215-daysin-that-t/530617451004283/",
+        "https://desjarlais.house.gov/internships",
+        "https://rollcall.com/2016/12/15/scott-desjarlais-is-houses-quietest-member/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.1920928955078125e-05,
+    "extracteur": 0.23133111000061035,
+    "chercheur": 1.5252070426940918,
+    "analyste": 0.7222580909729004,
+    "rapporteur": 44.645689249038696,
+    "total": 47.13081383705139
+  },
+  "errors": [],
+  "pipeline_success": true
+}

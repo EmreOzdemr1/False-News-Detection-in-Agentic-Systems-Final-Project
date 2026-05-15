@@ -1,0 +1,55 @@
+{
+  "article_id": 130,
+  "input": {
+    "id": 130,
+    "input_type": "claim_text",
+    "claim": "Phoenix, Arizona, is the No. 2 kidnapping capital of the world.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "john-mccain"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 0.9,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 0,90. Cela signifie que les affirmations contenues dans l'article sont très probablement fausses.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été vérifiée : « Phoenix, Arizona, est la deuxième capitale mondiale des kidnappings ». Cette affirmation a été jugée fausse avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation selon laquelle Phoenix, Arizona, est la deuxième capitale mondiale des kidnappings est contredite par des sources de vérification des faits (politifact.com), qui est une source autorisée. D'autres sources (huffpost.com, tucsonweekly.com, mediamatters.org) ne confirment pas non plus cette affirmation et certaines déclarent explicitement qu'aucune preuve ne la soutient. Compte tenu du manque de preuves crédibles et de la contradiction des vérificateurs de faits, l'affirmation est probablement fausse.\n\n## Sources principales\nLes sources utilisées pour cette vérification incluent politifact.com, huffpost.com, tucsonweekly.com et mediamatters.org.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations vérifiées. Une analyse plus approfondie pourrait être nécessaire pour confirmer ces résultats.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Phoenix, Arizona, is the No. 2 kidnapping capital of the world.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Phoenix, Arizona, is the No. 2 kidnapping capital of the world.",
+      "verdict": "faux",
+      "confidence": 0.9,
+      "reasoning": "The claim that Phoenix, Arizona, is the No. 2 kidnapping capital of the world is contradicted by fact-checker sources (politifact.com), which is an authoritative source. Other sources (huffpost.com, tucsonweekly.com, mediamatters.org) also fail to confirm this claim, and some explicitly state that no evidence supports it. Given the lack of credible evidence and the contradiction from fact-checkers, the claim is likely false.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2010/jun/28/john-mccain/mccain-says-phoenix-second-kidnapping-capital-worl/",
+        "https://www.huffpost.com/entry/mccain-falsely-claims-pho_n_627605",
+        "https://www.politifact.com/factchecks/2010/aug/16/courtney-combs/state-rep-courtney-combs-says-phoenix-no-2-kidnapp/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.5020370483398438e-05,
+    "extracteur": 1.2654590606689453,
+    "chercheur": 1.3318216800689697,
+    "analyste": 5.742755174636841,
+    "rapporteur": 2.346985101699829,
+    "total": 10.694468259811401
+  },
+  "errors": [],
+  "pipeline_success": true
+}

@@ -1,0 +1,53 @@
+{
+  "article_id": 115,
+  "input": {
+    "id": 115,
+    "input_type": "claim_text",
+    "claim": "Were the worst state in the country at moving people from welfare to work.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "catherine-hanaway"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 0,90. Cela signifie que les affirmations contenues dans l'article sont contradictoires avec les preuves disponibles.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée dans cet article. L'affirmation selon laquelle l'État est le pire dans le pays pour passer des personnes de l'aide sociale au travail a été jugée fausse avec une confiance de 0,90.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé que les preuves disponibles contredisaient cette affirmation. Une source de vérification des faits (politifact.com) indique que 81 pour cent des familles ont cessé de recevoir des prestations en raison d'un emploi en 2014, ce qui indique une performance solide. Même si d'autres sources (thehill.com, komu.com) suggèrent que l'État a une mauvaise réforme de l'aide sociale, la source de vérification des faits autorisée prend le pas sur les autres.\n\n## Sources principales\nLes sources utilisées pour cette analyse incluent des sites web tels que politifact.com, thehill.com et komu.com.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur une seule affirmation et une seule source de vérification des faits. Il est possible que d'autres sources ou affirmations puissent modifier le verdict global de l'article.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The state is the worst in the country at moving people from welfare to work.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The state is the worst in the country at moving people from welfare to work.",
+      "verdict": "faux",
+      "confidence": 0.9,
+      "reasoning": "The claim that the state is the worst in the country at moving people from welfare to work is contradicted by a fact-checker source (politifact.com), which states that 81 percent of families stopped receiving benefits due to employment in 2014, indicating a strong performance. Although some other sources (thehill.com, komu.com) suggest the state has poor welfare reform, the authoritative fact-checker source takes precedence. The social media post (reddit.com) is not relevant to the claim and does not provide credible evidence.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2016/apr/18/catherine-hanaway/hanaway-wrong-about-missouris-rate-moving-people-w/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 2.193450927734375e-05,
+    "extracteur": 1.3310048580169678,
+    "chercheur": 1.5353772640228271,
+    "analyste": 6.926469087600708,
+    "rapporteur": 1.233476161956787,
+    "total": 11.03391695022583
+  },
+  "errors": [],
+  "pipeline_success": true
+}

@@ -1,0 +1,57 @@
+{
+  "article_id": 174,
+  "input": {
+    "id": 174,
+    "input_type": "claim_text",
+    "claim": "Says Russ Feingolds campaign is powered by small-dollar contributions like ours.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "bernie-s"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.6,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,60. Cela signifie que les informations fournies ne permettent pas de déterminer avec certitude l'exactitude des affirmations.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée : « La campagne de Russ Feingold est alimentée par des contributions de petite taille ». Le verdict pour cette affirmation est également incertain, avec une confiance de 0,60.\n\n## Analyse détaillée\nL'analyse de l'affirmation concernant les contributions de petite taille à la campagne de Russ Feingold a révélé que les sources disponibles ne fournissent pas d'informations directes pour étayer ou contredire cette affirmation. Certaines sources indiquent que Feingold a reçu des contributions importantes de l'extérieur de l'État, tandis que d'autres suggèrent qu'il a historiquement levé plus d'argent auprès des résidents du Wisconsin. Cependant, aucune de ces sources n'aborde spécifiquement la question des contributions de petite taille, ce qui rend difficile la détermination de l'exactitude de l'affirmation.\n\n## Sources principales\nLes sources utilisées pour l'analyse comprennent cinq références différentes, mais aucune d'entre elles ne fournit d'informations définitives sur les contributions de petite taille à la campagne de Russ Feingold.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent le manque de sources d'information fiables et la disponibilité de données contradictoires, ce qui contribue à l'incertitude du verdict. Une analyse plus approfondie avec des sources plus précises et plus complètes serait nécessaire pour déterminer avec certitude l'exactitude des affirmations.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Russ Feingold's campaign is powered by small-dollar contributions.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Russ Feingold's campaign is powered by small-dollar contributions.",
+      "verdict": "incertain",
+      "confidence": 0.6,
+      "reasoning": "The claim that Russ Feingold's campaign is powered by small-dollar contributions is not directly supported or contradicted by the provided evidence. While some sources suggest that Feingold has received significant out-of-state contributions, others indicate that he has historically raised more money from Wisconsinites. However, none of the sources specifically address the issue of small-dollar contributions, making it difficult to determine the accuracy of the claim. The lack of authoritative fact-checker sources and the mixed information from other sources contribute to the uncertainty.",
+      "sources_used": [
+        "https://www.usatoday.com/story/news/politics/onpolitics/2016/10/31/democrats-scramble-return-suspicious-campaign-donations/93058594/",
+        "https://ballotpedia.org/Fact_check/Did_U.S._Senate_candidate_Russ_Feingold_break_%E2%80%9Chis_promise_to_reject%E2%80%A6_massive_out-of-state_contributions%E2%80%9D",
+        "https://www.opensecrets.org/members-of-congress/russ-feingold/summary?cid=N00000036&cycle=Career",
+        "https://www.theatlantic.com/politics/archive/2015/08/feingolds-early-fundraising-breaks-longtime-campaign-finance-pledge/435132/",
+        "https://freebeacon.com/politics/russ-feingolds-contributions-coming-outside-wisconsin/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.430511474609375e-05,
+    "extracteur": 0.24941086769104004,
+    "chercheur": 1.3029351234436035,
+    "analyste": 0.9274311065673828,
+    "rapporteur": 44.85322618484497,
+    "total": 47.33881402015686
+  },
+  "errors": [],
+  "pipeline_success": true
+}

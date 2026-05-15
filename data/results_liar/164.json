@@ -1,0 +1,55 @@
+{
+  "article_id": 164,
+  "input": {
+    "id": 164,
+    "input_type": "claim_text",
+    "claim": "Says Texas ranks 49th nationally in what we are doing to support our per-pupil investment in education in the state.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "wendy-davis"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.6,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,60. Cela signifie que les informations présentées ne sont pas suffisamment claires ou fiables pour confirmer ou infirmer les affirmations.\n\n## Résumé des affirmations vérifiées\nSeule une affirmation a été évaluée : le Texas se classe 49e au niveau national en termes d'investissement par élève dans l'éducation. Cette affirmation a été jugée incertaine en raison de preuves contradictoires et potentiellement obsolètes.\n\n## Analyse détaillée\nL'analyse a révélé que plusieurs sources, notamment idra.org et tsta.org, contredisent l'affirmation en question, avec des classements de 35 et un écart de financement de 4 000 $ en dessous de la moyenne nationale, respectivement. Les sources de réseaux sociaux comme facebook.com fournissent des informations contradictoires, mais sont considérées comme des sources de faible fiabilité. Les conclusions de politifact.com, bien que pertinentes, datent de 2013 et peuvent ne pas refléter les classements actuels.\n\n## Sources principales\nLes sources utilisées pour cette analyse incluent idra.org, tsta.org, politifact.com et facebook.com.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est la disponibilité de données à jour et fiables. Les sources utilisées fournissent des informations contradictoires ou potentiellement obsolètes, ce qui rend difficile l'évaluation de l'affirmation en question.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Texas ranks 49th nationally in per-pupil investment in education.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Texas ranks 49th nationally in per-pupil investment in education.",
+      "verdict": "incertain",
+      "confidence": 0.6,
+      "reasoning": "The claim that Texas ranks 49th nationally in per-pupil investment in education is contradicted by multiple sources, including idra.org and tsta.org, which report rankings of 35 and a funding gap of $4,000 below the national average, respectively. While fact_checker source politifact.com examines a similar claim, its findings are from 2013 and may not reflect current rankings. Social media sources facebook.com provide conflicting information, with one post ranking Texas 47th and another at 42 or 47, but these are considered low-reliability sources. Given the mixed and potentially outdated evidence, the claim's validity remains uncertain.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2013/apr/18/wendy-davis/wendy-davis-says-texas-ranks-49th-what-it-doing-pu/",
+        "https://www.idra.org/resource-center/texas-continues-to-slip-in-education-funding-ranking/",
+        "https://tsta.org/grading-texas/even-with-an-extra-8-5-billion-for-public-schools-texas-still-trails-the-national-average-in-per-student-funding-by-4000/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.7881393432617188e-05,
+    "extracteur": 1.3231067657470703,
+    "chercheur": 1.2388038635253906,
+    "analyste": 8.0431969165802,
+    "rapporteur": 2.298377275466919,
+    "total": 12.910181045532227
+  },
+  "errors": [],
+  "pipeline_success": true
+}

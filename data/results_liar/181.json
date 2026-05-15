@@ -1,0 +1,71 @@
+{
+  "article_id": 181,
+  "input": {
+    "id": 181,
+    "input_type": "claim_text",
+    "claim": "Under Ted Cruzs tax plan, businesses will now have to pay 16 percent on the money they make. They will also have to pay 16 percent on the money they pay their employees.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "marco-rubio"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.75,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,75.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été vérifiées. La première affirmation, selon laquelle les entreprises devraient payer 16 pour cent sur l'argent qu'elles gagnent selon le plan fiscal de Ted Cruz, est probablement fausse avec une confiance de 0,80. La deuxième affirmation, selon laquelle les entreprises devraient payer 16 pour cent sur l'argent qu'elles paient à leurs employés selon le plan fiscal de Ted Cruz, est également probablement fausse, mais avec une confiance légèrement inférieure de 0,70.\n\n## Analyse détaillée\nL'analyse des affirmations a révélé que les sources fiables, telles que crfb.org et taxfoundation.org, contredisent les deux affirmations. Les sources de médias sociaux, comme reddit.com, ne sont pas fiables pour la vérification des faits. Les sources de vérification des faits, comme politifact.com, semblent initialement soutenir les affirmations, mais d'autres sources fournissent des informations plus nuancées qui suggèrent que les taux d'imposition ne sont pas exactement comme indiqué.\n\n## Sources principales\nLes sources principales utilisées pour cette analyse incluent crfb.org, taxfoundation.org, statesman.com et politifact.com.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent le nombre limité de sources utilisées et la possibilité que de nouvelles informations puissent être découvertes qui pourraient modifier les verdicts. De plus, la confiance dans les verdicts pourrait être améliorée avec une analyse plus approfondie et une vérification plus exhaustive des sources.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Under Ted Cruz's tax plan, businesses will have to pay 16 percent on the money they make.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "Under Ted Cruz's tax plan, businesses will have to pay 16 percent on the money they pay their employees.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Under Ted Cruz's tax plan, businesses will have to pay 16 percent on the money they make.",
+      "verdict": "probablement_faux",
+      "confidence": 0.8,
+      "reasoning": "The claim that under Ted Cruz's tax plan, businesses will have to pay 16 percent on the money they make is contradicted by multiple sources, including crfb.org, which states that Cruz's plan involves a flat 10 percent tax. While a fact_checker source, politifact.com, seems to support the claim, other reliable sources suggest that the tax rate is actually 10 percent, not 16 percent. Social media posts, like the one from reddit.com, are not reliable sources for fact-checking.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2016/jan/26/marco-rubio/marco-rubio-says-ted-cruz-flat-tax-charges-16-perc/",
+        "https://www.crfb.org/blogs/senator-ted-cruzs-tax-reform-plan"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "Under Ted Cruz's tax plan, businesses will have to pay 16 percent on the money they pay their employees.",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that under Ted Cruz's tax plan, businesses will have to pay 16 percent on the money they pay their employees is contradicted by some evidence. While one fact-checker source (politifact.com) seems to initially support the claim, other sources including taxfoundation.org and statesman.com provide more nuanced information that suggests the 16 percent tax may not directly apply to payroll spending as the claim suggests. The majority of the evidence does not strongly support the claim, leading to a verdict of probablement_faux.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2016/jan/26/marco-rubio/marco-rubio-says-ted-cruz-flat-tax-charges-16-perc/",
+        "https://taxfoundation.org/blog/ted-cruz-s-business-flat-tax-primer/",
+        "https://www.statesman.com/story/news/2016/09/04/politifact-deciphering-cruzs-business-tax-plan/10058295007/"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.9788742065429688e-05,
+    "extracteur": 0.41831398010253906,
+    "chercheur": 3.885571241378784,
+    "analyste": 42.602893114089966,
+    "rapporteur": 21.0933198928833,
+    "total": 68.00738024711609
+  },
+  "errors": [],
+  "pipeline_success": true
+}

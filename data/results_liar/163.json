@@ -1,0 +1,54 @@
+{
+  "article_id": 163,
+  "input": {
+    "id": 163,
+    "input_type": "claim_text",
+    "claim": "Says 18 states and the District of Columbia have voted Democratic in six consecutive presidential elections.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "george-will"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement_vrai, avec une confiance de 0,80. Cela signifie que, sur la base des preuves disponibles, il est probable que les affirmations contenues dans l'article soient vraies.\n\n## Résumé des affirmations vérifiées\nSeule une affirmation a été évaluée dans cet article. Elle concerne les 18 États et le district de Columbia qui ont voté démocrate lors de six élections présidentielles consécutives. Cette affirmation a été jugée probablement vraie avec une confiance de 0,80.\n\n## Analyse détaillée\nL'affirmation selon laquelle 18 États et le district de Columbia ont voté démocrate lors de six élections présidentielles consécutives est étayée par le fait que le district de Columbia a constamment voté démocrate. Même si les preuves fournies ne confirment pas explicitement cette affirmation pour tous les 18 États, le pattern de vote démocrate constant dans le district de Columbia et l'absence de preuves contradictoires suggèrent que l'affirmation est probablement vraie.\n\n## Sources principales\nLes sources utilisées pour évaluer cette affirmation comprennent des extraits de Wikipedia et de 270towin.com, qui fournissent des informations sur les résultats des élections présidentielles.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est l'absence de preuves exhaustives couvrant tous les 18 États. Sans ces informations, il est difficile de confirmer avec certitude la véracité de l'affirmation, ce qui explique le verdict de probablement_vrai plutôt que de vrai.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "18 states and the District of Columbia have voted Democratic in six consecutive presidential elections.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "18 states and the District of Columbia have voted Democratic in six consecutive presidential elections.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that 18 states and the District of Columbia have voted Democratic in six consecutive presidential elections is supported by the fact that the District of Columbia has consistently voted Democratic, as stated in the Wikipedia and 270towin.com snippets. Although the provided evidence does not explicitly confirm the claim for all 18 states, the consistent Democratic voting pattern in the District of Columbia and the lack of contradictory evidence suggest that the claim is likely true. However, without more comprehensive evidence covering all 18 states, the verdict is probablement_vrai rather than vrai.",
+      "sources_used": [
+        "https://en.wikipedia.org/wiki/2026_District_of_Columbia_elections",
+        "https://www.270towin.com/states/district-of-columbia"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.5020370483398438e-05,
+    "extracteur": 0.2505452632904053,
+    "chercheur": 2.5892889499664307,
+    "analyste": 38.4559690952301,
+    "rapporteur": 5.891802072525024,
+    "total": 47.19374489784241
+  },
+  "errors": [],
+  "pipeline_success": true
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": 186,
+  "input": {
+    "id": 186,
+    "input_type": "claim_text",
+    "claim": "When you have 8,000 veterans a year committing suicide, then you have a serious problem.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "johnny-isakson"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,80. Cela signifie que, selon nos vérifications, il est probable que les informations présentées dans l'article soient incorrectes.\n\n## Résumé des affirmations vérifiées\nSeule une affirmation a été évaluée : « 8 000 vétérans se suicident chaque année ». Cette affirmation a été jugée probablement fausse avec une confiance de 0,80. Les sources fiables, telles que giffords.org et military.com, indiquent que le nombre de suicides parmi les vétérans est d'environ 6 400 par an, ce qui contredit l'affirmation.\n\n## Analyse détaillée\nL'analyse a révélé que l'affirmation était contredite par des sources fiables, tandis qu'un post sur les réseaux sociaux la soutenait. Cependant, après vérification et en se basant sur des sources fiables, il a été constaté que le nombre réel de suicides parmi les vétérans est inférieur à celui affirmé. Des sources comme Wikipedia et RAND fournissent un contexte, mais ne contredisent ni ne soutiennent directement l'affirmation.\n\n## Sources principales\nLes sources principales utilisées pour cette analyse incluent giffords.org, military.com, ainsi que des références à des posts sur les réseaux sociaux et à des sources comme Wikipedia et RAND.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations vérifiées. Une analyse plus approfondie, incluant un plus grand éventail de sources et d'affirmations, pourrait fournir une image plus complète de l'exactitude de l'article.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "8,000 veterans commit suicide every year.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "8,000 veterans commit suicide every year.",
+      "verdict": "probablement_faux",
+      "confidence": 0.8,
+      "reasoning": "The claim that 8,000 veterans commit suicide every year is contradicted by multiple reliable sources, including giffords.org and military.com, which report numbers around 6,400. While the claim is supported by a social media post, fact-checking and reliable sources indicate the actual number is lower. Wikipedia and RAND sources provide context but do not directly contradict or support the claim.",
+      "sources_used": [
+        "https://giffords.org/lawcenter/memo/our-countrys-veteran-suicide-crisis/",
+        "https://www.military.com/daily-news/2026/02/12/va-releases-newest-veteran-suicide-data-heres-what-they-found.html"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 7.867813110351562e-06,
+    "extracteur": 0.23966598510742188,
+    "chercheur": 1.4311861991882324,
+    "analyste": 39.118733167648315,
+    "rapporteur": 6.85088324546814,
+    "total": 47.645978927612305
+  },
+  "errors": [],
+  "pipeline_success": true
+}

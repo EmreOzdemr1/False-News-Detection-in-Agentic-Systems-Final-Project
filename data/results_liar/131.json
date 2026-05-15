@@ -1,0 +1,53 @@
+{
+  "article_id": 131,
+  "input": {
+    "id": 131,
+    "input_type": "claim_text",
+    "claim": "Says Democrats cut $35 million from the state budget for Information Technology improvements.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "chris-christie"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,80. Cela signifie que, selon nos vérifications, il est probable que les affirmations contenues dans l'article soient fausses.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans cet article. L'affirmation selon laquelle les démocrates ont réduit de 35 millions de dollars le budget de l'État pour les améliorations de la technologie de l'information a été jugée probablement fausse avec une confiance de 0,80.\n\n## Analyse détaillée\nL'analyse détaillée de l'affirmation a révélé que le site de vérification des faits PolitiFact New Jersey contredit cette affirmation, indiquant que les calculs du gouverneur Christie étaient incorrects lorsqu'il a affirmé que les démocrates avaient réduit de 35 millions de dollars le budget pour les mises à niveau des ordinateurs de l'État. Même si d'autres sources mentionnent une réduction de 35 millions de dollars, elles ne sont pas liées à l'affirmation en question et se réfèrent à des subventions fédérales pour le développement numérique dans le Maine.\n\n## Sources principales\nLes sources utilisées pour cette analyse incluent PolitiFact New Jersey, qui a fourni des informations cruciales pour contredire l'affirmation.\n\n## Limites de l'analyse\nLes limites de cette analyse incluent le fait que seules quelques sources ont été consultées, et il est possible que d'autres informations puissent modifier le verdict. Cependant, sur la base des informations disponibles, le verdict probablement faux semble être le plus approprié.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Democrats cut $35 million from the state budget for Information Technology improvements.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Democrats cut $35 million from the state budget for Information Technology improvements.",
+      "verdict": "probablement_faux",
+      "confidence": 0.8,
+      "reasoning": "The claim that Democrats cut $35 million from the state budget for Information Technology improvements is contradicted by PolitiFact New Jersey, an authoritative fact-checker, which states that Christie's math was wrong when he claimed Democrats cut $35M for state computer upgrades. Although other sources mention a $35 million cut, they are unrelated to the claim and refer to federal grants for digital development in Maine. The fact-checker's contradiction outweighs the other sources, leading to a probablement_faux verdict.",
+      "sources_used": [
+        "https://www.nj.com/news/2011/08/politifact_nj_christies_math_w.html"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.1920928955078125e-05,
+    "extracteur": 0.25496697425842285,
+    "chercheur": 1.602424144744873,
+    "analyste": 0.8273422718048096,
+    "rapporteur": 1.6351490020751953,
+    "total": 4.32586407661438
+  },
+  "errors": [],
+  "pipeline_success": true
+}

@@ -1,0 +1,54 @@
+{
+  "article_id": 117,
+  "input": {
+    "id": 117,
+    "input_type": "claim_text",
+    "claim": "If Congress fails to act, the Obama administration intends to give away control of the internet to an international body akin to the United Nations.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "ted-cruz"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.8,
+  "final_report": "## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,80.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée, qui est que l'administration Obama a l'intention de donner le contrôle d'Internet à un organisme international similaire aux Nations Unies si le Congrès ne prend pas de mesures. Cette affirmation a été jugée probablement fausse avec une confiance de 0,80.\n\n## Analyse détaillée\nL'analyse détaillée de l'affirmation a révélé que celle-ci est contredite par une source de vérification des faits (politifact.com), qui indique que la déclaration faite par Ted Cruz sur l'administration Obama donnant le contrôle d'Internet à un organisme similaire aux Nations Unies est incorrecte. Bien que certaines sources (cruz.senate.gov, cbn.com) suggèrent le transfert de contrôle, une source grand public (cbsnews.com) a également vérifié l'affirmation et l'a trouvée trompeuse. Le transfert de contrôle à l'ICANN, mentionné dans d'autres sources, n'équivaut pas nécessairement à donner le contrôle à un organisme similaire aux Nations Unies.\n\n## Sources principales\nLes sources principales utilisées pour cette analyse incluent politifact.com, cruz.senate.gov, cbn.com et cbsnews.com.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent le nombre limité de sources utilisées et la possibilité que d'autres sources puissent fournir des informations contradictoires.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The Obama administration intends to give away control of the internet to an international body akin to the United Nations if Congress fails to act.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The Obama administration intends to give away control of the internet to an international body akin to the United Nations if Congress fails to act.",
+      "verdict": "probablement_faux",
+      "confidence": 0.8,
+      "reasoning": "The claim is contradicted by a fact-checker source (politifact.com), which indicates that the statement made by Ted Cruz about the Obama administration giving away control of the internet to a UN-like body is incorrect. Although some sources (cruz.senate.gov, cbn.com) suggest the transfer of control, a mainstream source (cbsnews.com) also fact-checks the claim and finds it to be misleading. The transfer of control to ICANN, as mentioned in other sources, does not necessarily equate to giving control to a UN-like body.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2016/sep/14/ted-cruz/ted-cruz-incorrect-about-obama-giving-control-inte/",
+        "https://www.cbsnews.com/news/donald-trump-campaign-fact-check-is-us-giving-away-the-internet/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.3828277587890625e-05,
+    "extracteur": 42.2023401260376,
+    "chercheur": 2.4488699436187744,
+    "analyste": 1.2166328430175781,
+    "rapporteur": 1.0764341354370117,
+    "total": 46.95028495788574
+  },
+  "errors": [],
+  "pipeline_success": true
+}

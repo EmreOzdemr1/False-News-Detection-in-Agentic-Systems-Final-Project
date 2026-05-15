@@ -1,0 +1,105 @@
+{
+  "article_id": 194,
+  "input": {
+    "id": 194,
+    "input_type": "claim_text",
+    "claim": "When a Gallup poll asked about presidential candidate characteristics, When they get to the question on, Would you vote for a socialist, it is even less popular than voting for atheists.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "jennifer-granholm"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.66,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,66.\n\n## Résumé des affirmations vérifiées\nLes quatre affirmations vérifiées sont les suivantes :\n- Une enquête Gallup a demandé aux répondants de donner leurs opinions sur les caractéristiques des candidats à la présidence.\n- Une question de l'enquête Gallup a demandé si les répondants voteraient pour un socialiste.\n- Une question de l'enquête Gallup a demandé si les répondants voteraient pour des athées.\n- Le vote pour un socialiste est moins populaire que le vote pour des athées selon une enquête Gallup.\nLes trois premières affirmations sont vraies avec une confiance de 0,90, tandis que la dernière affirmation est probablement vraie avec une confiance de 0,80.\n\n## Analyse détaillée\nL'analyse détaillée des affirmations montre que les preuves proviennent de sources fiables telles que le site Web officiel de Gallup, des médias mainstream et d'autres sources réputées. Les preuves sont cohérentes et renforcent la confiance dans les verdicts.\n\n## Sources principales\nLes sources principales utilisées pour cette analyse sont :\n- Le site Web officiel de Gallup (news.gallup.com)\n- Des médias mainstream tels que CNN\n- D'autres sources réputées telles que foxnews.com et aei.org\n\n## Limites de l'analyse\nLes limites de l'analyse incluent le fait que les preuves proviennent principalement de sources américaines et peuvent ne pas être représentatives d'autres pays ou régions. De plus, les enquêtes Gallup peuvent avoir des biais ou des limitations qui n'ont pas été pris en compte dans cette analyse.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "A Gallup poll asked about presidential candidate characteristics.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "A Gallup poll question asked if respondents would vote for a socialist.",
+      "language": "en"
+    },
+    {
+      "id": 3,
+      "text": "A Gallup poll question asked if respondents would vote for atheists.",
+      "language": "en"
+    },
+    {
+      "id": 4,
+      "text": "Voting for a socialist is less popular than voting for atheists according to a Gallup poll.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "A Gallup poll asked about presidential candidate characteristics.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that a Gallup poll asked about presidential candidate characteristics is supported by multiple evidence pieces from Gallup's official website, which provides historical trends and recent ratings of presidential candidates' personal qualities. All the evidence pieces are from a highly reliable source, news.gallup.com, which suggests that Gallup has indeed conducted polls on this topic.",
+      "sources_used": [
+        "https://news.gallup.com/poll/1732/presidential-ratings-personal-characteristics.aspx",
+        "https://news.gallup.com/poll/268373/americans-views-presidential-candidates-nov-2019-trends.aspx",
+        "https://news.gallup.com/poll/317474/say-neither-candidate-good-president.aspx",
+        "https://news.gallup.com/poll/651692/voters-choice-character-leadership-skill.aspx",
+        "https://news.gallup.com/poll/208655/americans-views-donald-trump-characteristics-qualities-trends.aspx"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "A Gallup poll question asked if respondents would vote for a socialist.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that a Gallup poll question asked if respondents would vote for a socialist is supported by multiple sources from Gallup itself, including news.gallup.com, which provides direct evidence of such a poll. Other sources, such as foxnews.com and aei.org, also reference the Gallup poll, further confirming its existence. The consistency across these sources strengthens the confidence in the verdict.",
+      "sources_used": [
+        "https://news.gallup.com/poll/254120/less-half-vote-socialist-president.aspx",
+        "https://www.foxnews.com/media/gallup-poll-would-not-vote-socialist-bernie-sanders"
+      ]
+    },
+    {
+      "claim_id": 3,
+      "claim_text": "A Gallup poll question asked if respondents would vote for atheists.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that a Gallup poll asked if respondents would vote for atheists is supported by multiple sources, including mainstream media (CNN) and the Gallup organization itself. These sources confirm that Gallup has indeed asked this question in their polls, with results showing a majority of Americans would vote for an atheist president. The consistency across these reliable sources strengthens the confidence in the verdict.",
+      "sources_used": [
+        "https://edition.cnn.com/2015/06/25/living/atheist-president-gallup",
+        "https://news.gallup.com/poll/155285/atheists-muslims-bias-presidential-candidates.aspx"
+      ]
+    },
+    {
+      "claim_id": 4,
+      "claim_text": "Voting for a socialist is less popular than voting for atheists according to a Gallup poll.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim is supported by multiple Gallup polls, which indicate that a significant portion of Americans are unwilling to vote for a socialist candidate. While the sources are not fact-checkers, they are from reputable news outlets and Gallup's own website, providing credible evidence. The snippets from news.gallup.com (sources 2 and 3) specifically mention that less than half of Americans would vote for a socialist candidate, and that socialism is still a political liability in the US.",
+      "sources_used": [
+        "https://news.gallup.com/poll/254120/less-half-vote-socialist-president.aspx",
+        "https://news.gallup.com/poll/285563/socialism-atheism-political-liabilities.aspx"
+      ]
+    }
+  ],
+  "evidence_count": 20,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.71661376953125e-05,
+    "extracteur": 0.44113898277282715,
+    "chercheur": 5.036233901977539,
+    "analyste": 62.540363788604736,
+    "rapporteur": 56.33898591995239,
+    "total": 124.36185002326965
+  },
+  "errors": [],
+  "pipeline_success": true
+}

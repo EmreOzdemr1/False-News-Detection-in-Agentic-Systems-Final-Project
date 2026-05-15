@@ -1,0 +1,54 @@
+{
+  "article_id": 159,
+  "input": {
+    "id": 159,
+    "input_type": "claim_text",
+    "claim": "Hobby Lobby provided this (birth control) coverage before they decided to drop it to file suit.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "sally-kohn"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement vrai, avec une confiance de 0,80.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans cet article. L'affirmation selon laquelle Hobby Lobby fournissait une couverture de contrôle des naissances avant de l'abandonner pour intenter une action en justice a été jugée probablement vraie avec une confiance de 0,80.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé que des sources telles que PolitiFact et des médias sociaux soutiennent cette affirmation. Les sources de médias grand public comme NPR discutent de la décision, mais n'abordent pas directement l'affirmation. D'autres sources, comme Planned Parenthood et l'ACLU, fournissent un contexte mais ne confirment ni n'infirment directement l'affirmation.\n\n## Sources principales\nLes sources utilisées pour évaluer cette affirmation incluent des sites de vérification des faits et des médias sociaux, ainsi que des sources d'information grand public.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le nombre limité de sources utilisées pour évaluer l'affirmation, ainsi que la possibilité que certaines sources puissent avoir des biais ou des intérêts particuliers.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Hobby Lobby provided birth control coverage before dropping it to file suit.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Hobby Lobby provided birth control coverage before dropping it to file suit.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that Hobby Lobby provided birth control coverage before dropping it to file suit is supported by a fact-checker source (PolitiFact) and a social media post, but the fact-checker source is more authoritative. Mainstream media sources (NPR) discuss the ruling but do not directly address the claim. Other sources (Planned Parenthood, ACLU) provide context but do not directly confirm or deny the claim.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2014/jul/01/sally-kohn/did-hobby-lobby-once-provide-birth-control-coverag/",
+        "https://www.reddit.com/r/changemyview/comments/29hw62/cmv_the_negative_reaction_to_the_hobby_lobby/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 6.9141387939453125e-06,
+    "extracteur": 0.27046990394592285,
+    "chercheur": 1.89109206199646,
+    "analyste": 0.7202868461608887,
+    "rapporteur": 1.0944640636444092,
+    "total": 3.982050895690918
+  },
+  "errors": [],
+  "pipeline_success": true
+}

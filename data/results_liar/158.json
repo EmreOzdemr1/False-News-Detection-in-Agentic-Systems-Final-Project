@@ -1,0 +1,57 @@
+{
+  "article_id": 158,
+  "input": {
+    "id": 158,
+    "input_type": "claim_text",
+    "claim": "Three out of the 18 benchmarks of the (GAO) have been fulfilled. Even among Republican math, that is a failing grade.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "bill-richardson"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.4,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,40. Cela signifie que les preuves disponibles ne permettent pas de confirmer ou d'infirmer les affirmations avec certitude.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée, à savoir que trois des 18 références de la GAO ont été remplies. Le verdict pour cette affirmation est également incertain, en raison du manque de preuves directes.\n\n## Analyse détaillée\nL'analyse a révélé que les preuves fournies ne soutiennent ni ne contredisent directement l'affirmation. Les sources utilisées, y compris le site gao.gov et les réseaux sociaux, ne fournissent pas d'informations concluantes sur le respect des références de la GAO.\n\n## Sources principales\nLes sources utilisées pour l'analyse comprennent des sites web gouvernementaux et des réseaux sociaux. Cependant, aucune de ces sources ne fournit de preuves directes pour étayer ou contredire l'affirmation.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le manque de preuves directes pour soutenir ou contredire l'affirmation. Les sources disponibles ne fournissent pas d'informations suffisantes pour prendre une décision éclairée sur la véracité de l'affirmation.\n",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Three out of the 18 benchmarks of the GAO have been fulfilled.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Three out of the 18 benchmarks of the GAO have been fulfilled.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim states that three out of the 18 benchmarks of the GAO have been fulfilled, but none of the provided evidence pieces directly support or contradict this claim. The evidence from gao.gov (academic_gov) provides information on various topics related to the GAO, but does not specifically address the fulfillment of benchmarks. The social media source (youtube.com) is of low reliability and does not provide conclusive evidence. Therefore, the verdict is uncertain due to the lack of direct evidence.",
+      "sources_used": [
+        "https://www.gao.gov/products/gao-18-207",
+        "https://www.gao.gov/products/gao-18-571t",
+        "https://www.gao.gov/topics/government-operations",
+        "https://www.gao.gov/blog/celebrating-100-years-making-government-work-better-you",
+        "https://www.youtube.com/watch?v=5zTI_6niBqY"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.3113021850585938e-05,
+    "extracteur": 26.211960792541504,
+    "chercheur": 1.118772029876709,
+    "analyste": 2.7701261043548584,
+    "rapporteur": 1.2291488647460938,
+    "total": 31.336009979248047
+  },
+  "errors": [],
+  "pipeline_success": true
+}

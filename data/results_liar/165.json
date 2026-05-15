@@ -1,0 +1,54 @@
+{
+  "article_id": 165,
+  "input": {
+    "id": 165,
+    "input_type": "claim_text",
+    "claim": "Salaries for Virginias teachers are below the national average.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "kitty-boitnott"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement vrai, avec une confiance de 0,80.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : les salaires des enseignants de Virginie sont inférieurs à la moyenne nationale. Cette affirmation a été jugée probablement vraie avec une confiance de 0,80.\n\n## Analyse détaillée\nL'affirmation selon laquelle les salaires des enseignants de Virginie sont inférieurs à la moyenne nationale est étayée par plusieurs sources, notamment wvtf.org, virginiamercury.com et veanea.org, qui fournissent des données et des rapports d'organisations réputées telles que la National Education Association. Bien que toutes les sources ne soient pas très fiables, la cohérence de l'information à travers plusieurs sources suggère que l'affirmation est probablement vraie.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent des sites web tels que wvtf.org, virginiamercury.com et veanea.org, ainsi que des rapports de la National Education Association.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le nombre limité de sources utilisées pour vérifier l'affirmation, ainsi que la faible fiabilité de certaines sources, telles que les réseaux sociaux.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Salaries for Virginia's teachers are below the national average.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Salaries for Virginia's teachers are below the national average.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that salaries for Virginia's teachers are below the national average is supported by multiple sources, including wvtf.org, virginiamercury.com, and veanea.org, which provide data and reports from reputable organizations such as the National Education Association. Although the sources are not all highly reliable, the consistency of the information across multiple sources suggests that the claim is likely true. The social media post from facebook.com also supports the claim, but its low reliability is outweighed by the other sources.",
+      "sources_used": [
+        "https://www.wvtf.org/news/2025-09-04/new-data-shows-virginia-continues-to-lag-behind-national-average-on-teacher-pay",
+        "https://virginiamercury.com/2025/05/01/national-ranking-shows-despite-hike-virginia-teachers-pay-is-stagnant-compared-to-other-states/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.0728836059570312e-05,
+    "extracteur": 0.32639384269714355,
+    "chercheur": 1.2241389751434326,
+    "analyste": 3.8941211700439453,
+    "rapporteur": 41.58177614212036,
+    "total": 47.032148122787476
+  },
+  "errors": [],
+  "pipeline_success": true
+}

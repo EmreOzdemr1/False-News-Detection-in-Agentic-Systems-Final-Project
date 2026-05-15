@@ -1,0 +1,54 @@
+{
+  "article_id": 162,
+  "input": {
+    "id": 162,
+    "input_type": "claim_text",
+    "claim": "Says Obama adviser David Plouffe took large piles of cash from a joint venture partner of a company owned by Irans Revolutionary Guard.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "secure-america-now"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.4,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,40. Cela signifie que les preuves disponibles ne sont pas suffisantes pour confirmer ou infirmer les affirmations présentées.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée : David Plouffe, un conseiller d'Obama, aurait reçu de grosses sommes d'argent d'un partenaire de joint-venture d'une entreprise appartenant à la Garde révolutionnaire iranienne. Le verdict pour cette affirmation est également incertain, avec une confiance de 0,40.\n\n## Analyse détaillée\nL'analyse a révélé que les preuves disponibles ne traitent pas directement de l'affirmation en question. Les sources utilisées, y compris des sources de vérification des faits et un article du New York Times, ne fournissent pas d'informations suffisantes pour prendre une décision éclairée.\n\n## Sources principales\nLes sources utilisées pour cette analyse comprennent deux sources de vérification des faits et un article du New York Times.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le manque de preuves directes liées à l'affirmation en question. Les sources disponibles ne fournissent pas d'informations suffisantes pour confirmer ou infirmer l'affirmation, ce qui rend difficile la prise d'une décision éclairée.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "David Plouffe, an Obama adviser, took large piles of cash from a joint venture partner of a company owned by Iran's Revolutionary Guard.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "David Plouffe, an Obama adviser, took large piles of cash from a joint venture partner of a company owned by Iran's Revolutionary Guard.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim about David Plouffe taking large piles of cash from a joint venture partner of a company owned by Iran's Revolutionary Guard is not directly addressed by any of the provided evidence pieces. While there are multiple fact-checker sources, none of them directly relate to the claim in question. The mainstream media source from The New York Times discusses David Plouffe's involvement with Kamala Harris' campaign but does not mention the claim. Therefore, the evidence is insufficient to make a definitive judgment.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/list?page=5&category=foreign-policy&ruling=mostly-true",
+        "https://www.nytimes.com/2024/08/02/us/politics/kamala-harris-david-plouffe-obama.html?smid=url-share"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.6927719116210938e-05,
+    "extracteur": 1.3178720474243164,
+    "chercheur": 4.317627906799316,
+    "analyste": 5.894161939620972,
+    "rapporteur": 2.2943761348724365,
+    "total": 13.83061408996582
+  },
+  "errors": [],
+  "pipeline_success": true
+}

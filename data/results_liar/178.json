@@ -1,0 +1,55 @@
+{
+  "article_id": 178,
+  "input": {
+    "id": 178,
+    "input_type": "claim_text",
+    "claim": "Almost every poll has shown that Sanders vs. Trump does a lot better than Clinton vs. Trump and, thats true nationally.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "bernie-s"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement vrai, avec une confiance de 0,80.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : presque tous les sondages montrent que Sanders contre Trump se porte mieux que Clinton contre Trump au niveau national. Cette affirmation a été jugée probablement vraie avec une confiance de 0,80.\n\n## Analyse détaillée\nL'affirmation est étayée par plusieurs sources médiatiques de premier plan, notamment NBC News et Al Jazeera, qui rapportent que les sondages montrent Bernie Sanders performant mieux contre Donald Trump que Hillary Clinton. De plus, une source de vérification des faits, PolitiFact, confirme que Sanders a déclaré qu'il se porte mieux contre Trump et fournit un contexte pour cette affirmation. Même si toutes les sources ne sont pas de la plus haute fiabilité, la prépondérance des preuves provenant de sources crédibles soutient l'affirmation.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent NBC News, Al Jazeera et PolitiFact, pour un total de 3 sources.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le nombre limité d'affirmations vérifiées, ce qui ne permet pas de tirer des conclusions plus larges sur l'article dans son ensemble.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Almost every poll has shown that Sanders vs. Trump does better than Clinton vs. Trump nationally.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Almost every poll has shown that Sanders vs. Trump does better than Clinton vs. Trump nationally.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim is supported by multiple mainstream sources, including NBC News and Al Jazeera, which report that polls show Bernie Sanders performing better against Donald Trump than Hillary Clinton. Additionally, a fact-checker source, PolitiFact, confirms that Sanders has stated he polls better against Trump, and provides context for this claim. While not all sources are of the highest reliability, the preponderance of evidence from credible outlets supports the claim.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2016/may/29/bernie-sanders/bernie-sanders-says-he-polls-better-against-donald/",
+        "https://www.nbcnews.com/meet-the-press/poll-sanders-outperforms-clinton-matchup-against-trump-n498076",
+        "https://www.aljazeera.com/features/2016/5/15/polls-sanders-has-more-potential-to-beat-trump"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.6927719116210938e-05,
+    "extracteur": 0.24753117561340332,
+    "chercheur": 1.4070377349853516,
+    "analyste": 0.9302511215209961,
+    "rapporteur": 44.43735098838806,
+    "total": 47.02819013595581
+  },
+  "errors": [],
+  "pipeline_success": true
+}

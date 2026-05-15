@@ -1,0 +1,70 @@
+{
+  "article_id": 100,
+  "input": {
+    "id": 100,
+    "input_type": "claim_text",
+    "claim": "The new health care law will force seniors into Barack Obamas government-run health care program.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "dan-coats"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.38,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec un niveau de confiance de 0,38. Cela signifie que les informations présentées ne sont pas suffisamment claires ou étayées pour permettre une conclusion définitive.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été évaluées. La première affirmation, selon laquelle il existe une nouvelle loi sur les soins de santé, est probablement vraie avec un niveau de confiance de 0,80. La deuxième affirmation, selon laquelle la nouvelle loi sur les soins de santé obligerait les personnes âgées à rejoindre un programme de soins de santé géré par le gouvernement, est probablement fausse avec un niveau de confiance de 0,70.\n\n## Analyse détaillée\nL'affirmation concernant la nouvelle loi sur les soins de santé est étayée par plusieurs sources, bien que celles-ci ne soient pas considérées comme très fiables. L'absence de preuves contradictoires de la part de sources plus autorisées renforce la probabilité que cette affirmation soit vraie. En revanche, l'affirmation selon laquelle les personnes âgées seraient forcées de rejoindre un programme de soins de santé géré par le gouvernement est contredite par le manque de preuves solides et par des sources peu fiables.\n\n## Sources principales\nLes sources utilisées pour l'évaluation de ces affirmations comprennent des sites web tels que cmadocs.org, capphysicians.com et americanbar.org, qui fournissent des détails sur les nouvelles lois sur les soins de santé. Cependant, l'absence de confirmation de la part de sources médiatiques ou de vérificateurs de faits plus autorisés limite la confiance dans ces informations.\n\n## Limites de l'analyse\nLa principale limite de cette analyse réside dans la qualité et la fiabilité des sources utilisées. L'absence de sources très fiables et de preuves solides rend difficile l'établissement d'un verdict définitif. De plus, les informations disponibles peuvent ne pas être à jour ou complètes, ce qui pourrait influencer l'exactitude des conclusions tirées.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "There is a new health care law.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "The new health care law will force seniors into a government-run health care program.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "There is a new health care law.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim of a new health care law is supported by multiple 'other' sources, including cmadocs.org, capphysicians.com, and americanbar.org, which provide specific details about new health care laws taking effect in 2026. Although these sources are not considered highly reliable under the given rules, their consistency and the lack of contradictory evidence from more authoritative sources suggest that the claim is likely true. However, without confirmation from mainstream media or fact-checker sources, the confidence level is not higher.",
+      "sources_used": [
+        "https://www.cmadocs.org/newsroom/news/view/ArticleId/51098/Notable-health-care-laws-taking-effect-in-2026",
+        "https://www.capphysicians.com/articles/new-healthcare-laws-2026-key-takeaways-practicing-physicians"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "The new health care law will force seniors into a government-run health care program.",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that the new health care law will force seniors into a government-run health care program is contradicted by the lack of authoritative fact-checker sources supporting it, and the majority of the evidence provided is from 'other' sources which require case-by-case judgment. While some sources suggest changes to Medicare, such as auto-enrollment in Medicare Advantage, there is no strong evidence to suggest that seniors will be forced into a government-run program. The social media source is of low reliability and does not significantly impact the verdict.",
+      "sources_used": [
+        "https://www.newsweek.com/new-medicare-rule-could-force-seniors-switch-health-insurance-1928581",
+        "https://www.marketwatch.com/story/you-will-be-auto-enrolled-in-medicare-advantage-and-locked-in-for-three-years-under-this-new-bill-in-congress-c67b09f4"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "fr"
+  },
+  "timings": {
+    "collecteur": 1.52587890625e-05,
+    "extracteur": 0.3288590908050537,
+    "chercheur": 2.5532548427581787,
+    "analyste": 43.93467903137207,
+    "rapporteur": 19.554919958114624,
+    "total": 66.37717199325562
+  },
+  "errors": [],
+  "pipeline_success": true
+}

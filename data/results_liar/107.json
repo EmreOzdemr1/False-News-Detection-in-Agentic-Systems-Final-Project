@@ -1,0 +1,71 @@
+{
+  "article_id": 107,
+  "input": {
+    "id": 107,
+    "input_type": "claim_text",
+    "claim": "Says in regard to providing more tax cuts for the rich, Bill Pascrell said, Republicans had great ideas. I liked some of their ideas.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "steve-rothman"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 0.43,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 0,43.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été évaluées. La première affirmation, selon laquelle Bill Pascrell a déclaré que les républicains avaient de grandes idées concernant la fourniture de coupes d'impôts supplémentaires pour les riches, est fausse avec une confiance de 0,90. La deuxième affirmation, selon laquelle Bill Pascrell a aimé certaines des idées des républicains concernant la fourniture de coupes d'impôts supplémentaires pour les riches, est probablement fausse avec une confiance de 0,80.\n\n## Analyse détaillée\nL'analyse des affirmations a révélé que les déclarations de Bill Pascrell sur les réseaux sociaux, tels que Facebook, contredisent la première affirmation. De plus, les sources mainstream et académiques, telles que NBC News et le Joint Economic Committee, indiquent que les démocrates, y compris Bill Pascrell, sont opposés à l'extension des coupes d'impôts pour les riches.\n\n## Sources principales\nLes sources utilisées pour l'analyse incluent des posts sur les réseaux sociaux, des sources mainstream et des sources académiques, telles que NBC News et le Joint Economic Committee.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent la faible fiabilité de certaines sources, telles que les posts sur les réseaux sociaux, et le manque de sources factuelles confirmant les affirmations. Cependant, la cohérence des sources et l'absence de preuves crédibles soutenant les affirmations suggèrent que les conclusions sont probablement justes.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Bill Pascrell said Republicans had great ideas regarding providing more tax cuts for the rich.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "Bill Pascrell liked some of the Republicans' ideas regarding providing more tax cuts for the rich.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Bill Pascrell said Republicans had great ideas regarding providing more tax cuts for the rich.",
+      "verdict": "faux",
+      "confidence": 0.9,
+      "reasoning": "The claim that Bill Pascrell said Republicans had great ideas regarding providing more tax cuts for the rich is contradicted by multiple social media posts from his official Facebook page, which criticize Republicans for passing tax cuts that benefit the rich and big corporations. Although these sources are of low reliability, their consistency and the lack of any credible evidence supporting the claim suggest that it is likely false. No fact-checker or mainstream media sources were provided to confirm the claim, further supporting the conclusion that it is false.",
+      "sources_used": [
+        "https://www.facebook.com/pascrell/posts/house-republicans-are-so-fixated-on-rigging-the-tax-code-to-benefit-corporations/10155798619444156/",
+        "https://www.facebook.com/pascrell/posts/i-got-a-little-fired-up-this-morning-when-my-republican-colleagues-whined-that-w/10159251985999156/",
+        "https://www.facebook.com/pascrell/posts/in-2017-republicans-passed-a-2-trillion-tax-cut-for-big-business-billionaires-no/10158868638174156/"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "Bill Pascrell liked some of the Republicans' ideas regarding providing more tax cuts for the rich.",
+      "verdict": "probablement_faux",
+      "confidence": 0.8,
+      "reasoning": "The claim that Bill Pascrell liked some of the Republicans' ideas regarding providing more tax cuts for the rich is contradicted by evidence from mainstream and academic_gov sources, which suggest that Republicans are pushing for tax cuts that benefit the wealthy, while Democrats, including possibly Bill Pascrell, are critical of such measures. Social media posts from Facebook and YouTube, while not reliable, also do not support the claim. The most reliable sources, including NBC News and the Joint Economic Committee, indicate that Democrats are opposed to extending tax cuts for the wealthy.",
+      "sources_used": [
+        "https://www.nbcnews.com/politics/congress/republicans-reconsider-commitment-tax-cuts-rich-trump-agenda-bill-rcna201167",
+        "https://www.jec.senate.gov/public/_cache/files/d9617b05-8053-47fd-adf2-b84a29e26522/republicans-want-to-extend-tax-cuts-that-benefit-the-wealthy-and-make-everyone-else-pay-for-it.pdf"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 2.193450927734375e-05,
+    "extracteur": 0.4227440357208252,
+    "chercheur": 2.6552681922912598,
+    "analyste": 44.03532314300537,
+    "rapporteur": 20.274405241012573,
+    "total": 67.39502596855164
+  },
+  "errors": [],
+  "pipeline_success": true
+}

@@ -1,0 +1,73 @@
+{
+  "article_id": 129,
+  "input": {
+    "id": 129,
+    "input_type": "claim_text",
+    "claim": "Not only is there no scientific evidence that CO2 is a pollutant, higher CO2 concentrations actually help ecosystems support more plant and animal life.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "plantsneedco2org"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.32,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,32. Cela signifie que, dans l'ensemble, les affirmations présentées dans l'article sont contradictoires avec les preuves scientifiques et académiques disponibles.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été évaluées. La première, qui stipule qu'il n'y a pas de preuves scientifiques que le CO2 est un polluant, a été jugée probablement fausse avec une confiance de 0,70. La deuxième affirmation, qui suggère que des concentrations plus élevées de CO2 aident les écosystèmes à soutenir plus de vie végétale et animale, a reçu un verdict incertain avec une confiance de 0,60.\n\n## Analyse détaillée\nL'analyse de la première affirmation a révélé que les preuves scientifiques et académiques, notamment celles provenant de sources fiables comme pubs.rsc.org et facebook.com, contredisent l'affirmation selon laquelle le CO2 n'est pas un polluant. En revanche, la deuxième affirmation a reçu un soutien mitigé de sources académiques et gouvernementales, mais les effets négatifs du changement climatique pourraient surpasser les avantages potentiels d'un CO2 élevé.\n\n## Sources principales\nLes sources utilisées pour l'évaluation incluent des publications académiques (pubs.rsc.org, harvardforest1.fas.harvard.edu), des sites web d'experts (facebook.com), des organisations gouvernementales (climate.mit.edu) et des médias grand public (wsj.com, scientificamerican.com).\n\n## Limites de l'analyse\nLes limites de cette analyse incluent la disponibilité et la fiabilité des sources utilisées, ainsi que la complexité des sujets abordés. Les verdicts rendus sont basés sur les preuves disponibles au moment de l'analyse et pourraient être sujets à révision à mesure que de nouvelles informations deviennent disponibles.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "There is no scientific evidence that CO2 is a pollutant",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "Higher CO2 concentrations help ecosystems support more plant and animal life",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "There is no scientific evidence that CO2 is a pollutant",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that there is no scientific evidence that CO2 is a pollutant is contradicted by evidence from a reliable academic source (pubs.rsc.org) and a social media post from a credible expert (facebook.com), while being supported by less reliable sources (cornwallalliance.org, thepublicdiscourse.com) and a mainstream media source with a quote that can be seen as misleading (wsj.com). The weight of evidence, especially from scientific and academic sources, suggests that CO2 can indeed be considered a pollutant due to its impact on human health and the biosphere.",
+      "sources_used": [
+        "https://pubs.rsc.org/en/content/articlelanding/2025/va/d5va00017c",
+        "https://www.facebook.com/katharine.hayhoe/videos/is-carbon-dioxide-really-a-pollutant-global-weirding/710708617972359/"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "Higher CO2 concentrations help ecosystems support more plant and animal life",
+      "verdict": "incertain",
+      "confidence": 0.6,
+      "reasoning": "The claim that higher CO2 concentrations help ecosystems support more plant and animal life is supported by some academic_gov sources (e.g., harvardforest1.fas.harvard.edu, climate.mit.edu) and other sources (e.g., pioga.org, co2science.org), which suggest that increased CO2 can boost plant growth. However, other sources (e.g., scientificamerican.com) indicate that the negative effects of climate change may outweigh any potential benefits of elevated CO2. The evidence is mixed, and the sources used have varying levels of reliability, leading to an uncertain verdict.",
+      "sources_used": [
+        "https://pioga.org/just-the-facts-more-co2-is-good-less-is-bad/",
+        "https://harvardforest1.fas.harvard.edu/publications/pdfs/Bazzaz_AnnReviewEcologySystematics_1990.pdf",
+        "https://climate.mit.edu/ask-mit/dont-plants-do-better-environments-very-high-co2",
+        "https://www.co2science.org/education/reports/co2benefits/biosphericbenefit.php",
+        "https://www.scientificamerican.com/article/ask-the-experts-does-rising-co2-benefit-plants1/"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.8835067749023438e-05,
+    "extracteur": 0.42770886421203613,
+    "chercheur": 2.8465778827667236,
+    "analyste": 43.538301944732666,
+    "rapporteur": 41.77988600730896,
+    "total": 88.59959721565247
+  },
+  "errors": [],
+  "pipeline_success": true
+}

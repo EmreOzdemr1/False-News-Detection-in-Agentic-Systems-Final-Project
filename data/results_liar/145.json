@@ -1,0 +1,57 @@
+{
+  "article_id": 145,
+  "input": {
+    "id": 145,
+    "input_type": "claim_text",
+    "claim": "If they made no changes whatsoever, the [state employees pension] plan still had enough money to go forward for approximately the next 16 years.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "philip-keefe"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.4,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,40. Cela signifie que les informations fournies ne permettent pas de déterminer avec certitude l'exactitude des affirmations.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée : « Le régime de pension des employés de l'État avait suffisamment d'argent pour aller de l'avant pendant environ les 16 prochaines années sans aucun changement ». Le verdict pour cette affirmation est également incertain, avec une confiance de 0,40.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé qu'il n'y a pas de preuve directe pour la soutenir ou la contredire. La plupart des preuves discutent de la réforme des pensions, des problèmes de financement et des options d'achat, mais ne fournissent pas de déclaration claire sur le statut financier actuel du régime ou sa capacité à se maintenir pendant 16 ans.\n\n## Sources principales\nLes sources utilisées pour l'analyse comprennent 5 références, mais aucune d'entre elles ne fournit d'information directe et fiable pour déterminer l'exactitude de l'affirmation.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le manque de preuves directes et fiables pour soutenir ou contredire l'affirmation. Les informations disponibles sont insuffisantes pour déterminer avec certitude l'exactitude de l'affirmation, ce qui conduit à un verdict incertain.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The state employees pension plan had enough money to go forward for approximately the next 16 years without any changes.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The state employees pension plan had enough money to go forward for approximately the next 16 years without any changes.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim that the state employees pension plan had enough money to go forward for approximately the next 16 years without any changes is not directly supported or contradicted by the provided evidence. Most of the evidence discusses pension reform, funding issues, and buyout options, but does not provide a clear statement about the plan's current financial status or its ability to sustain itself for 16 years. The lack of direct information from authoritative sources such as fact-checkers or mainstream media makes it difficult to determine the accuracy of the claim.",
+      "sources_used": [
+        "https://www.wqad.com/article/news/politics/new-illinois-law-will-extend-pension-buyout-option-for-state-employees-through-2026/526-90e88e8b-1a74-4125-a38b-6cd71ff2d669",
+        "https://www.youtube.com/watch?v=k9t5amvHVL8",
+        "https://www.wifr.com/2026/01/29/issues-illinois-pension-problem/",
+        "https://gov-pritzker-newsroom.prezly.com/gov-pritzkers-path-to-full-pension-funding",
+        "https://capitolnewsillinois.com/news/this-issue-isnt-going-away-illinois-lawmakers-delay-pension-reform-again/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.9073486328125e-05,
+    "extracteur": 0.32820725440979004,
+    "chercheur": 2.6492059230804443,
+    "analyste": 42.81395411491394,
+    "rapporteur": 1.1717209815979004,
+    "total": 46.969153881073
+  },
+  "errors": [],
+  "pipeline_success": true
+}

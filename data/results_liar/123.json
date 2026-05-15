@@ -1,0 +1,54 @@
+{
+  "article_id": 123,
+  "input": {
+    "id": 123,
+    "input_type": "claim_text",
+    "claim": "Says union bosses bused protesters to aCentral Florida education protest.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "florida-chamber-commerce"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.4,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,40. Cela signifie que les preuves présentées ne permettent pas de confirmer ou d'infirmer de manière définitive les affirmations contenues dans l'article.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée : « Les chefs de syndicat ont transporté des manifestants à une manifestation pour l'éducation en Floride centrale ». Le verdict pour cette affirmation est également incertain, avec une confiance de 0,40.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé que les preuves présentées ne soutiennent pas directement ou ne contredisent pas l'affirmation. Certains sources suggèrent que les syndicats ont été impliqués dans l'organisation de rassemblements, mais il n'y a aucune indication claire du transport de manifestants en bus. Les preuves sont mitigées et proviennent principalement de sources de faible fiabilité, telles que les médias sociaux, ou d'autres sources qui nécessitent un jugement au cas par cas.\n\n## Sources principales\nLes sources utilisées pour évaluer l'affirmation sont limitées à 2 sources, ce qui peut ne pas être représentatif de l'ensemble des preuves disponibles.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent la disponibilité limitée de preuves de haute qualité et la dépendance à l'égard de sources de faible fiabilité. Cela peut avoir un impact sur la confiance dans le verdict et souligne la nécessité d'une évaluation plus approfondie et plus complète.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Union bosses bused protesters to a Central Florida education protest.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Union bosses bused protesters to a Central Florida education protest.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim that union bosses bused protesters to a Central Florida education protest is not directly supported or contradicted by the provided evidence. While some sources suggest union involvement in organizing rallies, there is no clear indication of busing protesters. The evidence is mixed and mostly from low-reliability sources, such as social media, or other sources that require case-by-case judgment.",
+      "sources_used": [
+        "https://www.cfpublic.org/education/2026-02-18/floridas-largest-teachers-union-says-it-doesnt-condone-or-support-student-walkouts",
+        "https://www.facebook.com/news6/posts/some-central-florida-students-continue-protesting-officers-who-work-for-the-coun/1343451717816885/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.5974044799804688e-05,
+    "extracteur": 1.311311960220337,
+    "chercheur": 1.383687973022461,
+    "analyste": 6.891896724700928,
+    "rapporteur": 1.5788650512695312,
+    "total": 11.172764301300049
+  },
+  "errors": [],
+  "pipeline_success": true
+}

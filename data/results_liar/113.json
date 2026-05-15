@@ -1,0 +1,55 @@
+{
+  "article_id": 113,
+  "input": {
+    "id": 113,
+    "input_type": "claim_text",
+    "claim": "Any legislative action that is taken now could very well be rendered completely null and void by the decision of the Supreme Court expected this June.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "thomas-tobin"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement vrai, avec une confiance de 0,80.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans cet article. L'affirmation selon laquelle la Cour suprême devrait rendre une décision ce mois de juin a été jugée probablement vraie avec une confiance de 0,80.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé que plusieurs sources, notamment constitutioncenter.org, yahoo.com et usatoday.com, soutiennent cette affirmation. Bien que ces sources ne soient pas considérées comme des médias mainstream, leur contenu suggère un modèle de décisions attendues de la Cour suprême en juin. Les sources des médias sociaux, telles que youtube.com et facebook.com, mentionnent également les décisions de la Cour suprême, mais leur fiabilité est plus faible. Étant donné la cohérence entre ces sources, il est probable que l'affirmation soit vraie.\n\n## Sources principales\nLes sources utilisées pour évaluer l'affirmation incluent constitutioncenter.org, yahoo.com et usatoday.com.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le nombre restreint de sources utilisées pour évaluer l'affirmation. De plus, la fiabilité des sources des médias sociaux est plus faible que celle des sources traditionnelles.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The Supreme Court is expected to make a decision this June.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The Supreme Court is expected to make a decision this June.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that the Supreme Court is expected to make a decision this June is supported by multiple sources, including constitutioncenter.org, yahoo.com, and usatoday.com, which are considered reliable. Although these sources are not categorized as 'mainstream' media, their content suggests a pattern of expected Supreme Court decisions in June. Social media sources, such as youtube.com and facebook.com, also mention Supreme Court decisions, but their reliability is lower. Given the consistency across these sources, it is probable that the claim is true.",
+      "sources_used": [
+        "https://constitutioncenter.org/blog/june-supreme-court-decisions-to-include-trump-abortion-second-amendment",
+        "https://www.yahoo.com/news/supreme-court-set-furious-round-210000877.html",
+        "https://www.usatoday.com/story/news/politics/2025/06/04/supreme-court-decisions/84029730007/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.3828277587890625e-05,
+    "extracteur": 2.3035030364990234,
+    "chercheur": 1.2856428623199463,
+    "analyste": 5.9020140171051025,
+    "rapporteur": 2.0703940391540527,
+    "total": 11.568611145019531
+  },
+  "errors": [],
+  "pipeline_success": true
+}

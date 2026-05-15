@@ -1,0 +1,55 @@
+{
+  "article_id": 147,
+  "input": {
+    "id": 147,
+    "input_type": "claim_text",
+    "claim": "Says Many people Ive talked to are angry that because of City Hall inaction we may have to spend a needless $500 million to cover and treat our pure drinking water.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "eileen-brady"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.7,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est probablement_vrai, avec une confiance de 0,70.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans cet article. L'affirmation selon laquelle la ville peut devoir dépenser 500 millions de dollars pour couvrir et traiter son eau potable a été jugée probablement_vrai avec une confiance de 0,70.\n\n## Analyse détaillée\nL'affirmation concernant les coûts de traitement de l'eau potable est étayée par plusieurs sources, notamment oregonlive.com, nbcsandiego.com et wizmnews.com. Ces sources fournissent des informations spécifiques sur les projets de traitement de l'eau et les plans d'infrastructure dans différentes villes. Même si ces sources ne sont pas très fiables, la cohérence des informations à travers les différentes sources renforce la confiance dans l'affirmation. Cependant, le manque de confirmation de la part des médias mainstream ou des sources de vérification des faits empêche un verdict plus fort.\n\n## Sources principales\nLes sources utilisées pour cette évaluation incluent oregonlive.com, nbcsandiego.com et wizmnews.com.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le manque de sources très fiables et de confirmation de la part des médias mainstream ou des sources de vérification des faits. Cela affecte la confiance dans le verdict et souligne la nécessité de poursuivre les recherches pour obtenir des informations plus précises et fiables.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The city may have to spend $500 million to cover and treat its drinking water.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The city may have to spend $500 million to cover and treat its drinking water.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.7,
+      "reasoning": "The claim that the city may have to spend $500 million to cover and treat its drinking water is supported by multiple 'other' type sources, including oregonlive.com, nbcsandiego.com, and wizmnews.com, which provide specific information about water treatment projects and infrastructure plans in various cities. Although the sources are not highly reliable, the consistency of the information across different sources increases the confidence in the claim. However, the lack of confirmation from mainstream media or fact-checker sources prevents a stronger verdict.",
+      "sources_used": [
+        "https://www.oregonlive.com/portland/2017/08/portland_to_treat_drinking_wat.html",
+        "https://www.nbcsandiego.com/news/local/500-million-pure-water-project-in-east-county-open-for-public-comment/171504/",
+        "https://www.wizmnews.com/2020/10/04/michigan-governor-releases-500-million-water-infrastructure-plan/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 2.288818359375e-05,
+    "extracteur": 0.33524298667907715,
+    "chercheur": 1.2079441547393799,
+    "analyste": 43.846115827560425,
+    "rapporteur": 1.2298698425292969,
+    "total": 46.6244261264801
+  },
+  "errors": [],
+  "pipeline_success": true
+}

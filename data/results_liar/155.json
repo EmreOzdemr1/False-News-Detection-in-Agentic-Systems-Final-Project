@@ -1,0 +1,57 @@
+{
+  "article_id": 155,
+  "input": {
+    "id": 155,
+    "input_type": "claim_text",
+    "claim": "My son had to resign his job because of federal regulations that Washington has put on us.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "anita-perry"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.4,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,40. Cela signifie que les preuves présentées ne permettent pas de tirer une conclusion claire sur la véracité des affirmations.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée : les réglementations fédérales à Washington ont causé la démission du fils de quelqu'un. Le verdict pour cette affirmation est également incertain, avec une confiance de 0,40.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé que les preuves présentées ne soutiennent pas directement ou ne contredisent pas la déclaration. Certaines sources mentionnent des problèmes de démission et des lois de l'État de Washington, mais elles ne relient pas spécifiquement ces problèmes aux réglementations fédérales. Les preuves sont mitigées et proviennent principalement de sources de faible fiabilité, ce qui rend difficile l'établissement d'un verdict concluant.\n\n## Sources principales\nLes sources utilisées pour l'analyse sont au nombre de 5, mais elles sont considérées comme de faible fiabilité.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent la qualité des sources utilisées et le manque de preuves claires pour soutenir ou contredire l'affirmation. Il est important de noter que les résultats de l'analyse doivent être interprétés avec prudence en raison de ces limites.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Federal regulations in Washington have caused someone's son to resign their job.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Federal regulations in Washington have caused someone's son to resign their job.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim that federal regulations in Washington have caused someone's son to resign their job is not directly supported or contradicted by the provided evidence. While some sources mention issues with job resignation and Washington state laws, they do not specifically link to federal regulations. The evidence is mixed and mostly from low-reliability sources, making it difficult to draw a conclusive verdict.",
+      "sources_used": [
+        "https://www.justanswer.com/employment-law/50own-son-recently-quit-job-seattle-accompany-domestic.html",
+        "https://www.facebook.com/bobfergusonAG/posts/too-many-washington-parents-have-had-to-quit-their-jobs-because-they-cant-afford/1063342875157275/",
+        "https://washingtonstatestandard.com/2024/08/19/survey-finds-nearly-40-of-wa-parents-quit-work-or-got-fired-since-having-kids/",
+        "https://www.atg.wa.gov/fair-chance-act",
+        "https://www.facebook.com/fox13seattle/posts/people-are-fed-up-with-a-washington-state-law-that-they-say-leaves-children-in-d/1493325959054592/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.4066696166992188e-05,
+    "extracteur": 1.3416919708251953,
+    "chercheur": 1.0219569206237793,
+    "analyste": 8.018733024597168,
+    "rapporteur": 1.1981797218322754,
+    "total": 11.587440013885498
+  },
+  "errors": [],
+  "pipeline_success": true
+}

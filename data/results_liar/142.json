@@ -1,0 +1,57 @@
+{
+  "article_id": 142,
+  "input": {
+    "id": 142,
+    "input_type": "claim_text",
+    "claim": "The fiscal cliff agreement was the largest tax increase in history.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "paul-ryan"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,80. Cela signifie que les affirmations contenues dans l'article sont probablement incorrectes.\n\n## Résumé des affirmations vérifiées\nSeule une affirmation a été évaluée : « L'accord sur le cliff fiscal était la plus grande augmentation d'impôts de l'histoire ». Cette affirmation a été jugée probablement fausse avec une confiance de 0,80.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé que les sources fact-checking, telles que politifact.com, contredisent cette affirmation. Les autres sources, comme taxfoundation.org, investopedia.com et washingtonpost.com, ne fournissent pas de preuves concluantes pour étayer la claim. Une source académique, en.wikipedia.org, fournit du contexte sur l'impact du cliff fiscal sur les recettes et les dépenses, mais n'aborde pas directement l'affirmation.\n\n## Sources principales\nLes sources utilisées pour l'analyse incluent politifact.com, taxfoundation.org, investopedia.com, washingtonpost.com et en.wikipedia.org.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le nombre restreint d'affirmations évaluées, ce qui ne permet pas de tirer des conclusions générales sur l'ensemble de l'article. De plus, la confiance dans le verdict global est de 0,80, ce qui signifie qu'il existe une marge d'incertitude.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The fiscal cliff agreement was the largest tax increase in history.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The fiscal cliff agreement was the largest tax increase in history.",
+      "verdict": "probablement_faux",
+      "confidence": 0.8,
+      "reasoning": "The claim that the fiscal cliff agreement was the largest tax increase in history is contradicted by a fact-checker source (politifact.com), which states that the revenue raised by the fiscal cliff bill would amount to 0.4 percent by the fifth year, lower than measures adopted in the 1980s. While some other sources (taxfoundation.org, investopedia.com) suggest the fiscal cliff involved significant tax changes, they do not provide conclusive evidence to support the claim. A mainstream media source (washingtonpost.com) notes a broad increase in taxes, but does not compare it to historical tax increases. An academic_gov source (en.wikipedia.org) provides context on the fiscal cliff's impact on revenue and spending, but does not directly address the claim.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2013/mar/15/paul-ryan/largest-tax-hike-ever-fiscal-cliff-deal-paul-ryan-/",
+        "https://taxfoundation.org/blog/fiscal-cliff-history/",
+        "https://www.investopedia.com/terms/f/fiscalcliff.asp",
+        "https://en.wikipedia.org/wiki/United_States_fiscal_cliff",
+        "https://www.washingtonpost.com/business/fiscal-cliff/most-will-face-a-rare-tax-increase-with-or-without-fiscal-cliff-resolution/2012/12/31/31d4bf0a-5259-11e2-8b49-64675006147f_story.html"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.71661376953125e-05,
+    "extracteur": 0.24071502685546875,
+    "chercheur": 1.2958970069885254,
+    "analyste": 7.987123250961304,
+    "rapporteur": 2.353940010070801,
+    "total": 11.884675025939941
+  },
+  "errors": [],
+  "pipeline_success": true
+}

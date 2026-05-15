@@ -1,0 +1,40 @@
+{
+  "article_id": 118,
+  "input": {
+    "id": 118,
+    "input_type": "claim_text",
+    "claim": "Obamacare is one big fat VA system.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "kimberly-guilfoyle"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.0,
+  "final_report": "## Rapport indisponible\n\nAucune affirmation n'a pu être évaluée.",
+  "claims": [],
+  "verdicts": [],
+  "evidence_count": 0,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.1920928955078125e-05,
+    "extracteur": 0.24445080757141113,
+    "chercheur": 4.0531158447265625e-06,
+    "analyste": 3.0994415283203125e-06,
+    "rapporteur": 4.0531158447265625e-06,
+    "total": 0.24804401397705078
+  },
+  "errors": [
+    "Chercheur: no claims to research",
+    "Analyste: no claims to evaluate",
+    "Rapporteur: no verdicts to synthesize"
+  ],
+  "pipeline_success": true
+}

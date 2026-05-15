@@ -1,0 +1,54 @@
+{
+  "article_id": 105,
+  "input": {
+    "id": 105,
+    "input_type": "claim_text",
+    "claim": "We will be the first party to elect a bald guy to governor.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "john-thrasher"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.7,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,70.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée, qui est que le parti sera le premier à élire un homme chauve comme gouverneur. Cette affirmation a été jugée probablement fausse avec une confiance de 0,70.\n\n## Analyse détaillée\nL'affirmation selon laquelle le parti sera le premier à élire un homme chauve comme gouverneur est contredite par des preuves provenant de sources telles que politifact.com, qui suggèrent que Rick Scott a déjà été considéré comme le premier gouverneur chauve de Floride en 2010. De plus, d'autres sources comme theledger.com mentionnent Rick Scott comme le premier gouverneur chauve de Floride depuis plus d'un demi-siècle, contredisant encore davantage l'affirmation. Les sources des médias sociaux comme instagram.com et facebook.com sont de faible fiabilité et ne fournissent pas de preuves solides pour étayer l'affirmation.\n\n## Sources principales\nLes sources principales utilisées pour vérifier l'affirmation sont politifact.com et theledger.com.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le nombre limité de sources utilisées pour vérifier l'affirmation. Il est possible que d'autres sources puissent fournir des preuves supplémentaires pour étayer ou contredire l'affirmation.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The party will be the first to elect a bald guy to governor.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The party will be the first to elect a bald guy to governor.",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that the party will be the first to elect a bald guy to governor is contradicted by evidence from fact_checker source politifact.com, which suggests that Rick Scott was already considered as potentially Florida's first bald governor in 2010. Additionally, other sources like theledger.com mention Rick Scott as the first bald governor of Florida in half a century, further contradicting the claim. Social media sources like instagram.com and facebook.com are of low reliability and do not provide strong evidence to support the claim.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2010/sep/13/john-thrasher/would-rick-scott-be-floridas-first-bald-governor/",
+        "https://www.theledger.com/story/news/2011/01/16/gov-rick-scott-reverses-historical-trends-as-floridas-bald-boss/26410787007/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.4066696166992188e-05,
+    "extracteur": 1.2991559505462646,
+    "chercheur": 1.3624389171600342,
+    "analyste": 7.0320658683776855,
+    "rapporteur": 1.0487911701202393,
+    "total": 10.749281167984009
+  },
+  "errors": [],
+  "pipeline_success": true
+}

@@ -14,6 +14,7 @@ from dotenv import load_dotenv
 from groq import Groq
 
 from state import PipelineState, Verdict, Metadata
+from agents.groq_limiter import limiter, estimate_tokens
 
 load_dotenv()
 
@@ -153,49 +154,40 @@ def rapporteur(state: PipelineState) -> PipelineState:
 
     user_message = _build_prompt(state, overall_verdict, overall_conf)
 
-    max_retries = 3
-    for attempt in range(max_retries):
-        try:
-            response = _client.chat.completions.create(
-                model=_MODEL,
-                messages=[
-                    {"role": "system", "content": SYSTEM_PROMPT},
-                    {"role": "user", "content": user_message},
-                ],
-                temperature=0.2,
-                response_format={"type": "json_object"},
-                max_tokens=2000,
-            )
-            cleaned = _strip_code_fences(response.choices[0].message.content)
-            parsed = json.loads(cleaned)
-            report_md = parsed.get("report_markdown", "")
+    max_out = 2000
+    limiter.wait_if_needed(estimate_tokens(SYSTEM_PROMPT, user_message, max_out))
+    try:
+        response = _client.chat.completions.create(
+            model=_MODEL,
+            messages=[
+                {"role": "system", "content": SYSTEM_PROMPT},
+                {"role": "user", "content": user_message},
+            ],
+            temperature=0.2,
+            response_format={"type": "json_object"},
+            max_tokens=max_out,
+        )
+        limiter.add(response.usage.total_tokens)
+        cleaned = _strip_code_fences(response.choices[0].message.content)
+        parsed = json.loads(cleaned)
+        report_md = parsed.get("report_markdown", "")
 
-            if not report_md:
-                raise ValueError("Empty report from Groq")
+        if not report_md:
+            raise ValueError("Empty report from Groq")
 
-            print(f"  [Rapporteur] OK. Report length: {len(report_md)} chars.")
+        print(f"  [Rapporteur] OK. Report length: {len(report_md)} chars.")
 
-            return {
-                **state,
-                "final_verdict": overall_verdict,
-                "final_confidence": overall_conf,
-                "final_report": report_md,
-                "errors": errors,
-                "timings": {**state.get("timings", {}), "rapporteur": time.time() - start},
-            }
-        except Exception as e:
-            err_str = str(e)
-            if "rate_limit" in err_str.lower() or "429" in err_str:
-                wait = 10
-                print(f"  [Rapporteur] Rate limit, waiting {wait}s (attempt {attempt+1}/{max_retries})...")
-                time.sleep(wait)
-                if attempt == max_retries - 1:
-                    errors.append(f"Rapporteur error: {e}")
-                    break
-            else:
-                errors.append(f"Rapporteur error: {e}")
-                print(f"  [Rapporteur] FAILED: {e}")
-                break
+        return {
+            **state,
+            "final_verdict": overall_verdict,
+            "final_confidence": overall_conf,
+            "final_report": report_md,
+            "errors": errors,
+            "timings": {**state.get("timings", {}), "rapporteur": time.time() - start},
+        }
+    except Exception as e:
+        errors.append(f"Rapporteur error: {e}")
+        print(f"  [Rapporteur] FAILED: {e}")
 
     # Fallback: build a basic report manually
     fallback = (

@@ -1,0 +1,70 @@
+{
+  "article_id": 134,
+  "input": {
+    "id": 134,
+    "input_type": "claim_text",
+    "claim": "U.S. Reps. Hank Johnson, John Lewis and other members of the Congressional Progressive Caucus are socialists who are openly serving in the U.S. Congress.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "sovereign-citizens-united"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.43,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,43.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été évaluées. L'affirmation selon laquelle Hank Johnson est membre du Congressional Progressive Caucus a été vérifiée comme vraie avec une confiance de 0,90. L'affirmation selon laquelle John Lewis est membre du Congressional Progressive Caucus a été vérifiée comme probablement vraie avec une confiance de 0,80.\n\n## Analyse détaillée\nL'affirmation concernant Hank Johnson est étayée par une publication officielle sur son site web gouvernemental, qui le présente comme whip du caucus progressiste. Cette information est corroboraée par son implication dans des événements liés au caucus, mentionnés sur sa page Facebook et d'autres profils en ligne. L'évidence provenant de son site web officiel et d'autres sources indique de manière cohérente son affiliation au Congressional Progressive Caucus.\n\nL'affirmation concernant John Lewis est soutenue par des preuves issues de sources universitaires et gouvernementales, telles que le site web du Congressional Progressive Caucus lui-même, qui a publié un communiqué à l'occasion de son décès. Même si aucune confirmation directe de son adhésion n'a été trouvée dans toutes les sources, l'absence de contradiction de la part de sources fiables et le contexte fourni par les sources universitaires suggèrent que l'affirmation est probablement vraie.\n\n## Sources principales\nLes sources utilisées pour la vérification incluent des publications officielles gouvernementales, des sites web de caucus, des profils sur les réseaux sociaux et des sources universitaires.\n\n## Limites de l'analyse\nLes limites de cette analyse incluent le nombre limité de sources utilisées pour certaines affirmations et la possibilité que des informations plus récentes ou plus précises ne soient pas disponibles au moment de la vérification.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Hank Johnson is a member of the Congressional Progressive Caucus.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "John Lewis is a member of the Congressional Progressive Caucus.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Hank Johnson is a member of the Congressional Progressive Caucus.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that Hank Johnson is a member of the Congressional Progressive Caucus is supported by a press release from his official government website (hankjohnson.house.gov), which states he was elected Progressive Caucus whip. This is further corroborated by his involvement in events related to the caucus as mentioned on his Facebook page and other online profiles. The evidence from his official website and other sources consistently indicates his affiliation with the Congressional Progressive Caucus.",
+      "sources_used": [
+        "http://hankjohnson.house.gov/media-center/press-releases/rep-hank-johnson-elected-progressive-caucus-whip",
+        "https://www.facebook.com/RepHankJohnson/videos/rep-hank-johnson-speaks-at-congressional-progressive-caucus-special-order-hour/1365627294497168/"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "John Lewis is a member of the Congressional Progressive Caucus.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that John Lewis is a member of the Congressional Progressive Caucus is supported by evidence from academic_gov sources, such as the Congressional Progressive Caucus's own website, which released a statement on his passing. Although there is no direct confirmation of his membership from all sources, the absence of contradiction from reliable sources and the context provided by academic_gov sources suggest that the claim is likely true. Social media sources, while not reliable for confirmation, do not contradict the claim either.",
+      "sources_used": [
+        "https://progressives.house.gov/2020/7/progressive-caucus-statement-on-the-passing-of-congressman-john-lewis",
+        "https://en.wikipedia.org/wiki/John_Lewis"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 8.106231689453125e-06,
+    "extracteur": 0.4069559574127197,
+    "chercheur": 3.342133045196533,
+    "analyste": 1.655510663986206,
+    "rapporteur": 61.75026774406433,
+    "total": 67.16180396080017
+  },
+  "errors": [],
+  "pipeline_success": true
+}

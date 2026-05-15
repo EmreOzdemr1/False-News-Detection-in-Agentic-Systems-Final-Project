@@ -1,0 +1,54 @@
+{
+  "article_id": 108,
+  "input": {
+    "id": 108,
+    "input_type": "claim_text",
+    "claim": "Small businesses (are) going out of business in record numbers.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "ted-cruz"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.7,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement vrai, avec une confiance de 0,70.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : les petites entreprises disparaissent en nombre record. Cette affirmation a été jugée probablement vraie avec une confiance de 0,70.\n\n## Analyse détaillée\nL'affirmation selon laquelle les petites entreprises disparaissent en nombre record est étayée par plusieurs sources, notamment les médias grand public (Bloomberg) et d'autres sources en ligne (MSN, Evergreen Small Business). Même si les sources des médias sociaux (Reddit) discutent également de cette tendance, leur fiabilité est plus faible. Cependant, l'absence de preuves contradictoires de la part des vérificateurs de faits ou de sources très fiables suggère que l'affirmation est probablement vraie, bien qu'avec une certaine incertitude en raison de la variabilité de la qualité des sources.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent des médias grand public et des sources en ligne.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est la variabilité de la qualité des sources utilisées pour vérifier l'affirmation. Les sources des médias sociaux, en particulier, peuvent être moins fiables que les sources traditionnelles.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Small businesses are going out of business in record numbers.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Small businesses are going out of business in record numbers.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.7,
+      "reasoning": "The claim that small businesses are going out of business in record numbers is supported by multiple sources, including mainstream media (Bloomberg) and other online sources (MSN, Evergreen Small Business). While social media sources (Reddit) also discuss the trend, their reliability is lower. However, the absence of contradictory evidence from fact-checkers or highly reliable sources suggests that the claim is likely true, albeit with some uncertainty due to the variability in source quality.",
+      "sources_used": [
+        "https://www.msn.com/en-us/money/markets/unprecedented-number-of-small-businesses-expect-to-shrink-or-close-down/ar-AA1Ptlyj",
+        "https://www.bloomberg.com/news/articles/2020-08-11/small-firms-die-quietly-leaving-thousands-of-failures-uncounted"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.2159347534179688e-05,
+    "extracteur": 0.2252051830291748,
+    "chercheur": 1.3187658786773682,
+    "analyste": 7.790053844451904,
+    "rapporteur": 1.069059133529663,
+    "total": 10.40945816040039
+  },
+  "errors": [],
+  "pipeline_success": true
+}

@@ -1,0 +1,69 @@
+{
+  "article_id": 114,
+  "input": {
+    "id": 114,
+    "input_type": "claim_text",
+    "claim": "When President, then candidate, Obama was asked to disclose some of his donors because there was suspicion of their being the foreign source of money into his campaign, they refused to do it.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "michael-steele"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.32,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,32. Cela signifie que les affirmations vérifiées ne permettent pas de conclure de manière définitive sur la véracité de l'article.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été évaluées. La première affirmation, selon laquelle le président Obama a été invité à divulguer certains de ses donateurs en raison de soupçons de sources étrangères de financement de sa campagne, est probablement fausse avec une confiance de 0,60. La deuxième affirmation, selon laquelle la campagne d'Obama a refusé de divulguer certains de ses donateurs, est probablement vraie avec une confiance de 0,70.\n\n## Analyse détaillée\nL'analyse de la première affirmation a révélé que les sources utilisées pour la soutenir ne sont pas très fiables. En revanche, la deuxième affirmation est étayée par une source de vérification des faits (PolitiFact) qui indique qu'il y avait des soupçons sur certains donateurs et que la campagne a été invitée à les divulguer.\n\n## Sources principales\nLes sources utilisées pour l'analyse incluent des sources de vérification des faits, des médias grand public, des sources académiques et gouvernementales, ainsi que des sources sociales. Cependant, seules les sources de vérification des faits et les sources gouvernementales ont été considérées comme fiables pour cette analyse.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent le manque de sources fiables pour certaines affirmations et la possibilité de biais dans les sources utilisées. De plus, l'analyse ne prend en compte que les deux affirmations évaluées et ne porte pas sur l'article dans son ensemble.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "President Obama was asked to disclose some of his donors due to suspicion of foreign sources of money in his campaign.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "The Obama campaign refused to disclose some of their donors.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "President Obama was asked to disclose some of his donors due to suspicion of foreign sources of money in his campaign.",
+      "verdict": "probablement_faux",
+      "confidence": 0.6,
+      "reasoning": "The claim that President Obama was asked to disclose some of his donors due to suspicion of foreign sources of money in his campaign is supported by several 'other' type sources, but these sources are not highly reliable. There is no evidence from fact-checkers, mainstream media, or academic_gov sources to confirm this claim. The lack of credible sources and the presence of potentially biased 'other' sources leads to a verdict of 'probablement_faux'.",
+      "sources_used": [
+        "https://www.investors.com/politics/editorials/obama-campaign-raises-illegal-cash-overseas/",
+        "https://www.washingtonexaminer.com/news/636193/doj-memo-shows-clinton-obama-and-trump-donors-shady-foreign-campaign-finance-schemes/"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "The Obama campaign refused to disclose some of their donors.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.7,
+      "reasoning": "The claim that the Obama campaign refused to disclose some of their donors is supported by a fact_checker source (PolitiFact) which indicates that there was suspicion about some donors and the campaign was asked to disclose them. Although the evidence is not definitive, the fact_checker source lends credibility to the claim. Other sources, such as publicintegrity.org and fec.gov, provide some context but do not directly contradict the claim. Social media sources are not considered reliable in this case.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2010/oct/26/michael-steele/michael-steele-says-obamas-claims-hypocritical-his/"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.8835067749023438e-05,
+    "extracteur": 0.535132884979248,
+    "chercheur": 3.170215129852295,
+    "analyste": 43.0092089176178,
+    "rapporteur": 20.275507926940918,
+    "total": 66.99646806716919
+  },
+  "errors": [],
+  "pipeline_success": true
+}

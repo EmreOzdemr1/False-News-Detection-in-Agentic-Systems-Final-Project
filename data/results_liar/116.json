@@ -1,0 +1,54 @@
+{
+  "article_id": 116,
+  "input": {
+    "id": 116,
+    "input_type": "claim_text",
+    "claim": "If you give guns to gangs, you can get out of jail free, if (Californias Proposition 57) passes. If you do a drive-by shooting, you can get out of jail free, if Proposition 57 passes. If you discharge guns on a school yard, you can get out of jail free.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "loretta-sanchez"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.9,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,90.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : la Californie a une Proposition 57. Cette affirmation a été vérifiée comme étant vraie avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation selon laquelle la Californie a une Proposition 57 est étayée par plusieurs sources, notamment Wikipedia, une source gouvernementale universitaire et d'autres sources telles que calbudgetcenter.org et cavotes.org. Ces sources fournissent des informations sur le contenu et l'impact de la proposition. Même si toutes les sources ne sont pas hautement fiables, la cohérence des informations et la présence d'une source gouvernementale universitaire soutenant l'affirmation contribuent à la confiance élevée dans le verdict.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent des sites web tels que Wikipedia, calbudgetcenter.org et cavotes.org, ainsi qu'une source gouvernementale universitaire.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le nombre restreint de sources utilisées pour vérifier l'affirmation. Cependant, la cohérence des informations et la présence d'une source gouvernementale universitaire soutenant l'affirmation contribuent à renforcer la confiance dans le verdict.\n",
+  "claims": [
+    {
+      "id": 1,
+      "text": "California has a Proposition 57.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "California has a Proposition 57.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that California has a Proposition 57 is supported by multiple sources, including Wikipedia, an academic_gov source, and other sources such as calbudgetcenter.org and cavotes.org, which provide information on the proposition's content and impact. While the sources are not all highly reliable, the consistency of the information across them and the presence of an academic_gov source supporting the claim contribute to the high confidence in the verdict.",
+      "sources_used": [
+        "https://en.wikipedia.org/wiki/2016_California_Proposition_57",
+        "https://calbudgetcenter.org/resources/understanding-proposition-57/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.9073486328125e-05,
+    "extracteur": 0.32738208770751953,
+    "chercheur": 1.4239780902862549,
+    "analyste": 25.406089067459106,
+    "rapporteur": 19.86717987060547,
+    "total": 47.029217004776
+  },
+  "errors": [],
+  "pipeline_success": true
+}

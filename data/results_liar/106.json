@@ -1,0 +1,55 @@
+{
+  "article_id": 106,
+  "input": {
+    "id": 106,
+    "input_type": "claim_text",
+    "claim": "A bill to advance the Keystone XL Pipeline is an earmark under House rules.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "alan-grayson"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.4,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,40. Cela signifie que les informations fournies ne permettent pas de confirmer ou d'infirmer avec certitude les affirmations contenues dans l'article.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée : « Un projet de loi pour faire progresser l'oléoduc Keystone XL est considéré comme une dépense ciblée selon les règles de la Chambre ». Le verdict pour cette affirmation est également incertain, avec une confiance de 0,40.\n\n## Analyse détaillée\nL'analyse a révélé que les preuves fournies ne soutiennent ni ne contredisent directement l'affirmation. Les preuves se concentrent principalement sur le processus législatif et les règles entourant les projets de loi sur l'oléoduc Keystone XL, mais ne traitent pas explicitement de la question de savoir si ces projets de loi sont considérés comme des dépenses ciblées.\n\n## Sources principales\nTrois sources ont été utilisées pour évaluer l'affirmation, mais aucune n'a fourni d'informations directes sur la classification des dépenses ciblées.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le manque d'informations directes sur la classification des dépenses ciblées dans les règles de la Chambre. Cela rend difficile la confirmation ou l'infirmation de l'affirmation avec certitude.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "A bill to advance the Keystone XL Pipeline is considered an earmark under House rules.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "A bill to advance the Keystone XL Pipeline is considered an earmark under House rules.",
+      "verdict": "incertain",
+      "confidence": 0.4,
+      "reasoning": "The claim that a bill to advance the Keystone XL Pipeline is considered an earmark under House rules is not directly supported or contradicted by the provided evidence. The evidence primarily discusses the legislative process and rules surrounding the Keystone XL Pipeline bills, but does not explicitly address whether these bills are considered earmarks. Given the lack of direct information on earmark classification, the verdict remains uncertain.",
+      "sources_used": [
+        "https://rules.house.gov/bill/114/hr-3",
+        "http://rules.house.gov/bill/114/s-1",
+        "https://www.congress.gov/bill/114th-congress/senate-bill/1"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.5974044799804688e-05,
+    "extracteur": 0.330549955368042,
+    "chercheur": 1.7327969074249268,
+    "analyste": 24.318433046340942,
+    "rapporteur": 20.84505796432495,
+    "total": 47.232454776763916
+  },
+  "errors": [],
+  "pipeline_success": true
+}

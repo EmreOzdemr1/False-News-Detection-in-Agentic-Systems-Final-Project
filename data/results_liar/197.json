@@ -1,0 +1,54 @@
+{
+  "article_id": 197,
+  "input": {
+    "id": 197,
+    "input_type": "claim_text",
+    "claim": "On using Gov. Scott Walkers collective-bargaining limits to help balance the city of Milwaukee budget",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "tom-barrett"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.9,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,90.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : le gouverneur Scott Walker a mis en place des limites au niveau des négociations collectives. Cette affirmation a été vérifiée comme étant vraie avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation selon laquelle le gouverneur Scott Walker a mis en place des limites au niveau des négociations collectives est étayée par plusieurs sources médiatiques de premier plan, notamment NPR et NBC News, qui rapportent la signature de la loi restreignant les droits de négociation collective. Ces sources sont très fiables pour confirmer les événements, et leur cohérence renforce les preuves.\n\n## Sources principales\nLes sources utilisées pour vérifier cette affirmation incluent des sources médiatiques de premier plan telles que NPR et NBC News.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations vérifiées. Cependant, les sources utilisées sont très fiables et fournissent des preuves solides pour étayer le verdict global.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Gov. Scott Walker implemented collective-bargaining limits.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Gov. Scott Walker implemented collective-bargaining limits.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that Gov. Scott Walker implemented collective-bargaining limits is supported by multiple mainstream sources, including NPR and NBC News, which report on the signing of the law that restricts collective-bargaining rights. These sources are highly reliable for confirming events, and their consistency strengthens the evidence. Social media and other sources also mention the law but are not necessary to establish its existence due to the strong evidence from mainstream sources.",
+      "sources_used": [
+        "https://www.npr.org/sections/itsallpolitics/2011/03/11/134456219/wisconsin-gov-walker-signs-union-limits-into-law-pokes-labor-in-eye",
+        "https://www.nbcnews.com/id/wbna41996994"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.0967254638671875e-05,
+    "extracteur": 0.24712777137756348,
+    "chercheur": 1.3089730739593506,
+    "analyste": 0.8246009349822998,
+    "rapporteur": 44.74746894836426,
+    "total": 47.13352012634277
+  },
+  "errors": [],
+  "pipeline_success": true
+}

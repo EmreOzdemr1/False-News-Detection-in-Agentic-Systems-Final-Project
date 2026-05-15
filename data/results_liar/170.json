@@ -1,0 +1,54 @@
+{
+  "article_id": 170,
+  "input": {
+    "id": 170,
+    "input_type": "claim_text",
+    "claim": "Says Barack Obama has played nearly 100 rounds of golf as president.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "rick-perry"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,90. Cela signifie que, dans l'ensemble, les affirmations contenues dans l'article sont considérées comme étant vraies.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans le cadre de cette analyse. L'affirmation selon laquelle Barack Obama a joué à près de 100 parties de golf en tant que président a été vérifiée et considérée comme vraie, avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation selon laquelle Barack Obama a joué à près de 100 parties de golf en tant que président est étayée par plusieurs sources médiatiques de premier plan, notamment NPR et CBS News, qui rapportent qu'il a joué sa 100e partie de golf. D'autres sources comme Politico et Wikipedia fournissent des preuves supplémentaires de ses activités de golf, Wikipedia indiquant qu'il a joué 333 parties au cours de ses deux mandats. La cohérence entre ces sources renforce la confiance dans le verdict.\n\n## Sources principales\nLes sources utilisées pour cette analyse incluent NPR, CBS News, Politico et Wikipedia, qui sont toutes des sources réputées et fiables.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle ne prend en compte qu'une seule affirmation. Une évaluation plus approfondie de l'article dans son ensemble pourrait être nécessaire pour obtenir une image plus complète de son exactitude.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Barack Obama played nearly 100 rounds of golf as president.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Barack Obama played nearly 100 rounds of golf as president.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that Barack Obama played nearly 100 rounds of golf as president is supported by multiple mainstream sources, including NPR and CBS News, which report that he played his 100th round of golf. Additionally, other sources like Politico and Wikipedia provide further evidence of his golfing activities, with Wikipedia stating he played 333 rounds during his two terms. The consistency across these sources strengthens the confidence in the verdict.",
+      "sources_used": [
+        "https://www.politico.com/blogs/politico44/2012/06/obama-plays-100th-round-of-golf-as-president-126411",
+        "https://www.npr.org/sections/thetwo-way/2012/06/18/155279361/obamas-played-100-rounds-of-golf-which-presidents-beat-that"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.3113021850585938e-05,
+    "extracteur": 0.23554682731628418,
+    "chercheur": 2.161439895629883,
+    "analyste": 0.7937989234924316,
+    "rapporteur": 1.228679895401001,
+    "total": 4.42463493347168
+  },
+  "errors": [],
+  "pipeline_success": true
+}

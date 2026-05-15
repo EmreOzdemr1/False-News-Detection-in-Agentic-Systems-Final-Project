@@ -1,0 +1,70 @@
+{
+  "article_id": 103,
+  "input": {
+    "id": 103,
+    "input_type": "claim_text",
+    "claim": "Economic inequality in Multnomah County has a face -- and a name. It has 90,000 faces and names -- the number of county residents who are still unemployed, or underemployed, in the wake of the 2008 Wall Street crash.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "jim-francesconi"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.28,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,28. Cela signifie que, dans l'ensemble, les affirmations contenues dans l'article sont considérées comme vraies, mais avec une marge d'incertitude.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été évaluées. La première affirmation, concernant 90 000 résidents du comté de Multnomah qui sont toujours au chômage ou sous-employés après le krach de Wall Street en 2008, est considérée comme incertaine avec une confiance de 0,20. La deuxième affirmation, concernant le krach de Wall Street en 2008, est considérée comme vraie avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation concernant le chômage et la sous-emploi dans le comté de Multnomah n'est pas étayée ou contredite par les preuves fournies, qui consistent en des publications sur les réseaux sociaux qui n'abordent pas directement l'affirmation. En revanche, l'affirmation concernant le krach de Wall Street en 2008 est étayée par plusieurs sources, notamment history.com et investopedia.com, qui fournissent des informations détaillées sur la crise financière de 2008.\n\n## Sources principales\nLes sources utilisées pour évaluer les affirmations incluent des publications sur les réseaux sociaux, des sites d'information en ligne tels que history.com et investopedia.com.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent la disponibilité limitée de sources fiables pour évaluer certaines affirmations, ainsi que la possibilité que certaines sources soient biaisées ou non fiables. De plus, la confiance dans les verdicts peut varier en fonction de la qualité et de la quantité des preuves disponibles.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "There are 90,000 county residents in Multnomah County who are still unemployed, or underemployed, in the wake of the 2008 Wall Street crash.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "A Wall Street crash occurred in 2008.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "There are 90,000 county residents in Multnomah County who are still unemployed, or underemployed, in the wake of the 2008 Wall Street crash.",
+      "verdict": "incertain",
+      "confidence": 0.2,
+      "reasoning": "The claim about 90,000 county residents in Multnomah County being unemployed or underemployed is not supported or contradicted by the provided evidence, which consists of social media posts that do not directly address the claim. The snippets from Facebook posts discuss population loss and economic issues in Multnomah County but do not provide specific information about unemployment or underemployment rates.",
+      "sources_used": [
+        "https://www.facebook.com/seattletimes/posts/multnomah-countys-population-loss-is-one-of-the-steepest-in-the-us-among-the-nea/10160685095371215/",
+        "https://www.facebook.com/fox12oregon/posts/-economic-reality-check-the-portland-metropolitan-region-is-experiencing-a-sharp/1350254510475792/"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "A Wall Street crash occurred in 2008.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim of a Wall Street crash in 2008 is supported by multiple sources, including history.com and investopedia.com, which provide detailed information about the 2008 financial crisis. Although social media sources like youtube.com are of low reliability, the presence of other credible sources confirms the event. Mainstream media and academic sources are not directly present in the evidence, but the 'other' type sources used here, such as history.com and investopedia.com, are considered reliable for historical and financial information.",
+      "sources_used": [
+        "https://www.history.com/articles/2008-financial-crisis-causes",
+        "https://www.investopedia.com/articles/economics/09/financial-crisis-review.asp"
+      ]
+    }
+  ],
+  "evidence_count": 7,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.5974044799804688e-05,
+    "extracteur": 2.4625790119171143,
+    "chercheur": 3.3747310638427734,
+    "analyste": 9.583173274993896,
+    "rapporteur": 2.49941086769104,
+    "total": 17.92735004425049
+  },
+  "errors": [],
+  "pipeline_success": true
+}

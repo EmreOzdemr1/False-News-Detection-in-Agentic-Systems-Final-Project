@@ -1,0 +1,71 @@
+{
+  "article_id": 180,
+  "input": {
+    "id": 180,
+    "input_type": "claim_text",
+    "claim": "Under economic sanctions, now Iran is suffering 30 percent inflation, 20 percent unemployment.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "robert-reich"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.75,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement vrai, avec une confiance de 0,75. Cela signifie que, dans l'ensemble, les affirmations vérifiées sont considérées comme vraies, mais avec une marge d'incertitude.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été vérifiées. La première affirmation, selon laquelle l'Iran subit une inflation de 30 pour cent en raison des sanctions économiques, est considérée comme probablement vraie avec une confiance de 0,70. La deuxième affirmation, selon laquelle l'Iran connaît un taux de chômage de 20 pour cent en raison des sanctions économiques, est également considérée comme probablement vraie, mais avec une confiance de 0,80.\n\n## Analyse détaillée\nL'analyse de la première affirmation a révélé que les sources utilisées, notamment politifact.com et english.alarabiya.net, soutiennent la claim, mais avec des preuves pas entièrement cohérentes. La deuxième affirmation a été soutenue par des sources académiques et gouvernementales, telles que scholarworks.brandeis.edu et pmc.ncbi.nlm.nih.gov, qui indiquent que les sanctions économiques ont entraîné une augmentation du chômage et de la stagflation en Iran.\n\n## Sources principales\nLes sources principales utilisées pour cette analyse incluent des sites d'information en ligne tels que nytimes.com, des sites universitaires tels que scholarworks.brandeis.edu, et des bases de données scientifiques telles que pmc.ncbi.nlm.nih.gov.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent la disponibilité des données et la fiabilité des sources. Certaines sources ont fourni des informations contradictoires ou incomplètes, ce qui a réduit la confiance dans les verdicts. De plus, l'analyse s'est concentrée sur deux affirmations spécifiques et n'a pas examiné l'article dans son ensemble.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Iran is suffering 30 percent inflation under economic sanctions.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "Iran is experiencing 20 percent unemployment under economic sanctions.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Iran is suffering 30 percent inflation under economic sanctions.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.7,
+      "reasoning": "The claim that Iran is suffering 30 percent inflation under economic sanctions is supported by a fact_checker source (politifact.com) which does not directly contradict the claim, and an other source (english.alarabiya.net) that directly supports it. A mainstream source (nytimes.com) also mentions high inflation in Iran, although it does not specify the exact rate. However, the evidence is not entirely consistent, with a social_media source and another other source (fortune.com) mentioning different or more extreme economic conditions, which reduces confidence in the verdict.",
+      "sources_used": [
+        "https://english.alarabiya.net/business/economy/2013/04/01/Sanctions-push-Iran-inflation-above-30-percent",
+        "https://www.politifact.com/factchecks/2013/sep/27/robert-reich/robert-reich-says-under-sanctions-iran-suffering-3/",
+        "https://www.nytimes.com/2026/04/13/business/economy/iran-imports-exports-china.html"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "Iran is experiencing 20 percent unemployment under economic sanctions.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim that Iran is experiencing 20 percent unemployment under economic sanctions is supported by multiple academic and government sources, including scholarworks.brandeis.edu and pmc.ncbi.nlm.nih.gov, which indicate that economic sanctions have led to increased unemployment and economic stagflation in Iran. While the exact percentage is not consistently reported across sources, the overall trend of rising unemployment due to sanctions is consistently supported. Sources like agsi.org and sciencedirect.com also provide evidence of the negative impact of sanctions on Iran's economy and employment rates.",
+      "sources_used": [
+        "https://scholarworks.brandeis.edu/view/pdfCoverPage?instCode=01BRAND_INST&filePid=13500311720001921&download=true",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5953521/"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.52587890625e-05,
+    "extracteur": 26.86166501045227,
+    "chercheur": 3.4620232582092285,
+    "analyste": 16.390505075454712,
+    "rapporteur": 59.08495020866394,
+    "total": 105.80496525764465
+  },
+  "errors": [],
+  "pipeline_success": true
+}

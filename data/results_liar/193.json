@@ -1,0 +1,54 @@
+{
+  "article_id": 193,
+  "input": {
+    "id": 193,
+    "input_type": "claim_text",
+    "claim": "When he was asked a few years ago whether he could see himself lifting the cap on the payroll tax, (McCain) said, 'I could.' But today he's attacking me for holding the very same position.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "barack-obama"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.7,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement_vrai, avec une confiance de 0,70. Cela signifie que, selon les informations disponibles, les affirmations contenues dans l'article sont probablement vraies.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans le cadre de cette analyse. L'affirmation selon laquelle McCain a déclaré qu'il pouvait se voir augmenter le plafond de la taxe sur les salaires il y a quelques années a été jugée probablement vraie avec une confiance de 0,70.\n\n## Analyse détaillée\nL'analyse détaillée de l'affirmation concernant McCain et la taxe sur les salaires révèle que des sources médiatiques réputées, comme NBC News, ont indiqué que McCain a laissé entendre qu'il était ouvert à une augmentation des taxes sur les salaires pour la Sécurité sociale. Même si les preuves ne sont pas définitives et proviennent de diverses sources, la mention de la position de McCain sur les taxes sur les salaires par un média d'information crédible confère de la crédibilité à l'affirmation.\n\n## Sources principales\nLes sources principales utilisées pour cette analyse comprennent des médias d'information en ligne tels que nbcnews.com, qui fournissent des informations sur les déclarations et les positions de McCain concernant les taxes sur les salaires.\n\n## Limites de l'analyse\nLes limites de cette analyse incluent le fait que les preuves ne sont pas toujours directes ou définitives, et que les sources peuvent avoir des perspectives ou des biais différents. De plus, l'analyse se base sur un nombre limité de sources et d'affirmations, ce qui peut limiter la portée et la profondeur des conclusions tirées.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "McCain said he could see himself lifting the cap on the payroll tax a few years ago.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "McCain said he could see himself lifting the cap on the payroll tax a few years ago.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.7,
+      "reasoning": "The claim that McCain said he could see himself lifting the cap on the payroll tax is supported by a mainstream media source (nbcnews.com) which indicates McCain signaled an openness to higher payroll taxes for Social Security. Although the evidence is not definitive and comes from a variety of sources, the mention of McCain's stance on payroll taxes by a reputable news outlet lends credibility to the claim. Other sources provide context but do not directly confirm or deny the statement.",
+      "sources_used": [
+        "https://www.nbcnews.com/id/wbna25926448",
+        "https://www.sandiegouniontribune.com/2011/12/22/mccain-republican-stance-on-payroll-tax-a-mistake/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.811981201171875e-05,
+    "extracteur": 26.78251004219055,
+    "chercheur": 1.597965955734253,
+    "analyste": 14.089010000228882,
+    "rapporteur": 3.732391834259033,
+    "total": 46.20777416229248
+  },
+  "errors": [],
+  "pipeline_success": true
+}

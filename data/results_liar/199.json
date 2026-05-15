@@ -1,0 +1,54 @@
+{
+  "article_id": 199,
+  "input": {
+    "id": 199,
+    "input_type": "claim_text",
+    "claim": "SaysBernie Sanders has reversed his position on immunity for gun manufacturers and sellers.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "hillary-clinton"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,90. Cela signifie que, sur la base des informations vérifiées, l'article est considéré comme étant globalement exact.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans cet article. L'affirmation selon laquelle Bernie Sanders a inversé sa position sur l'immunité des fabricants et des vendeurs d'armes à feu a été vérifiée et considérée comme vraie, avec une confiance de 0,90.\n\n## Analyse détaillée\nL'analyse de l'affirmation concernant Bernie Sanders a révélé que plusieurs sources, notamment des médias mainstream tels que nbcnews.com et time.com, confirment qu'il a annoncé son soutien à un projet de loi visant à supprimer l'immunité juridique des fabricants d'armes à feu. La cohérence de ces sources renforce la confiance dans le verdict.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent nbcnews.com et time.com, qui sont des sources d'information réputées et fiables.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations vérifiées. Une analyse plus approfondie pourrait nécessiter l'examen d'un plus grand nombre de sources et de déclarations pour obtenir une image plus complète de la situation.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Bernie Sanders has reversed his position on immunity for gun manufacturers and sellers.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Bernie Sanders has reversed his position on immunity for gun manufacturers and sellers.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that Bernie Sanders has reversed his position on immunity for gun manufacturers and sellers is supported by multiple mainstream and other sources, including nbcnews.com and time.com, which report on his announcement to support a bill to strip legal immunity from gun manufacturers. The consistency across these sources, including a mainstream news outlet, strengthens the confidence in the verdict.",
+      "sources_used": [
+        "https://www.nbcnews.com/politics/2016-election/bernie-sanders-reverses-course-gun-immunity-vote-n498101",
+        "https://time.com/4197582/bernie-sanders-gun-manufacturers-immunity/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 2.5987625122070312e-05,
+    "extracteur": 0.2956862449645996,
+    "chercheur": 1.3538098335266113,
+    "analyste": 41.373971939086914,
+    "rapporteur": 2.967721939086914,
+    "total": 45.997390031814575
+  },
+  "errors": [],
+  "pipeline_success": true
+}

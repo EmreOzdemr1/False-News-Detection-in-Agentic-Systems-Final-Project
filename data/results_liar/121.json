@@ -1,0 +1,74 @@
+{
+  "article_id": 121,
+  "input": {
+    "id": 121,
+    "input_type": "claim_text",
+    "claim": "By allowing brewpubs to sell beer, Georgia could become like Mexico with only a couple of manufacturers controlling all aspects of market.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "martin-smith"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.4,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,40.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été évaluées. La première affirmation, selon laquelle la Géorgie pourrait permettre aux brasseries de vendre de la bière, est probablement vraie avec une confiance de 0,70. La deuxième affirmation, selon laquelle le marché de la bière au Mexique est contrôlé par seulement quelques fabricants, est vraie avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation concernant la Géorgie est soutenue par plusieurs sources, notamment thecurrentga.org, gacities.com, fultonneighbor.com et wabe.org, qui rapportent tous sur des projets de loi ou des législations visant à assouplir les restrictions sur les ventes de bière des brasseries. Cependant, l'absence de sources autorisées et la présence d'un post sur les réseaux sociaux qui peut ne pas être entièrement fiable font que la confiance n'est pas plus élevée. L'affirmation concernant le Mexique est soutenue par des sources académiques et gouvernementales telles que Wikipedia et le USDA, ainsi que d'autres sources comme exoap et qz, qui mentionnent tous que le marché est dominé par deux grandes entreprises, Grupo Modelo et Cervecería Cuauhtémoc.\n\n## Sources principales\nLes sources utilisées pour l'évaluation de ces affirmations incluent des sites web d'information, des sources académiques et gouvernementales, ainsi que des réseaux sociaux.\n\n## Limites de l'analyse\nLes limites de l'analyse incluent le manque de sources autorisées pour certaines affirmations et la présence de sources potentiellement non fiables, ce qui peut affecter la confiance dans les verdicts.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Georgia could allow brewpubs to sell beer.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "Mexico has a beer market controlled by only a couple of manufacturers.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Georgia could allow brewpubs to sell beer.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.7,
+      "reasoning": "The claim that Georgia could allow brewpubs to sell beer is supported by multiple 'other' type sources, including thecurrentga.org, gacities.com, fultonneighbor.com, and wabe.org, which all report on bills or legislation that aim to loosen restrictions on breweries' sales. While there is no fact-checker or mainstream media source to confirm, the consistency across these sources suggests that there is some credible evidence to support the claim. However, the lack of authoritative sources and the presence of a social media post that may not be entirely reliable means the confidence is not higher.",
+      "sources_used": [
+        "https://thecurrentga.org/2026/02/13/georgia-bill-may-let-breweries-sell-directly-to-retailers-raise-purchase-limits/",
+        "https://www.gacities.com/resources/model-breweries-and-distilleries-guidance-and-ordinances",
+        "https://www.fultonneighbor.com/news/bill-allowing-broader-sales-of-craft-beer-by-georgia-breweries-falls-short/article_25c363eb-ce3c-57c4-b65c-0d91654a88d1.html",
+        "https://www.wabe.org/georgia-craft-beer-makers-back-bill-to-allow-more-sales-outside-of-breweries/"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "Mexico has a beer market controlled by only a couple of manufacturers.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that Mexico's beer market is controlled by only a couple of manufacturers is supported by multiple sources, including academic_gov sources like Wikipedia and the USDA, as well as other sources like exoap and qz. These sources consistently mention that the market is dominated by two large companies, Grupo Modelo and Cervecería Cuauhtémoc, which suggests a high level of consolidation in the industry.",
+      "sources_used": [
+        "https://exoap.com/mexican-beer-industry/",
+        "https://en.wikipedia.org/wiki/Beer_in_Mexico",
+        "https://qz.com/102003/why-one-of-the-worlds-largest-beer-markets-only-has-two-competitive-beer-brewers",
+        "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Mexico%E2%80%99s+Federal+Commission+on+Competition+Approves+Opening+of+Mexic_Mexico+ATO_Mexico_7-12-2013.pdf"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.5974044799804688e-05,
+    "extracteur": 0.29859089851379395,
+    "chercheur": 2.9021060466766357,
+    "analyste": 43.36841583251953,
+    "rapporteur": 61.54421830177307,
+    "total": 108.11918616294861
+  },
+  "errors": [],
+  "pipeline_success": true
+}

@@ -17,8 +17,26 @@ from pathlib import Path
 from graph import run_pipeline
 
 
-TEST_FILE = "data/test_articles.json"
-RESULTS_DIR = Path("data/results")
+import sys
+
+# Usage: python run_evaluation.py [liar] [--limit N]
+DATASET = "manual"
+MAX_NEW = None  # None = no limit
+for arg in sys.argv[1:]:
+    if arg == "liar":
+        DATASET = "liar"
+    elif arg.startswith("--limit="):
+        MAX_NEW = int(arg.split("=")[1])
+    elif arg == "--limit" and sys.argv.index(arg) + 1 < len(sys.argv):
+        MAX_NEW = int(sys.argv[sys.argv.index(arg) + 1])
+
+if DATASET == "liar":
+    TEST_FILE = "data/test_articles_liar.json"
+    RESULTS_DIR = Path("data/results_liar")
+else:
+    TEST_FILE = "data/test_articles.json"
+    RESULTS_DIR = Path("data/results")
+
 SUMMARY_FILE = RESULTS_DIR / "_summary.json"
 
 
@@ -33,13 +51,24 @@ def main():
 
     summary = []
     overall_start = time.time()
+    new_processed = 0
 
     for i, article in enumerate(test_articles, 1):
         article_id = article["id"]
+
+        # Skip if already processed (resume support)
+        out_file = RESULTS_DIR / f"{article_id}.json"
+        if out_file.exists():
+            print(f"\n[{i}/{len(test_articles)}] Article {article_id} — SKIP (already done)")
+            continue
+
+        if MAX_NEW is not None and new_processed >= MAX_NEW:
+            print(f"\nLimit reached ({MAX_NEW} new articles). Stopping.")
+            break
+
         ground_truth = article["ground_truth"]
         source = article.get("source", "unknown")
         category = article.get("category", "unknown")
-
         print(f"\n{'#'*70}")
         print(f"# [{i}/{len(test_articles)}] Article {article_id} — {source} ({category})")
         print(f"# Expected: {ground_truth}")
@@ -62,6 +91,12 @@ def main():
             result = {"error": str(e), "final_verdict": "incertain", "final_confidence": 0.0}
             success = False
 
+        errors = result.get("errors", [])
+        api_failed = any("429" in str(e) or "rate_limit" in str(e).lower() for e in errors)
+        if api_failed:
+            print(f"\n  → API quota error — skipping save, will retry next run.")
+            continue
+
         # Build full record
         record = {
             "article_id": article_id,
@@ -75,7 +110,7 @@ def main():
             "evidence_count": len(result.get("evidence", [])),
             "metadata": result.get("metadata", {}),
             "timings": result.get("timings", {}),
-            "errors": result.get("errors", []),
+            "errors": errors,
             "pipeline_success": success,
         }
 
@@ -84,6 +119,7 @@ def main():
         with open(out_file, "w", encoding="utf-8") as f:
             json.dump(record, f, indent=2, ensure_ascii=False, default=str)
 
+        new_processed += 1
         print(f"\n  → Predicted: {record['predicted_verdict']} (conf={record['predicted_confidence']})")
         print(f"  → Saved to {out_file}")
 
@@ -105,8 +141,8 @@ def main():
         with open(SUMMARY_FILE, "w", encoding="utf-8") as f:
             json.dump(summary, f, indent=2, ensure_ascii=False)
 
-        # Small pause between articles
-        time.sleep(2)
+        # Belt-and-suspenders pause; groq_limiter handles the fine-grained throttling
+        time.sleep(15)
 
     total_time = time.time() - overall_start
     print(f"\n{'='*70}")

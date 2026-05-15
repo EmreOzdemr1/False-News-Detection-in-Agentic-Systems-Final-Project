@@ -1,0 +1,71 @@
+{
+  "article_id": 189,
+  "input": {
+    "id": 189,
+    "input_type": "claim_text",
+    "claim": "We are one of only two states to have eight consecutive months of declining unemployment. Twenty-one states had increased unemployment last month. Ours went down.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_true",
+    "speaker": "ted-strickland"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.4,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,40. Cela signifie que les affirmations vérifiées ne permettent pas de conclure avec certitude à la véracité de l'article.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été vérifiées. La première, selon laquelle vingt-et-un États ont connu une augmentation du chômage le mois dernier, est probablement fausse avec une confiance de 0,80. La deuxième affirmation, selon laquelle notre État a connu huit mois consécutifs de baisse du chômage, est probablement vraie avec une confiance de 0,80.\n\n## Analyse détaillée\nL'affirmation sur les vingt-et-un États ayant connu une augmentation du chômage est contredite par des sources gouvernementales et académiques, notamment le bls.gov, qui rapportent que 17 États ont des taux de chômage inférieurs à la moyenne américaine et que seulement 8 États ont des taux de chômage plus élevés. En revanche, l'affirmation sur les huit mois consécutifs de baisse du chômage dans notre État est soutenue par des sources officielles, notamment michigan.gov, et par des sources d'information grand public, comme wsj.com.\n\n## Sources principales\nLes sources utilisées pour la vérification des affirmations incluent des sources gouvernementales et académiques (bls.gov, michigan.gov), des sources d'information grand public (wsj.com) et des sources sociales (facebook.com, youtube.com).\n\n## Limites de l'analyse\nLes limites de l'analyse incluent la fiabilité des sources utilisées et la disponibilité des données. Certaines sources, comme les réseaux sociaux, ne sont pas toujours fiables, et les données peuvent être incomplètes ou obsolètes. De plus, l'analyse se base sur un nombre limité d'affirmations et de sources, ce qui peut ne pas être représentatif de l'article dans son ensemble.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Twenty-one states had increased unemployment last month.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "Our state had eight consecutive months of declining unemployment.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Twenty-one states had increased unemployment last month.",
+      "verdict": "probablement_faux",
+      "confidence": 0.8,
+      "reasoning": "The claim that twenty-one states had increased unemployment last month is contradicted by academic_gov sources from bls.gov, which report that 17 states had unemployment rates lower than the U.S. figure and only 8 states had higher rates. Additionally, another academic_gov source from bls.gov and an 'other' source from ncsl.org provide information on state unemployment rates but do not support the claim of 21 states having increased unemployment. A social_media source from facebook.com is not reliable enough to support the claim.",
+      "sources_used": [
+        "https://www.bls.gov/news.release/laus.nr0.htm",
+        "https://www.bls.gov/news.release/laus.htm",
+        "https://www.ncsl.org/labor-and-employment/state-unemployment-rates"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "Our state had eight consecutive months of declining unemployment.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim of eight consecutive months of declining unemployment is supported by an academic_gov source (michigan.gov) which provides official information. Additionally, a mainstream source (wsj.com) reports on declining unemployment claims, although it does not specifically confirm the eight-month trend. Social media sources (facebook.com, youtube.com) are less reliable but also suggest declining unemployment. The only source that does not directly support the claim is tradingeconomics.com, but its snippet does not provide enough information to contradict it.",
+      "sources_used": [
+        "https://www.michigan.gov/whitmer/news/press-releases/2021/09/15/governor-whitmer-statement-on-eight-straight-months-of-declining-unemployment",
+        "https://www.wsj.com/economy/jobs/unemployment-claims-declined-last-week-766716b5"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.5020370483398438e-05,
+    "extracteur": 23.676110982894897,
+    "chercheur": 2.962815999984741,
+    "analyste": 20.08101201057434,
+    "rapporteur": 61.43525505065918,
+    "total": 108.16118812561035
+  },
+  "errors": [],
+  "pipeline_success": true
+}

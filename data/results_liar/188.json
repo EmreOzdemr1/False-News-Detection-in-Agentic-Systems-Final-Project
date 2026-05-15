@@ -1,0 +1,55 @@
+{
+  "article_id": 188,
+  "input": {
+    "id": 188,
+    "input_type": "claim_text",
+    "claim": "According to Pew Research, 99 percent of the people in Afghanistan support oppressive Sharia law.",
+    "ground_truth": "true",
+    "source": "liar",
+    "category": "liar_mostly-true",
+    "speaker": "donald-trump"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement vrai, avec une confiance de 0,80.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée, selon laquelle 99 pour cent de la population afghane soutiennent la loi Sharia oppressive, selon Pew Research. Cette affirmation a été jugée probablement vraie avec une confiance de 0,80.\n\n## Analyse détaillée\nL'affirmation est soutenue par plusieurs sources, notamment des sites de vérification des faits (PolitiFact) et d'autres sources (usnews.com, opindia.com) qui font référence à une enquête du Pew Research Center. Même si la publication sur les réseaux sociaux (facebook.com) est de faible fiabilité, la présence de plusieurs autres sources confirmant l'affirmation renforce la confiance. Cependant, l'absence d'un lien direct vers l'enquête originale du Pew Research Center et le risque de mauvaise interprétation des résultats de l'enquête introduisent une certaine incertitude.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent des sites de vérification des faits et des actualités en ligne.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est l'absence d'un lien direct vers l'enquête originale du Pew Research Center, ce qui pourrait introduire une certaine incertitude dans l'interprétation des résultats.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "99 percent of the people in Afghanistan support oppressive Sharia law, according to Pew Research.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "99 percent of the people in Afghanistan support oppressive Sharia law, according to Pew Research.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim is supported by multiple sources, including fact_checker (PolitiFact) and other sources (usnews.com, opindia.com) that reference a Pew Research Center survey. Although the social media post (facebook.com) is of low reliability, the presence of multiple other sources confirming the claim increases confidence. However, the lack of a direct link to the original Pew Research Center survey and potential for misinterpretation of the survey's results introduces some uncertainty.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2016/jun/16/donald-trump/trump-mostly-correct-about-sharia-law-support-afgh/",
+        "https://www.usnews.com/news/newsgram/articles/2013/05/01/muslims-in-iraq-afghanistan-most-likely-to-want-sharia-least-likely-to-oppose-honor-killings-pew-finds",
+        "https://www.opindia.com/2021/08/pew-research-survey-afghanistan-sharia-taliban/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.71661376953125e-05,
+    "extracteur": 0.31704187393188477,
+    "chercheur": 1.3935520648956299,
+    "analyste": 1.1667499542236328,
+    "rapporteur": 44.33826398849487,
+    "total": 47.22269082069397
+  },
+  "errors": [],
+  "pipeline_success": true
+}

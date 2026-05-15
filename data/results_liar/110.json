@@ -1,0 +1,54 @@
+{
+  "article_id": 110,
+  "input": {
+    "id": 110,
+    "input_type": "claim_text",
+    "claim": "Ken Block supports Obamacare.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_pants-fire",
+    "speaker": "allan-fung"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "probablement_faux",
+  "predicted_confidence": 0.7,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement faux, avec une confiance de 0,70. Cela signifie que, selon les informations disponibles, il est probable que les affirmations contenues dans l'article soient fausses.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée : « Ken Block soutient Obamacare ». Cette affirmation a été jugée probablement fausse avec une confiance de 0,70.\n\n## Analyse détaillée\nL'affirmation selon laquelle Ken Block soutient Obamacare est contredite par une source de vérification des faits (politifact.com), qui suggère que l'allégation a reçu une note « Pants on Fire », indiquant qu'elle est fausse. Bien qu'il existe d'autres sources qui ne soutiennent ni ne contredisent directement l'affirmation, la source de vérification des faits prend le pas. De plus, un post sur les réseaux sociaux provenant de facebook.com n'est pas une source fiable pour confirmer l'affirmation. Les autres sources (990wbob.com, golocalprov.com, newrepublic.com) ne fournissent pas de preuves claires pour étayer l'affirmation.\n\n## Sources principales\nLes sources utilisées pour évaluer l'affirmation incluent politifact.com, facebook.com, 990wbob.com, golocalprov.com et newrepublic.com.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le nombre restreint de sources disponibles pour évaluer l'affirmation. Il est possible que d'autres sources puissent fournir des informations supplémentaires pour étayer ou contredire l'affirmation.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Ken Block supports Obamacare.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Ken Block supports Obamacare.",
+      "verdict": "probablement_faux",
+      "confidence": 0.7,
+      "reasoning": "The claim that Ken Block supports Obamacare is contradicted by a fact-checker source (politifact.com), which suggests that the allegation has received a 'Pants on Fire' rating, indicating it is false. Although there are other sources that do not directly support or contradict the claim, the fact-checker source takes precedence. Additionally, a social media post from facebook.com is not a reliable source to confirm the claim. The other sources (990wbob.com, golocalprov.com, newrepublic.com) do not provide clear evidence to support the claim.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2014/jun/29/kenneth-block/ken-block-knocks-republican-allan-fungs-donations-/",
+        "https://www.990wbob.com/wbob-reads/pants-on-fire-fung-attack-ad-features-false-claims"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "fr"
+  },
+  "timings": {
+    "collecteur": 1.4066696166992188e-05,
+    "extracteur": 0.24187397956848145,
+    "chercheur": 1.3074722290039062,
+    "analyste": 0.9252970218658447,
+    "rapporteur": 44.75230097770691,
+    "total": 47.23337006568909
+  },
+  "errors": [],
+  "pipeline_success": true
+}

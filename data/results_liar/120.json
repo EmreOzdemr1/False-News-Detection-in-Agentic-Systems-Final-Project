@@ -1,0 +1,54 @@
+{
+  "article_id": 120,
+  "input": {
+    "id": 120,
+    "input_type": "claim_text",
+    "claim": "ISIS camp a few miles from Texas, Mexican authorities confirm.",
+    "ground_truth": "false",
+    "source": "liar",
+    "category": "liar_false",
+    "speaker": "judicial-watch"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 0,90. Cela signifie que les affirmations contenues dans l'article sont très probablement fausses.\n\n## Résumé des affirmations vérifiées\nSeule une affirmation a été évaluée : « Les autorités mexicaines ont confirmé un camp de l'EIIL à quelques miles du Texas ». Cette affirmation a été jugée fausse avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation selon laquelle les autorités mexicaines ont confirmé un camp de l'EIIL à quelques miles du Texas est contredite par des sources de vérification des faits, notamment Politifact et Snopes, qui ont démenti la rumeur. De plus, des sources principales, telles que le El Paso Times, ont également contesté l'affirmation, déclarant qu'il n'y a pas de vérité à cela. En revanche, les seules sources qui soutiennent l'affirmation sont de faible fiabilité ou ont été contestées par des sources plus crédibles.\n\n## Sources principales\nLes sources utilisées pour évaluer cette affirmation incluent des sites de vérification des faits tels que Politifact et Snopes, ainsi que des sources d'information principales comme le El Paso Times.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur une seule affirmation évaluée. Il est possible que d'autres affirmations contenues dans l'article soient vraies ou fausses, mais celles-ci n'ont pas été évaluées dans le cadre de cette analyse.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Mexican authorities confirmed an ISIS camp a few miles from Texas.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Mexican authorities confirmed an ISIS camp a few miles from Texas.",
+      "verdict": "faux",
+      "confidence": 0.9,
+      "reasoning": "The claim that Mexican authorities confirmed an ISIS camp a few miles from Texas is contradicted by fact-checker sources, including Politifact and Snopes, which have debunked the rumor. Additionally, mainstream and other sources, such as El Paso Times, have also disputed the claim, stating that there is no truth to it. In contrast, the only sources supporting the claim are of low reliability or have been disputed by more credible sources.",
+      "sources_used": [
+        "https://www.politifact.com/factchecks/2015/apr/17/judicial-watch/judicial-watch-says-isis-has-camp-mexico-and-near-/",
+        "https://www.snopes.com/fact-check/tijuana-transfer/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.71661376953125e-05,
+    "extracteur": 0.31371283531188965,
+    "chercheur": 1.3254621028900146,
+    "analyste": 6.921019077301025,
+    "rapporteur": 1.2731542587280273,
+    "total": 9.840605974197388
+  },
+  "errors": [],
+  "pipeline_success": true
+}
