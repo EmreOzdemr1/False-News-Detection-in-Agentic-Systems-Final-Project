@@ -1,0 +1,53 @@
+{
+  "article_id": 226,
+  "input": {
+    "id": 226,
+    "input_type": "claim_text",
+    "claim": "Albert Einstein invented the telephone in 1876.",
+    "ground_truth": "false",
+    "source": "custom",
+    "category": "cultural_falsehood"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 1.0,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 1,00. Cela signifie que les affirmations contenues dans l'article sont contradictoires avec les faits établis.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans cet article. L'affirmation selon laquelle Albert Einstein a inventé le téléphone en 1876 a été jugée fausse avec une confiance de 1,00.\n\n## Analyse détaillée\nL'analyse a révélé que l'invention du téléphone est attribuée à Alexander Graham Bell en 1876, et non à Albert Einstein. Cette conclusion est étayée par plusieurs sources, notamment answers.com et quora.com, ainsi que des publications sur les réseaux sociaux tels que facebook.com.\n\n## Sources principales\nLes sources utilisées pour cette analyse incluent des sites web d'information tels que answers.com et quora.com, ainsi que des plateformes de réseaux sociaux comme facebook.com.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations évaluées. Cependant, la confiance élevée dans le verdict global suggère que les conclusions tirées sont solides et bien étayées.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Albert Einstein invented the telephone in 1876.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Albert Einstein invented the telephone in 1876.",
+      "verdict": "faux",
+      "confidence": 1.0,
+      "reasoning": "The claim that Albert Einstein invented the telephone in 1876 is contradicted by multiple sources, including answers.com and quora.com, which state that Alexander Graham Bell invented the telephone in 1876. Social media posts from facebook.com support this contradiction, also attributing the invention to Bell. Given the consensus across these sources, it is clear that Einstein did not invent the telephone.",
+      "sources_used": [
+        "https://www.answers.com/telecommunications/When_did_Einstein_invent_the_telephone",
+        "https://www.quora.com/Who-invented-the-worlds-first-phone-Martin-Cooper-Albert-Einstein-or-Thomas-Edison"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.1920928955078125e-05,
+    "extracteur": 0.24331998825073242,
+    "chercheur": 1.4214189052581787,
+    "analyste": 0.5522768497467041,
+    "rapporteur": 26.79671335220337,
+    "total": 29.019197940826416
+  },
+  "errors": [],
+  "pipeline_success": true
+}

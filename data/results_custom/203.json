@@ -1,0 +1,53 @@
+{
+  "article_id": 203,
+  "input": {
+    "id": 203,
+    "input_type": "claim_text",
+    "claim": "Neil Armstrong became the first person to walk on the Moon in 1969.",
+    "ground_truth": "true",
+    "source": "custom",
+    "category": "historical_fact"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.99,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,99. Cela signifie que les informations présentées dans l'article sont très probablement exactes.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée dans cet article. L'affirmation selon laquelle Neil Armstrong est devenu la première personne à marcher sur la Lune en 1969 a été vérifiée et confirmée comme vraie avec une confiance de 0,99.\n\n## Analyse détaillée\nL'affirmation concernant Neil Armstrong a été vérifiée à l'aide de sources de haute fiabilité, notamment des sources universitaires et gouvernementales comme Wikipedia et le National Air and Space Museum. Ces sources confirment que Neil Armstrong a bien marché sur la Lune en 1969. Les médias traditionnels et d'autres sources corroborent également ces informations, tandis que les publications sur les réseaux sociaux, bien que de faible fiabilité, ne les contredisent pas. Le consensus écrasant entre ces sources soutient fortement l'affirmation.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent des sources universitaires et gouvernementales, ainsi que des médias traditionnels.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations vérifiées. Cependant, la confiance élevée dans le verdict global suggère que les informations présentées sont très probablement exactes.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Neil Armstrong became the first person to walk on the Moon in 1969.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Neil Armstrong became the first person to walk on the Moon in 1969.",
+      "verdict": "vrai",
+      "confidence": 0.99,
+      "reasoning": "The claim that Neil Armstrong became the first person to walk on the Moon in 1969 is supported by multiple high-reliability sources, including academic_gov sources like Wikipedia and the National Air and Space Museum, which confirm the event. Mainstream media and other sources also corroborate this information, while social media posts, although low reliability, do not contradict it. The overwhelming consensus across these sources strongly supports the claim.",
+      "sources_used": [
+        "https://en.wikipedia.org/wiki/Neil_Armstrong",
+        "https://airandspace.si.edu/amp-stories/neil-armstrong/index.html"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.3113021850585938e-05,
+    "extracteur": 0.23694801330566406,
+    "chercheur": 1.5148200988769531,
+    "analyste": 43.52838397026062,
+    "rapporteur": 1.3315489292144775,
+    "total": 46.617966175079346
+  },
+  "errors": [],
+  "pipeline_success": true
+}

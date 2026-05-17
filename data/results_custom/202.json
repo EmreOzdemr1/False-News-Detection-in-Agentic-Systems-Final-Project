@@ -1,0 +1,55 @@
+{
+  "article_id": 202,
+  "input": {
+    "id": 202,
+    "input_type": "claim_text",
+    "claim": "The Berlin Wall fell on November 9, 1989.",
+    "ground_truth": "true",
+    "source": "custom",
+    "category": "historical_fact"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.95,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,95. Cela signifie que l'article est globalement exact et fiable.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : la chute du mur de Berlin le 9 novembre 1989. Cette affirmation a été vérifiée avec une confiance de 0,95 et a été confirmée par de multiples sources.\n\n## Analyse détaillée\nL'affirmation selon laquelle le mur de Berlin est tombé le 9 novembre 1989 est étayée par de nombreuses sources, notamment les médias traditionnels (BBC) et les sources universitaires et gouvernementales (Wikipedia). Même si les sources des médias sociaux sont généralement peu fiables, la cohérence entre les différents types de sources, y compris les sources « autres » comme EBSCO et ADST, confirme cette affirmation. Aucune source de vérification des faits ne contredit cette affirmation, et la majorité des preuves pointent vers la même date pour la chute du mur de Berlin.\n\n## Sources principales\nLes sources utilisées pour vérifier cette affirmation incluent la BBC, Wikipedia, EBSCO et ADST, totalisant 4 sources.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle ne prend en compte qu'une seule affirmation de l'article. Il est possible que d'autres affirmations dans l'article soient fausses ou inexacts, mais celles-ci n'ont pas été vérifiées dans le cadre de cette analyse.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The Berlin Wall fell on November 9, 1989.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The Berlin Wall fell on November 9, 1989.",
+      "verdict": "vrai",
+      "confidence": 0.95,
+      "reasoning": "The claim that the Berlin Wall fell on November 9, 1989, is supported by multiple sources, including mainstream media (BBC) and academic/government sources (Wikipedia). While social media sources are generally unreliable, the consistency across various source types, including 'other' sources like EBSCO and ADST, further confirms the claim. No fact-checker sources contradict the claim, and the majority of the evidence points to the same date for the fall of the Berlin Wall.",
+      "sources_used": [
+        "https://www.ebsco.com/research-starters/history/fall-berlin-wall",
+        "https://adst.org/2013/11/the-fall-of-the-berlin-wall-november-9-1989/",
+        "https://www.bbc.com/news/world-europe-50013048",
+        "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "fr"
+  },
+  "timings": {
+    "collecteur": 1.1682510375976562e-05,
+    "extracteur": 0.23791790008544922,
+    "chercheur": 1.2885828018188477,
+    "analyste": 44.2597918510437,
+    "rapporteur": 1.4346239566802979,
+    "total": 47.22764492034912
+  },
+  "errors": [],
+  "pipeline_success": true
+}

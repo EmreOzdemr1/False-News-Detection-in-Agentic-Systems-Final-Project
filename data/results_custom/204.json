@@ -1,0 +1,54 @@
+{
+  "article_id": 204,
+  "input": {
+    "id": 204,
+    "input_type": "claim_text",
+    "claim": "The Eiffel Tower was completed in 1889 for the Paris World's Fair.",
+    "ground_truth": "true",
+    "source": "custom",
+    "category": "historical_fact"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,90. Cela signifie que les affirmations vérifiées dans l'article sont globalement exactes.\n\n## Résumé des affirmations vérifiées\nSeule une affirmation a été vérifiée dans cet article. Elle concerne la date d'achèvement de la Tour Eiffel, qui est 1889, pour l'Exposition universelle de Paris. Cette affirmation a été jugée vraie avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation selon laquelle la Tour Eiffel a été achevée en 1889 pour l'Exposition universelle de Paris est étayée par de multiples sources fiables, notamment Wikipedia, une source académique gouvernementale et le site officiel de la Tour Eiffel. De plus, history.com confirme la date d'ouverture de la Tour Eiffel, qui correspond à l'année de completion 1889. Un post sur les réseaux sociaux, bien que peu fiable, ne contredit pas cette affirmation et la soutient même.\n\n## Sources principales\nLes sources utilisées pour vérifier cette affirmation incluent des sites web officiels, des sources académiques gouvernementales et des sites d'information en ligne réputés.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le nombre restreint d'affirmations vérifiées. Il serait bénéfique de vérifier davantage d'informations pour obtenir une image plus complète de l'exactitude de l'article.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The Eiffel Tower was completed in 1889 for the Paris World's Fair.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The Eiffel Tower was completed in 1889 for the Paris World's Fair.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that the Eiffel Tower was completed in 1889 for the Paris World's Fair is supported by multiple sources, including Wikipedia, an academic_gov source, and the official Eiffel Tower website, which is considered a reliable 'other' source. Additionally, history.com, another 'other' source, confirms the opening date of the Eiffel Tower, which aligns with the completion year of 1889. The only social media post in the evidence does not contradict but rather supports the claim, however, its reliability is low.",
+      "sources_used": [
+        "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "https://www.toureiffel.paris/en/the-monument/history",
+        "https://www.history.com/this-day-in-history/march-31/eiffel-tower-opens"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.3828277587890625e-05,
+    "extracteur": 0.2292768955230713,
+    "chercheur": 1.215451955795288,
+    "analyste": 0.821829080581665,
+    "rapporteur": 44.95127892494202,
+    "total": 47.22400784492493
+  },
+  "errors": [],
+  "pipeline_success": true
+}

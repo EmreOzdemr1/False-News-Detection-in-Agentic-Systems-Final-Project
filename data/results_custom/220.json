@@ -1,0 +1,55 @@
+{
+  "article_id": 220,
+  "input": {
+    "id": 220,
+    "input_type": "claim_text",
+    "claim": "The Sun is a planet that orbits the Earth.",
+    "ground_truth": "false",
+    "source": "custom",
+    "category": "scientific_falsehood"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 1.0,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 1,00. Cela signifie que les affirmations contenues dans l'article sont contraires aux faits établis.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans cet article. L'affirmation selon laquelle « Le Soleil est une planète qui orbite la Terre » a été jugée fausse avec une confiance de 1,00.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé que de multiples sources de haute fiabilité, notamment des sources académiques et gouvernementales comme Wikipedia, confirment que la Terre orbite autour du Soleil en raison de l'attraction gravitationnelle. D'autres sources, telles que CK-12 et Quora, corroborent également ces informations. La seule source qui pourrait potentiellement soutenir l'affirmation est un post sur les réseaux sociaux, mais sa faible fiabilité est contrebalancée par le consensus de sources plus dignes de confiance.\n\n## Sources principales\nLes sources utilisées pour évaluer l'affirmation incluent Wikipedia, CK-12, Quora et un post sur les réseaux sociaux, pour un total de 4 sources.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations évaluées. Cependant, la confiance élevée dans le verdict global suggère que les conclusions sont solides et bien étayées.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The Sun is a planet that orbits the Earth.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The Sun is a planet that orbits the Earth.",
+      "verdict": "faux",
+      "confidence": 1.0,
+      "reasoning": "The claim that the Sun is a planet that orbits the Earth is contradicted by multiple high-reliability sources, including academic_gov sources like Wikipedia, which state that the Earth orbits the Sun due to gravitational pull. Other sources, such as CK-12 and Quora, also confirm this. The only source that could potentially support the claim is a social media post, but its low reliability is outweighed by the consensus of more trustworthy sources.",
+      "sources_used": [
+        "https://www.ck12.org/flexi/earth-science/planet-orbits-in-the-solar-system/does-the-sun-orbit-the-earth/",
+        "https://en.wikipedia.org/wiki/Earth%27s_orbit",
+        "https://en.wikipedia.org/wiki/Sun",
+        "https://www.quora.com/Is-it-true-that-the-Sun-is-actually-revolving-around-the-Earth"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.4066696166992188e-05,
+    "extracteur": 0.22983598709106445,
+    "chercheur": 1.6766002178192139,
+    "analyste": 0.7209641933441162,
+    "rapporteur": 31.02867579460144,
+    "total": 33.66204810142517
+  },
+  "errors": [],
+  "pipeline_success": true
+}

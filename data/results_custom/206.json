@@ -1,0 +1,53 @@
+{
+  "article_id": 206,
+  "input": {
+    "id": 206,
+    "input_type": "claim_text",
+    "claim": "The speed of light in a vacuum is approximately 299,792 kilometers per second.",
+    "ground_truth": "true",
+    "source": "custom",
+    "category": "scientific_fact"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "probablement_vrai",
+  "predicted_confidence": 0.8,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est probablement vrai, avec une confiance de 0,80.\n\n## Résumé des affirmations vérifiées\nSeule une affirmation a été évaluée : la vitesse de la lumière dans le vide est d'environ 299 792 kilomètres par seconde. Cette affirmation a été jugée probablement vraie avec une confiance de 0,80.\n\n## Analyse détaillée\nL'affirmation concernant la vitesse de la lumière dans le vide est soutenue par plusieurs sources, bien que de faible fiabilité (médias sociaux) et d'autres sources (brainly, quora), qui fournissent des informations cohérentes sur la vitesse de la lumière. Même si aucune source de vérification des faits ou de médias grand public n'est disponible pour confirmer l'affirmation, la source académique (Wikipedia) ne la contredit pas, et la cohérence entre les différentes sources suggère que l'affirmation est probablement vraie.\n\n## Sources principales\nLes sources utilisées pour évaluer l'affirmation incluent des médias sociaux, brainly, quora et Wikipedia.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est l'absence de sources hautement fiables pour confirmer l'affirmation, ce qui explique pourquoi la confiance n'est pas de 1,0.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The speed of light in a vacuum is approximately 299,792 kilometers per second.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The speed of light in a vacuum is approximately 299,792 kilometers per second.",
+      "verdict": "probablement_vrai",
+      "confidence": 0.8,
+      "reasoning": "The claim is supported by multiple low-reliability sources (social media) and other sources (brainly, quora), which provide consistent information about the speed of light. Although there is no fact-checker or mainstream media source to confirm the claim, the academic_gov source (Wikipedia) does not contradict it, and the consistency across various sources suggests that the claim is likely true. However, the lack of a highly reliable source means the confidence is not 1.0.",
+      "sources_used": [
+        "https://brainly.com/question/11629306",
+        "https://en.wikipedia.org/wiki/Speed_of_light"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.2159347534179688e-05,
+    "extracteur": 0.3354918956756592,
+    "chercheur": 1.2155487537384033,
+    "analyste": 0.7266619205474854,
+    "rapporteur": 1.2261419296264648,
+    "total": 3.510383129119873
+  },
+  "errors": [],
+  "pipeline_success": true
+}

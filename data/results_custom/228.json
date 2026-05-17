@@ -1,0 +1,53 @@
+{
+  "article_id": 228,
+  "input": {
+    "id": 228,
+    "input_type": "claim_text",
+    "claim": "Leonardo da Vinci painted 'The Persistence of Memory'.",
+    "ground_truth": "false",
+    "source": "custom",
+    "category": "cultural_falsehood"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 0.9,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 0,90. Cela signifie que les affirmations contenues dans l'article sont fausses ou trompeuses.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans cet article. L'affirmation selon laquelle Léonard de Vinci a peint « La Persistance de la mémoire » a été jugée fausse avec une confiance de 0,90.\n\n## Analyse détaillée\nL'analyse a révélé que Léonard de Vinci n'a pas peint « La Persistance de la mémoire ». Les sources crédibles, telles que smarthistory.org et blog.flametreepublishing.com, attribuent la peinture à Salvador Dalí. Bien que certaines sources mentionnent Léonard de Vinci en relation avec la peinture, elles ne fournissent pas de preuves crédibles pour étayer l'affirmation.\n\n## Sources principales\nLes sources utilisées pour cette analyse incluent smarthistory.org et blog.flametreepublishing.com.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources. Cependant, les sources utilisées sont crédibles et fournissent des informations fiables sur l'attribution de la peinture.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Leonardo da Vinci painted 'The Persistence of Memory'.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Leonardo da Vinci painted 'The Persistence of Memory'.",
+      "verdict": "faux",
+      "confidence": 0.9,
+      "reasoning": "The claim that Leonardo da Vinci painted 'The Persistence of Memory' is contradicted by multiple sources, including smarthistory.org and blog.flametreepublishing.com, which attribute the painting to Salvador Dalí. Although some sources like instagram.com and youtube.com mention Leonardo da Vinci in relation to the painting, they do not provide credible evidence to support the claim. The majority of the evidence suggests that Salvador Dalí, not Leonardo da Vinci, painted 'The Persistence of Memory'.",
+      "sources_used": [
+        "https://smarthistory.org/salvador-dali-the-persistence-of-memory/",
+        "https://blog.flametreepublishing.com/art-of-fine-gifts/top-10-paintings-the-persistence-of-memory-by-salvador-dal%C3%AD"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.0967254638671875e-05,
+    "extracteur": 10.606390953063965,
+    "chercheur": 1.187452793121338,
+    "analyste": 16.396283864974976,
+    "rapporteur": 16.273047924041748,
+    "total": 44.469095945358276
+  },
+  "errors": [],
+  "pipeline_success": true
+}

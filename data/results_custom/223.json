@@ -1,0 +1,56 @@
+{
+  "article_id": 223,
+  "input": {
+    "id": 223,
+    "input_type": "claim_text",
+    "claim": "The Pacific Ocean is the smallest ocean on Earth.",
+    "ground_truth": "false",
+    "source": "custom",
+    "category": "scientific_falsehood"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 0,90. Cela signifie que, sur la base des informations vérifiées, il est très probable que les affirmations contenues dans l'article soient incorrectes.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans cet article. L'affirmation selon laquelle l'océan Pacifique est le plus petit océan de la Terre a été jugée fausse avec une confiance de 0,90.\n\n## Analyse détaillée\nL'analyse a révélé que l'océan Pacifique est souvent décrit comme le plus grand océan, ce qui contredit directement l'affirmation selon laquelle il serait le plus petit. De plus, la majorité des sources consultées, bien que ne provenant pas de vérificateurs de faits ou de médias traditionnels, s'accordent à dire que l'océan Arctique est le plus petit.\n\n## Sources principales\nLes sources utilisées pour cette analyse comprennent divers sites web et médias sociaux, totalisant 5 sources.\n\n## Limites de l'analyse\nLa principale limitation de cette analyse est le manque de sources provenant de fact-checkers ou de médias traditionnels, qui pourraient apporter une crédibilité et une fiabilité accrues aux informations vérifiées. Cependant, le consensus parmi les sources disponibles soutient fortement le verdict global.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The Pacific Ocean is the smallest ocean on Earth.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The Pacific Ocean is the smallest ocean on Earth.",
+      "verdict": "faux",
+      "confidence": 0.9,
+      "reasoning": "The claim that the Pacific Ocean is the smallest ocean on Earth is contradicted by multiple sources, including social media and other websites, which consistently state that the Arctic Ocean is the smallest. Although none of the sources provided are from fact-checkers or mainstream media, the consensus among the available evidence points to the claim being false. The Pacific Ocean is often described as the largest ocean, further supporting the conclusion that the claim is false.",
+      "sources_used": [
+        "https://www.facebook.com/groups/359587810035589/posts/450117794315923/",
+        "https://brainly.in/question/4263704",
+        "https://www.vedantu.com/question-answer/which-is-the-smallest-ocean-in-the-world-a-class-6-social-science-cbse-5fc753e81f65cd0fc5366544",
+        "https://atoleajewelry.com/blogs/waterproof-jewelry-blog/smallest-ocean-in-the-world",
+        "https://www.quora.com/Which-is-the-largest-and-small-ocean-in-the-world"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.1920928955078125e-05,
+    "extracteur": 0.3291938304901123,
+    "chercheur": 1.3088703155517578,
+    "analyste": 0.8400459289550781,
+    "rapporteur": 1.456212043762207,
+    "total": 3.940164089202881
+  },
+  "errors": [],
+  "pipeline_success": true
+}

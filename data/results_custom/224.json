@@ -1,0 +1,55 @@
+{
+  "article_id": 224,
+  "input": {
+    "id": 224,
+    "input_type": "claim_text",
+    "claim": "The element with atomic number 1 is helium.",
+    "ground_truth": "false",
+    "source": "custom",
+    "category": "scientific_falsehood"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 1.0,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 1,00. Cela signifie que les affirmations présentées dans l'article sont contraires aux faits établis.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans cet article. L'affirmation selon laquelle l'élément avec le numéro atomique 1 est l'hélium a été jugée fausse avec une confiance de 1,00.\n\n## Analyse détaillée\nL'analyse a révélé que plusieurs sources fiables, notamment facebook.com, periodic-table.rsc.org, britannica.com et thoughtco.com, indiquent que l'hélium a un numéro atomique de 2, et non de 1. Même si Wikipedia ne contredit pas directement cette affirmation dans le snippet fourni, les connaissances générales soutiennent que l'hélium a bien un numéro atomique de 2.\n\n## Sources principales\nLes sources utilisées pour cette analyse incluent facebook.com, periodic-table.rsc.org, britannica.com, thoughtco.com et Wikipedia.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations. Cependant, les sources utilisées sont fiables et les conclusions tirées sont claires et sans équivoque.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The element with atomic number 1 is helium.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The element with atomic number 1 is helium.",
+      "verdict": "faux",
+      "confidence": 1.0,
+      "reasoning": "The claim that the element with atomic number 1 is helium is contradicted by multiple reliable sources, including facebook.com, periodic-table.rsc.org, britannica.com, and thoughtco.com, all of which state that helium has an atomic number of 2. Wikipedia, an academic_gov source, does not directly contradict the claim in the provided snippet but based on general knowledge, it supports helium having an atomic number of 2. Given the overwhelming evidence from various sources, the claim is false.",
+      "sources_used": [
+        "https://www.facebook.com/groups/159739892896893/posts/788170936720449/",
+        "https://periodic-table.rsc.org/element/2/helium",
+        "https://www.britannica.com/science/helium-chemical-element",
+        "https://www.thoughtco.com/helium-on-the-periodic-table-607737"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.2159347534179688e-05,
+    "extracteur": 27.285342931747437,
+    "chercheur": 1.1353988647460938,
+    "analyste": 16.92204785346985,
+    "rapporteur": 1.2399680614471436,
+    "total": 46.58826804161072
+  },
+  "errors": [],
+  "pipeline_success": true
+}

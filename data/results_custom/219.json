@@ -1,0 +1,55 @@
+{
+  "article_id": 219,
+  "input": {
+    "id": 219,
+    "input_type": "claim_text",
+    "claim": "The French Revolution began in 1689.",
+    "ground_truth": "false",
+    "source": "custom",
+    "category": "historical_falsehood"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 0,90. Cela signifie que les affirmations contenues dans l'article sont probablement fausses.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée. Elle concernait le début de la Révolution française en 1689, ce qui a été déclaré faux avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation selon laquelle la Révolution française a commencé en 1689 est contredite par de multiples sources fiables, notamment britannica.com, en.wikipedia.org et history.com, qui indiquent toutes que la Révolution française a débuté en 1789. Bien que quizlet.com mentionne 1689, il indique également correctement que la Révolution française a commencé en 1789. Les sources de médias sociaux comme reddit.com ne sont pas fiables pour vérifier les faits historiques.\n\n## Sources principales\nLes sources utilisées pour évaluer cette affirmation incluent britannica.com, en.wikipedia.org, history.com et quizlet.com.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations évaluées. Une analyse plus approfondie avec davantage de sources et d'affirmations pourrait fournir des conclusions plus complètes.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The French Revolution began in 1689.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The French Revolution began in 1689.",
+      "verdict": "faux",
+      "confidence": 0.9,
+      "reasoning": "The claim that the French Revolution began in 1689 is contradicted by multiple reliable sources, including britannica.com, en.wikipedia.org, and history.com, which all indicate that the French Revolution started in 1789. Although quizlet.com mentions 1689, it also correctly states that the French Revolution began in 1789. Social media sources like reddit.com are not reliable for verifying historical facts. Given the consensus among more credible sources, the claim is likely false.",
+      "sources_used": [
+        "https://quizlet.com/581397663/chapter-21-inquizitive-parrott-flash-cards/",
+        "https://www.britannica.com/event/French-Revolution",
+        "https://en.wikipedia.org/wiki/French_Revolution",
+        "https://www.history.com/articles/french-revolution"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 2.193450927734375e-05,
+    "extracteur": 0.22180891036987305,
+    "chercheur": 1.8311219215393066,
+    "analyste": 31.235504150390625,
+    "rapporteur": 13.776947975158691,
+    "total": 47.07150483131409
+  },
+  "errors": [],
+  "pipeline_success": true
+}

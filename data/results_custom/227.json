@@ -1,0 +1,53 @@
+{
+  "article_id": 227,
+  "input": {
+    "id": 227,
+    "input_type": "claim_text",
+    "claim": "The movie 'The Godfather' was directed by Steven Spielberg.",
+    "ground_truth": "false",
+    "source": "custom",
+    "category": "cultural_falsehood"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 0.99,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 0,99. Cela signifie que les affirmations contenues dans l'article sont contradictoires avec les informations vérifiées.\n\n## Résumé des affirmations vérifiées\nSeule une affirmation a été évaluée, à savoir que le film 'The Godfather' a été réalisé par Steven Spielberg. Cette affirmation a été jugée fausse avec une confiance de 0,99.\n\n## Analyse détaillée\nL'analyse a révélé que de multiples sources fiables, notamment Wikipedia et des sources universitaires, confirment que 'The Godfather' a été réalisé par Francis Ford Coppola et non par Steven Spielberg. D'autres sources telles que movieweb.com, usatoday.com et screenrant.com corroborent cette information, soulignant que Spielberg a loué 'The Godfather' comme un grand film, mais n'a pas participé à sa réalisation.\n\n## Sources principales\nLes sources utilisées pour cette évaluation incluent Wikipedia, des sources universitaires et des sites web spécialisés dans le cinéma tels que movieweb.com, usatoday.com et screenrant.com.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur une seule affirmation évaluée. Une analyse plus approfondie inclurait l'évaluation de plusieurs affirmations pour obtenir une image plus complète de l'exactitude de l'article.\n",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The movie 'The Godfather' was directed by Steven Spielberg.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The movie 'The Godfather' was directed by Steven Spielberg.",
+      "verdict": "faux",
+      "confidence": 0.99,
+      "reasoning": "The claim that 'The Godfather' was directed by Steven Spielberg is contradicted by multiple reliable sources, including Wikipedia, an academic_gov source, which states that the film was directed by Francis Ford Coppola. Additionally, other sources such as movieweb.com, usatoday.com, and screenrant.com confirm that while Spielberg has praised 'The Godfather' as a great film, he was not involved in its direction. The only source that could potentially support the claim is a social media post, but its reliability is low.",
+      "sources_used": [
+        "https://en.wikipedia.org/wiki/The_Godfather_(film_series)",
+        "https://www.facebook.com/houstonseagle/posts/1089748779845129/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "fr"
+  },
+  "timings": {
+    "collecteur": 1.3113021850585938e-05,
+    "extracteur": 2.143967866897583,
+    "chercheur": 1.4349451065063477,
+    "analyste": 14.397869110107422,
+    "rapporteur": 2.602980136871338,
+    "total": 20.585834980010986
+  },
+  "errors": [],
+  "pipeline_success": true
+}

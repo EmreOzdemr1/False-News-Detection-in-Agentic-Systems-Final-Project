@@ -1,0 +1,54 @@
+{
+  "article_id": 215,
+  "input": {
+    "id": 215,
+    "input_type": "claim_text",
+    "claim": "Barack Obama was born in 1995.",
+    "ground_truth": "false",
+    "source": "custom",
+    "category": "historical_falsehood"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 1.0,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 1,00. Cela signifie que les affirmations contenues dans l'article sont fausses.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans cet article. L'affirmation selon laquelle Barack Obama est né en 1995 a été jugée fausse avec une confiance de 1,00.\n\n## Analyse détaillée\nL'analyse a révélé que la date de naissance de Barack Obama est en réalité le 4 août 1961, et non en 1995. Cette information est confirmée par plusieurs sources fiables, notamment National Geographic Kids, Wikipedia et la Chambre des représentants des États-Unis. Ces sources sont considérées comme très fiables et contredisent les informations contenues dans l'article.\n\n## Sources principales\nLes sources utilisées pour évaluer cette affirmation incluent National Geographic Kids, Wikipedia et la Chambre des représentants des États-Unis. Ces sources sont considérées comme très fiables et ont été utilisées pour établir la vérité de l'affirmation.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle ne prend en compte qu'une seule affirmation. Il est possible que d'autres affirmations contenues dans l'article soient vraies ou fausses, mais celles-ci n'ont pas été évaluées dans le cadre de cette analyse.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Barack Obama was born in 1995.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Barack Obama was born in 1995.",
+      "verdict": "faux",
+      "confidence": 1.0,
+      "reasoning": "The claim that Barack Obama was born in 1995 is contradicted by multiple reliable sources, including National Geographic Kids, Wikipedia, and the US House of Representatives, all of which state he was born on August 4, 1961. These sources are highly reliable and outweigh the low-reliability social media post from Facebook. The evidence is clear and consistent, leading to a strong conclusion that the claim is false.",
+      "sources_used": [
+        "https://kids.nationalgeographic.com/history/article/barack-obama",
+        "https://en.wikipedia.org/wiki/Barack_Obama_citizenship_conspiracy_theories",
+        "https://history.house.gov/People/Detail/19276"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.621246337890625e-05,
+    "extracteur": 0.21372389793395996,
+    "chercheur": 1.684654951095581,
+    "analyste": 15.769435167312622,
+    "rapporteur": 1.2304937839508057,
+    "total": 18.904573917388916
+  },
+  "errors": [],
+  "pipeline_success": true
+}

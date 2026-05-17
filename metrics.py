@@ -16,6 +16,8 @@ DATASET = sys.argv[1] if len(sys.argv) > 1 else "manual"
 
 if DATASET == "liar":
     RESULTS_DIR = Path("data/results_liar")
+elif DATASET == "custom":
+    RESULTS_DIR = Path("data/results_custom")
 else:
     RESULTS_DIR = Path("data/results")
 

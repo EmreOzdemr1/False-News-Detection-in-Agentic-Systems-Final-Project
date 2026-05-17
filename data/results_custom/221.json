@@ -1,0 +1,69 @@
+{
+  "article_id": 221,
+  "input": {
+    "id": 221,
+    "input_type": "claim_text",
+    "claim": "Humans have 46 chromosomes per cell, which is the same number as in a banana.",
+    "ground_truth": "false",
+    "source": "custom",
+    "category": "scientific_falsehood"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "incertain",
+  "predicted_confidence": 0.47,
+  "final_report": "\n# Rapport de vérification des faits\n## Verdict global\nLe verdict global de l'article est incertain, avec une confiance de 0,47. Cela signifie que les affirmations vérifiées ne permettent pas de conclure avec certitude à la véracité de l'article dans son ensemble.\n\n## Résumé des affirmations vérifiées\nDeux affirmations ont été vérifiées. La première affirmation, selon laquelle les humains ont 46 chromosomes par cellule, est vraie avec une confiance de 1,00. La deuxième affirmation, selon laquelle une banane a 46 chromosomes par cellule, est fausse avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation concernant les chromosomes humains est étayée par des sources académiques fiables telles que medlineplus.gov et genome.gov. En revanche, l'affirmation relative aux chromosomes de la banane est contredite par des sources académiques, qui indiquent que les bananes sont des hybrides diploïdes, triploïdes ou tétraploïdes avec un nombre de chromosomes différent.\n\n## Sources principales\nLes sources utilisées pour la vérification des faits incluent des sites web académiques tels que medlineplus.gov, genome.gov, pmc.ncbi.nlm.nih.gov et le.ac.uk, ainsi que d'autres sources comme quizlet.com et brainly.com.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le nombre restreint d'affirmations vérifiées, ce qui ne permet pas de tirer des conclusions définitives sur la véracité de l'article dans son ensemble. De plus, la confiance dans le verdict global est relativement faible, ce qui suggère que des investigations plus approfondies sont nécessaires pour évaluer avec précision la véracité de l'article.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Humans have 46 chromosomes per cell.",
+      "language": "en"
+    },
+    {
+      "id": 2,
+      "text": "A banana has 46 chromosomes per cell.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Humans have 46 chromosomes per cell.",
+      "verdict": "vrai",
+      "confidence": 1.0,
+      "reasoning": "The claim that humans have 46 chromosomes per cell is supported by multiple sources, including academic_gov sources such as medlineplus.gov and genome.gov, which are highly reliable for scientific information. These sources confirm that humans have 46 chromosomes arranged in 23 pairs, with 22 pairs of autosomes and 1 pair of sex chromosomes. The other sources, although of type 'other', also support this claim, providing a consistent and accurate description of human chromosomes.",
+      "sources_used": [
+        "https://medlineplus.gov/genetics/understanding/basics/howmanychromosomes/",
+        "https://www.genome.gov/genetics-glossary/Diploid"
+      ]
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "A banana has 46 chromosomes per cell.",
+      "verdict": "faux",
+      "confidence": 0.9,
+      "reasoning": "The claim that a banana has 46 chromosomes per cell is contradicted by evidence from academic sources. While the claim is supported by low-reliability sources like quizlet.com, academic sources such as pmc.ncbi.nlm.nih.gov and le.ac.uk provide information on the genetic makeup of bananas, indicating they are diploid, triploid, or tetraploid hybrids, but do not confirm 46 chromosomes per cell. The most reliable information suggests bananas have a different number of chromosomes, likely due to their triploid nature as mentioned in brainly.com.",
+      "sources_used": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7672600/",
+        "https://www.le.ac.uk/bl/phh4/openpubs/bananacytogenetics.htm"
+      ]
+    }
+  ],
+  "evidence_count": 10,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.7881393432617188e-05,
+    "extracteur": 0.3239479064941406,
+    "chercheur": 3.0640711784362793,
+    "analyste": 13.112003087997437,
+    "rapporteur": 46.49280118942261,
+    "total": 62.99874210357666
+  },
+  "errors": [],
+  "pipeline_success": true
+}

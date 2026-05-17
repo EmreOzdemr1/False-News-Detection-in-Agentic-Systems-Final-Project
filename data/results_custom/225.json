@@ -1,0 +1,53 @@
+{
+  "article_id": 225,
+  "input": {
+    "id": 225,
+    "input_type": "claim_text",
+    "claim": "William Shakespeare wrote the novel 'War and Peace'.",
+    "ground_truth": "false",
+    "source": "custom",
+    "category": "cultural_falsehood"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 1.0,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 1,00. Cela signifie que les affirmations contenues dans l'article sont incorrectes.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée : « William Shakespeare a écrit le roman 'War and Peace' ». Cette affirmation a été jugée fausse avec une confiance de 1,00.\n\n## Analyse détaillée\nL'affirmation selon laquelle William Shakespeare a écrit 'War and Peace' est contredite par de multiples sources fiables, notamment Quora et divers sites littéraires, qui confirment tous que le roman a été écrit par Léon Tolstoï. Les publications sur les réseaux sociaux et d'autres sources de faible fiabilité ne fournissent pas de preuves crédibles pour étayer l'affirmation.\n\n## Sources principales\nLes sources utilisées pour évaluer cette affirmation incluent des sites littéraires et Quora, totalisant 2 sources.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations évaluées. Cependant, les sources utilisées sont fiables et les conclusions tirées sont claires et sans équivoque.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "William Shakespeare wrote the novel 'War and Peace'.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "William Shakespeare wrote the novel 'War and Peace'.",
+      "verdict": "faux",
+      "confidence": 1.0,
+      "reasoning": "The claim that William Shakespeare wrote the novel 'War and Peace' is contradicted by multiple reliable sources, including Quora and various literary websites, which all confirm that the novel was written by Leo Tolstoy. Social media posts and other low-reliability sources do not provide credible evidence to support the claim. The presence of a WordPress blog post about Shakespeare's writings on war and peace is unrelated to the authorship of 'War and Peace'.",
+      "sources_used": [
+        "https://www.quora.com/Who-wrote-the-book-War-and-Peace-1",
+        "https://literature.fandom.com/wiki/War_and_Peace"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 2.8133392333984375e-05,
+    "extracteur": 0.42256832122802734,
+    "chercheur": 1.196120023727417,
+    "analyste": 25.837568044662476,
+    "rapporteur": 18.42932915687561,
+    "total": 45.89214015007019
+  },
+  "errors": [],
+  "pipeline_success": true
+}

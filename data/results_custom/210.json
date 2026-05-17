@@ -1,0 +1,53 @@
+{
+  "article_id": 210,
+  "input": {
+    "id": 210,
+    "input_type": "claim_text",
+    "claim": "William Shakespeare wrote the play 'Hamlet'.",
+    "ground_truth": "true",
+    "source": "custom",
+    "category": "cultural_fact"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.99,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,99.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : William Shakespeare a écrit la pièce 'Hamlet'. Cette affirmation a été vérifiée comme vraie avec une confiance de 0,99.\n\n## Analyse détaillée\nL'affirmation selon laquelle William Shakespeare a écrit la pièce 'Hamlet' est étayée par de multiples sources de haute qualité, notamment des sources universitaires et gouvernementales telles que Wikipedia et la Bibliothèque Folger Shakespeare. Ces sources confirment que Shakespeare est l'auteur de la pièce, Wikipedia fournissant des informations sur les sources de la pièce et la Bibliothèque Folger Shakespeare offrant la pièce entière pour la lecture.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent Wikipedia et la Bibliothèque Folger Shakespeare, qui sont considérées comme des sources fiables.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est qu'elle se base sur un nombre limité de sources, bien que celles-ci soient de haute qualité. De plus, il est possible que d'autres sources puissent fournir des informations supplémentaires ou contradictoires, mais celles-ci n'ont pas été prises en compte dans cette analyse.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "William Shakespeare wrote the play 'Hamlet'.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "William Shakespeare wrote the play 'Hamlet'.",
+      "verdict": "vrai",
+      "confidence": 0.99,
+      "reasoning": "The claim that William Shakespeare wrote the play 'Hamlet' is supported by multiple high-quality sources, including academic and government sources such as Wikipedia and the Folger Shakespeare Library. These sources confirm that Shakespeare is the author of the play, with Wikipedia providing information on the play's sources and the Folger Shakespeare Library offering the entire play for reading. Social media and other sources also support the claim, although they are considered lower in reliability.",
+      "sources_used": [
+        "https://en.wikipedia.org/wiki/Hamlet",
+        "https://www.folger.edu/explore/shakespeares-works/hamlet/read/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.4781951904296875e-05,
+    "extracteur": 0.22943902015686035,
+    "chercheur": 2.5554089546203613,
+    "analyste": 0.7212700843811035,
+    "rapporteur": 42.69866490364075,
+    "total": 46.210498094558716
+  },
+  "errors": [],
+  "pipeline_success": true
+}

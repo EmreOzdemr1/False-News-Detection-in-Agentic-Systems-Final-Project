@@ -1,0 +1,53 @@
+{
+  "article_id": 201,
+  "input": {
+    "id": 201,
+    "input_type": "claim_text",
+    "claim": "World War II ended in 1945.",
+    "ground_truth": "true",
+    "source": "custom",
+    "category": "historical_fact"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,90.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : la Seconde Guerre mondiale s'est terminée en 1945. Cette affirmation a été vérifiée avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation selon laquelle la Seconde Guerre mondiale s'est terminée en 1945 est étayée par de multiples sources fiables, notamment le National WWII Museum et Wikipedia, considérés comme des sources académiques et gouvernementales. Bien qu'une source, jbsa.mil, fournisse une vision nuancée de la fin de la guerre, la majorité des preuves confirme que la guerre s'est terminée en 1945.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent le National WWII Museum, Wikipedia et jbsa.mil. Une publication sur les réseaux sociaux de facebook.com soutient également l'affirmation, mais sa fiabilité est inférieure par rapport aux autres sources.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le nombre restreint de sources utilisées pour vérifier l'affirmation. Cependant, les sources utilisées sont fiables et fournissent une vision claire de la fin de la Seconde Guerre mondiale.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "World War II ended in 1945.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "World War II ended in 1945.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that World War II ended in 1945 is supported by multiple reliable sources, including the National WWII Museum and Wikipedia, which is considered an academic_gov source. Although one source, jbsa.mil, provides a nuanced view of the end of the war, the majority of the evidence confirms that the war ended in 1945. The social media post from facebook.com also supports the claim, but its reliability is lower compared to the other sources.",
+      "sources_used": [
+        "https://www.nationalww2museum.org/war/topics/end-world-war-ii-1945",
+        "https://en.wikipedia.org/wiki/End_of_World_War_II_in_Europe"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 2.002716064453125e-05,
+    "extracteur": 42.71671414375305,
+    "chercheur": 2.0434889793395996,
+    "analyste": 0.8202738761901855,
+    "rapporteur": 1.1244218349456787,
+    "total": 46.7123236656189
+  },
+  "errors": [],
+  "pipeline_success": true
+}

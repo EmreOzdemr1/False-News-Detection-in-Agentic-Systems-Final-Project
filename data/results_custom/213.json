@@ -1,0 +1,54 @@
+{
+  "article_id": 213,
+  "input": {
+    "id": 213,
+    "input_type": "claim_text",
+    "claim": "Vincent van Gogh painted 'The Starry Night' in 1889.",
+    "ground_truth": "true",
+    "source": "custom",
+    "category": "cultural_fact"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.95,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,95.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : Vincent van Gogh a peint 'La Nuit étoilée' en 1889. Cette affirmation a été vérifiée comme vraie avec une confiance de 0,95.\n\n## Analyse détaillée\nL'affirmation selon laquelle Vincent van Gogh a peint 'La Nuit étoilée' en 1889 est étayée par de multiples sources, notamment Wikipedia, vangoghgallery.com et moma.org. Toutes les preuves confirment que la peinture a été créée en 1889, certaines spécifiant même le mois de juin. Il n'y a pas de sources contradictoires, ce qui justifie une confiance élevée dans le verdict.\n\n## Sources principales\nLes sources utilisées pour la vérification incluent Wikipedia, vangoghgallery.com et moma.org.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle ne porte que sur une seule affirmation. Une analyse plus approfondie de l'article dans son ensemble pourrait être nécessaire pour évaluer sa véracité globale.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Vincent van Gogh painted 'The Starry Night' in 1889.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Vincent van Gogh painted 'The Starry Night' in 1889.",
+      "verdict": "vrai",
+      "confidence": 0.95,
+      "reasoning": "The claim that Vincent van Gogh painted 'The Starry Night' in 1889 is supported by multiple sources, including Wikipedia, which is considered an academic_gov source, and other reputable sources such as vangoghgallery.com and moma.org. All the evidence pieces confirm that the painting was created in 1889, with some specifying the month as June. There are no contradictory sources, leading to a high confidence in the verdict.",
+      "sources_used": [
+        "https://www.vangoghgallery.com/painting/starry-night.html",
+        "https://en.wikipedia.org/wiki/The_Starry_Night",
+        "https://www.moma.org/audio/playlist/3/4289"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.1920928955078125e-05,
+    "extracteur": 0.24384212493896484,
+    "chercheur": 1.2997050285339355,
+    "analyste": 26.893171072006226,
+    "rapporteur": 16.15912961959839,
+    "total": 44.60232329368591
+  },
+  "errors": [],
+  "pipeline_success": true
+}

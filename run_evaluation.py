@@ -25,6 +25,8 @@ MAX_NEW = None  # None = no limit
 for arg in sys.argv[1:]:
     if arg == "liar":
         DATASET = "liar"
+    elif arg == "custom":
+        DATASET = "custom"
     elif arg.startswith("--limit="):
         MAX_NEW = int(arg.split("=")[1])
     elif arg == "--limit" and sys.argv.index(arg) + 1 < len(sys.argv):
@@ -33,6 +35,9 @@ for arg in sys.argv[1:]:
 if DATASET == "liar":
     TEST_FILE = "data/test_articles_liar.json"
     RESULTS_DIR = Path("data/results_liar")
+elif DATASET == "custom":
+    TEST_FILE = "data/test_articles_custom.json"
+    RESULTS_DIR = Path("data/results_custom")
 else:
     TEST_FILE = "data/test_articles.json"
     RESULTS_DIR = Path("data/results")

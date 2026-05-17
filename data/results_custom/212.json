@@ -1,0 +1,53 @@
+{
+  "article_id": 212,
+  "input": {
+    "id": 212,
+    "input_type": "claim_text",
+    "claim": "The movie 'Titanic' directed by James Cameron was released in 1997.",
+    "ground_truth": "true",
+    "source": "custom",
+    "category": "cultural_fact"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.9,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,90.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée. L'affirmation selon laquelle le film 'Titanic' réalisé par James Cameron est sorti en 1997 a été vérifiée et considérée comme vraie avec une confiance de 0,90.\n\n## Analyse détaillée\nL'analyse de l'affirmation a révélé que de multiples sources, notamment Wikipedia, une source gouvernementale académique et d'autres sources en ligne telles que IMDb et Letterboxd, confirment que le film 'Titanic' est bien sorti en 1997. Même si les sources des médias sociaux comme YouTube sont considérées comme peu fiables, le consensus parmi les autres sources confirme l'année de sortie du film.\n\n## Sources principales\nLes sources utilisées pour cette vérification incluent des sources en ligne fiables et des bases de données cinématographiques.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le nombre limité d'affirmations évaluées. Cependant, la vérification de l'affirmation concernant la date de sortie du film 'Titanic' fournit une indication claire de l'exactitude de l'article.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The movie 'Titanic' directed by James Cameron was released in 1997.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The movie 'Titanic' directed by James Cameron was released in 1997.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that the movie 'Titanic' directed by James Cameron was released in 1997 is supported by multiple sources, including Wikipedia, an academic_gov source, and other online sources such as IMDb and Letterboxd. While social media sources like YouTube are considered low reliability, the consensus among the other sources confirms the release year of the film.",
+      "sources_used": [
+        "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+        "https://www.imdb.com/title/tt0120338/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.0013580322265625e-05,
+    "extracteur": 27.56754994392395,
+    "chercheur": 1.642768144607544,
+    "analyste": 14.236205101013184,
+    "rapporteur": 2.3574259281158447,
+    "total": 45.80906867980957
+  },
+  "errors": [],
+  "pipeline_success": true
+}

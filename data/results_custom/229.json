@@ -1,0 +1,53 @@
+{
+  "article_id": 229,
+  "input": {
+    "id": 229,
+    "input_type": "claim_text",
+    "claim": "The Eiffel Tower is located in London, United Kingdom.",
+    "ground_truth": "false",
+    "source": "custom",
+    "category": "cultural_falsehood"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 1.0,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 1,00. Cela signifie que les affirmations contenues dans l'article sont contradictoires avec les informations vérifiées.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation qui a été vérifiée : « La Tour Eiffel est située à Londres, au Royaume-Uni ». Cette affirmation a été jugée fausse avec une confiance de 1,00.\n\n## Analyse détaillée\nL'analyse a révélé que les sources mainstream et fiables, telles que CNN et BBC, confirment que Londres n'a jamais eu de Tour Eiffel. Les sources comme magzter.com et secretldn.com discutent d'une tour proposée à Londres, inspirée de la Tour Eiffel, mais qui n'a jamais été construite. Les sources de médias sociaux, comme youtube.com, discutent également de la proposition avortée, et non de l'existence de la Tour Eiffel à Londres.\n\n## Sources principales\nLes sources utilisées pour cette analyse incluent des sites d'information réputés tels que CNN et BBC, ainsi que des sites spécialisés comme magzter.com et secretldn.com.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations vérifiées. Cependant, la confiance élevée dans le verdict global suggère que les conclusions sont solides et bien étayées.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The Eiffel Tower is located in London, United Kingdom.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The Eiffel Tower is located in London, United Kingdom.",
+      "verdict": "faux",
+      "confidence": 1.0,
+      "reasoning": "The claim that the Eiffel Tower is located in London, United Kingdom is contradicted by all mainstream and reliable sources. Sources such as CNN and BBC confirm that London never had an Eiffel Tower, but rather a proposed structure inspired by it, which was never built. The evidence from other sources, such as magzter.com and secretldn.com, discuss a proposed London tower, not the actual Eiffel Tower. Social media sources, like youtube.com, also discuss the failed proposal, not the existence of the Eiffel Tower in London.",
+      "sources_used": [
+        "https://www.cnn.com/travel/article/watkins-tower-london-eiffel",
+        "https://www.bbc.com/news/uk-england-50628714"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.2159347534179688e-05,
+    "extracteur": 0.25563907623291016,
+    "chercheur": 1.2966551780700684,
+    "analyste": 11.367238759994507,
+    "rapporteur": 34.40788388252258,
+    "total": 47.33350205421448
+  },
+  "errors": [],
+  "pipeline_success": true
+}

@@ -1,0 +1,53 @@
+{
+  "article_id": 214,
+  "input": {
+    "id": 214,
+    "input_type": "claim_text",
+    "claim": "The Olympic Games were first held in ancient Olympia, Greece in 776 BC.",
+    "ground_truth": "true",
+    "source": "custom",
+    "category": "cultural_fact"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,90. Cela signifie que, d'après les informations vérifiées, l'article présente des affirmations qui sont dans l'ensemble exactes.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée dans cet article. L'affirmation selon laquelle les Jeux olympiques ont été organisés pour la première fois à l'ancienne Olympie, en Grèce, en 776 avant J.-C. a été vérifiée et considérée comme vraie avec une confiance de 0,90.\n\n## Analyse détaillée\nL'analyse de l'affirmation concernant les Jeux olympiques a révélé que les sources telles que olympics.com et britannica.com, considérées comme fiables, soutiennent cette affirmation. Même si des sources de réseaux sociaux comme reddit.com et facebook.com appuient également cette affirmation, leur fiabilité est plus faible. Cependant, la cohérence de l'information à travers les différentes sources, y compris celles avec une fiabilité plus élevée, renforce la confiance dans le verdict.\n\n## Sources principales\nLes sources principales utilisées pour la vérification incluent olympics.com et britannica.com, qui sont considérées comme des sources fiables d'information.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le nombre restreint d'affirmations évaluées. Une analyse plus approfondie avec un plus grand nombre d'affirmations pourrait fournir une image plus complète de l'exactitude de l'article.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "The Olympic Games were first held in ancient Olympia, Greece in 776 BC.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "The Olympic Games were first held in ancient Olympia, Greece in 776 BC.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that the Olympic Games were first held in ancient Olympia, Greece in 776 BC is supported by multiple sources, including olympics.com and britannica.com, which are considered reliable. Social media sources, such as reddit.com and facebook.com, also support the claim, but their reliability is lower. However, the consistency of the information across different sources, including those with higher reliability, strengthens the confidence in the verdict.",
+      "sources_used": [
+        "https://www.olympics.com/ioc/ancient-olympic-games",
+        "https://www.britannica.com/sports/ancient-Olympic-Games"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.0967254638671875e-05,
+    "extracteur": 0.2852301597595215,
+    "chercheur": 1.1274020671844482,
+    "analyste": 0.816460132598877,
+    "rapporteur": 28.943114042282104,
+    "total": 31.17855477333069
+  },
+  "errors": [],
+  "pipeline_success": true
+}

@@ -1,0 +1,53 @@
+{
+  "article_id": 217,
+  "input": {
+    "id": 217,
+    "input_type": "claim_text",
+    "claim": "Christopher Columbus reached the Americas in 1612.",
+    "ground_truth": "false",
+    "source": "custom",
+    "category": "historical_falsehood"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 0,90. Cela signifie que, selon nos vérifications, les affirmations contenues dans l'article sont probablement fausses.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été vérifiée dans cet article. L'affirmation selon laquelle Christophe Colomb a atteint les Amériques en 1612 a été jugée fausse avec une confiance de 0,90.\n\n## Analyse détaillée\nL'analyse a révélé que la date avancée par l'affirmation (1612) est contredite par de multiples sources fiables, dont Wikipedia et History.com, qui indiquent que Christophe Colomb est arrivé en Amérique en 1492. Le poids de ces sources dans la vérification des faits l'emporte sur les publications de faible fiabilité sur les réseaux sociaux.\n\n## Sources principales\nLes sources utilisées pour cette vérification incluent Wikipedia et History.com, qui sont considérées comme des sources fiables pour les informations historiques.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations vérifiées. Une analyse plus approfondie pourrait nécessiter l'examen de davantage de sources et de preuves pour confirmer ou infirmer les conclusions tirées ici.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Christopher Columbus reached the Americas in 1612.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Christopher Columbus reached the Americas in 1612.",
+      "verdict": "faux",
+      "confidence": 0.9,
+      "reasoning": "The claim that Christopher Columbus reached the Americas in 1612 is contradicted by multiple reliable sources, including Wikipedia and History.com, which state that Columbus arrived in the Americas in 1492. The fact-checking weight of these sources outweighs the low-reliability social media posts. Therefore, the claim is likely false.",
+      "sources_used": [
+        "https://en.wikipedia.org/wiki/Christopher_Columbus",
+        "https://www.history.com/this-day-in-history/october-12/columbus-reaches-the-new-world"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.4781951904296875e-05,
+    "extracteur": 0.4286501407623291,
+    "chercheur": 1.4304091930389404,
+    "analyste": 11.36794376373291,
+    "rapporteur": 16.48499894142151,
+    "total": 29.718300819396973
+  },
+  "errors": [],
+  "pipeline_success": true
+}

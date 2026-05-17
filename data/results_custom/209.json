@@ -1,0 +1,53 @@
+{
+  "article_id": 209,
+  "input": {
+    "id": 209,
+    "input_type": "claim_text",
+    "claim": "Antarctica is the largest desert in the world by area.",
+    "ground_truth": "true",
+    "source": "custom",
+    "category": "scientific_fact"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,90.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : « L'Antarctique est le plus grand désert du monde par superficie ». Cette affirmation a été vérifiée comme étant vraie avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation selon laquelle l'Antarctique est le plus grand désert du monde par superficie est étayée par plusieurs sources, notamment usatoday.com et education.nationalgeographic.org. Bien que ces sources ne soient pas issues de vérificateurs de faits ou de médias grand public, la cohérence entre les différentes sources, y compris une ressource éducative de National Geographic, confère une crédibilité à l'affirmation. De plus, les informations provenant de ces sources s'alignent sur les connaissances générales selon lesquelles les déserts sont définis par une faible précipitation et non seulement par des températures élevées.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation sont usatoday.com et education.nationalgeographic.org.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le nombre limité de sources utilisées pour vérifier l'affirmation. Cependant, la cohérence entre les sources et l'alignement avec les connaissances générales sur les déserts renforcent la crédibilité du verdict.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Antarctica is the largest desert in the world by area.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Antarctica is the largest desert in the world by area.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that Antarctica is the largest desert in the world by area is supported by multiple sources, including usatoday.com and education.nationalgeographic.org. Although none of the sources are from fact-checkers or mainstream media, the consistency across various 'other' type sources, including an educational resource from National Geographic, lends credibility to the claim. Additionally, the information from these sources aligns with general knowledge about deserts being defined by low precipitation rather than just high temperatures.",
+      "sources_used": [
+        "https://www.usatoday.com/story/news/2024/06/12/largest-desert-in-the-world/73989194007/",
+        "https://education.nationalgeographic.org/resource/deserts/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.5735626220703125e-05,
+    "extracteur": 0.32460641860961914,
+    "chercheur": 1.224524974822998,
+    "analyste": 42.19306802749634,
+    "rapporteur": 1.2248141765594482,
+    "total": 44.97389578819275
+  },
+  "errors": [],
+  "pipeline_success": true
+}

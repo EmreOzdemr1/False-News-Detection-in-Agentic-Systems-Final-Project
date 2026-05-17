@@ -1,0 +1,53 @@
+{
+  "article_id": 208,
+  "input": {
+    "id": 208,
+    "input_type": "claim_text",
+    "claim": "DNA was identified as the molecule of heredity by Watson and Crick in 1953.",
+    "ground_truth": "true",
+    "source": "custom",
+    "category": "scientific_fact"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.95,
+  "final_report": "\n# Rapport de vérification des faits\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,95.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : Watson et Crick ont identifié l'ADN comme la molécule de l'hérédité en 1953. Cette affirmation a été vérifiée comme vraie avec une confiance de 0,95.\n\n## Analyse détaillée\nL'affirmation selon laquelle Watson et Crick ont identifié l'ADN comme la molécule de l'hérédité en 1953 est étayée par de multiples sources, notamment des sources académiques et gouvernementales de la Bibliothèque nationale de médecine, ainsi que des sites web réputés tels que history.com et sciencehistory.org. Ces sources rapportent de manière cohérente que Watson et Crick ont annoncé la découverte de la structure en double hélice de l'ADN en 1953, qui est un aspect clé de l'ADN en tant que molécule de l'hérédité.\n\n## Sources principales\nLes sources utilisées pour vérifier cette affirmation incluent des sources académiques et gouvernementales, ainsi que des sites web réputés.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur une seule affirmation vérifiée. Il serait intéressant de vérifier d'autres affirmations pour obtenir une image plus complète de l'article.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Watson and Crick identified DNA as the molecule of heredity in 1953.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Watson and Crick identified DNA as the molecule of heredity in 1953.",
+      "verdict": "vrai",
+      "confidence": 0.95,
+      "reasoning": "The claim that Watson and Crick identified DNA as the molecule of heredity in 1953 is supported by multiple sources, including academic_gov sources from the National Library of Medicine and other reputable websites such as history.com and sciencehistory.org. These sources consistently report that Watson and Crick announced the discovery of the double-helix structure of DNA in 1953, which is a key aspect of DNA being the molecule of heredity.",
+      "sources_used": [
+        "https://www.history.com/this-day-in-history/february-28/watson-and-crick-discover-chemical-structure-of-dna",
+        "https://circulatingnow.nlm.nih.gov/2026/04/23/national-dna-day-reflecting-on-crick-and-watson/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.811981201171875e-05,
+    "extracteur": 0.325336217880249,
+    "chercheur": 1.4297869205474854,
+    "analyste": 42.294193267822266,
+    "rapporteur": 3.172780990600586,
+    "total": 47.228814125061035
+  },
+  "errors": [],
+  "pipeline_success": true
+}

@@ -1,0 +1,37 @@
+[
+  {"id": 200, "input_type": "claim_text", "claim": "Barack Obama was born on August 4, 1961, in Honolulu, Hawaii.", "ground_truth": "true", "source": "custom", "category": "historical_fact"},
+  {"id": 201, "input_type": "claim_text", "claim": "World War II ended in 1945.", "ground_truth": "true", "source": "custom", "category": "historical_fact"},
+  {"id": 202, "input_type": "claim_text", "claim": "The Berlin Wall fell on November 9, 1989.", "ground_truth": "true", "source": "custom", "category": "historical_fact"},
+  {"id": 203, "input_type": "claim_text", "claim": "Neil Armstrong became the first person to walk on the Moon in 1969.", "ground_truth": "true", "source": "custom", "category": "historical_fact"},
+  {"id": 204, "input_type": "claim_text", "claim": "The Eiffel Tower was completed in 1889 for the Paris World's Fair.", "ground_truth": "true", "source": "custom", "category": "historical_fact"},
+
+  {"id": 205, "input_type": "claim_text", "claim": "Water consists of two hydrogen atoms and one oxygen atom.", "ground_truth": "true", "source": "custom", "category": "scientific_fact"},
+  {"id": 206, "input_type": "claim_text", "claim": "The speed of light in a vacuum is approximately 299,792 kilometers per second.", "ground_truth": "true", "source": "custom", "category": "scientific_fact"},
+  {"id": 207, "input_type": "claim_text", "claim": "Mount Everest is the tallest mountain above sea level on Earth.", "ground_truth": "true", "source": "custom", "category": "scientific_fact"},
+  {"id": 208, "input_type": "claim_text", "claim": "DNA was identified as the molecule of heredity by Watson and Crick in 1953.", "ground_truth": "true", "source": "custom", "category": "scientific_fact"},
+  {"id": 209, "input_type": "claim_text", "claim": "Antarctica is the largest desert in the world by area.", "ground_truth": "true", "source": "custom", "category": "scientific_fact"},
+
+  {"id": 210, "input_type": "claim_text", "claim": "William Shakespeare wrote the play 'Hamlet'.", "ground_truth": "true", "source": "custom", "category": "cultural_fact"},
+  {"id": 211, "input_type": "claim_text", "claim": "Albert Einstein won the Nobel Prize in Physics in 1921.", "ground_truth": "true", "source": "custom", "category": "cultural_fact"},
+  {"id": 212, "input_type": "claim_text", "claim": "The movie 'Titanic' directed by James Cameron was released in 1997.", "ground_truth": "true", "source": "custom", "category": "cultural_fact"},
+  {"id": 213, "input_type": "claim_text", "claim": "Vincent van Gogh painted 'The Starry Night' in 1889.", "ground_truth": "true", "source": "custom", "category": "cultural_fact"},
+  {"id": 214, "input_type": "claim_text", "claim": "The Olympic Games were first held in ancient Olympia, Greece in 776 BC.", "ground_truth": "true", "source": "custom", "category": "cultural_fact"},
+
+  {"id": 215, "input_type": "claim_text", "claim": "Barack Obama was born in 1995.", "ground_truth": "false", "source": "custom", "category": "historical_falsehood"},
+  {"id": 216, "input_type": "claim_text", "claim": "World War I started in 1925.", "ground_truth": "false", "source": "custom", "category": "historical_falsehood"},
+  {"id": 217, "input_type": "claim_text", "claim": "Christopher Columbus reached the Americas in 1612.", "ground_truth": "false", "source": "custom", "category": "historical_falsehood"},
+  {"id": 218, "input_type": "claim_text", "claim": "Napoleon Bonaparte was crowned Emperor of France in 1850.", "ground_truth": "false", "source": "custom", "category": "historical_falsehood"},
+  {"id": 219, "input_type": "claim_text", "claim": "The French Revolution began in 1689.", "ground_truth": "false", "source": "custom", "category": "historical_falsehood"},
+
+  {"id": 220, "input_type": "claim_text", "claim": "The Sun is a planet that orbits the Earth.", "ground_truth": "false", "source": "custom", "category": "scientific_falsehood"},
+  {"id": 221, "input_type": "claim_text", "claim": "Humans have 46 chromosomes per cell, which is the same number as in a banana.", "ground_truth": "false", "source": "custom", "category": "scientific_falsehood"},
+  {"id": 222, "input_type": "claim_text", "claim": "Mount Kilimanjaro is located in South America.", "ground_truth": "false", "source": "custom", "category": "scientific_falsehood"},
+  {"id": 223, "input_type": "claim_text", "claim": "The Pacific Ocean is the smallest ocean on Earth.", "ground_truth": "false", "source": "custom", "category": "scientific_falsehood"},
+  {"id": 224, "input_type": "claim_text", "claim": "The element with atomic number 1 is helium.", "ground_truth": "false", "source": "custom", "category": "scientific_falsehood"},
+
+  {"id": 225, "input_type": "claim_text", "claim": "William Shakespeare wrote the novel 'War and Peace'.", "ground_truth": "false", "source": "custom", "category": "cultural_falsehood"},
+  {"id": 226, "input_type": "claim_text", "claim": "Albert Einstein invented the telephone in 1876.", "ground_truth": "false", "source": "custom", "category": "cultural_falsehood"},
+  {"id": 227, "input_type": "claim_text", "claim": "The movie 'The Godfather' was directed by Steven Spielberg.", "ground_truth": "false", "source": "custom", "category": "cultural_falsehood"},
+  {"id": 228, "input_type": "claim_text", "claim": "Leonardo da Vinci painted 'The Persistence of Memory'.", "ground_truth": "false", "source": "custom", "category": "cultural_falsehood"},
+  {"id": 229, "input_type": "claim_text", "claim": "The Eiffel Tower is located in London, United Kingdom.", "ground_truth": "false", "source": "custom", "category": "cultural_falsehood"}
+]

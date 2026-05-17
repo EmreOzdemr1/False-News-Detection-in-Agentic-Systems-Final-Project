@@ -1,0 +1,53 @@
+{
+  "article_id": 205,
+  "input": {
+    "id": 205,
+    "input_type": "claim_text",
+    "claim": "Water consists of two hydrogen atoms and one oxygen atom.",
+    "ground_truth": "true",
+    "source": "custom",
+    "category": "scientific_fact"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 1.0,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 1,00.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : l'eau est composée de deux atomes d'hydrogène et d'un atome d'oxygène. Cette affirmation a été vérifiée comme étant vraie avec une confiance de 1,00.\n\n## Analyse détaillée\nL'affirmation selon laquelle l'eau est composée de deux atomes d'hydrogène et d'un atome d'oxygène est étayée par de multiples sources, notamment des sites éducatifs et des forums en ligne. Bien que ces sources ne soient pas issues de vérificateurs de faits ou de médias grand public, la cohérence de l'information à travers les différentes sources suggère que l'affirmation est vraie. La formule chimique H2O, qui représente deux atomes d'hydrogène et un atome d'oxygène, est largement reconnue et acceptée dans la communauté scientifique.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent des sites éducatifs et des forums en ligne, totalisant 2 sources.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le nombre restreint de sources utilisées pour vérifier l'affirmation. Cependant, la cohérence de l'information à travers les différentes sources et la reconnaissance de la formule chimique H2O dans la communauté scientifique renforcent la confiance dans le verdict.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Water consists of two hydrogen atoms and one oxygen atom.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Water consists of two hydrogen atoms and one oxygen atom.",
+      "verdict": "vrai",
+      "confidence": 1.0,
+      "reasoning": "The claim that water consists of two hydrogen atoms and one oxygen atom is supported by multiple sources, including educational websites and online forums. Although none of the sources are from fact-checkers or mainstream media, the consistency of the information across different sources suggests that the claim is true. The chemical formula H2O, which represents two hydrogen atoms and one oxygen atom, is widely recognized and accepted in the scientific community.",
+      "sources_used": [
+        "https://www.ck12.org/flexi/earth-science/Atoms-and-Molecules/water-is-made-up-of-two-hydrogen-atoms-and-one-oxygen-atom-true-by-false/",
+        "https://www.quora.com/A-water-molecule-is-made-up-of-one-oxygen-and-two-hydrogen-atoms-Why-is-water-considered-a-pure-substance"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.0013580322265625e-05,
+    "extracteur": 0.25231409072875977,
+    "chercheur": 1.407377004623413,
+    "analyste": 0.721419095993042,
+    "rapporteur": 45.15554404258728,
+    "total": 47.54292678833008
+  },
+  "errors": [],
+  "pipeline_success": true
+}

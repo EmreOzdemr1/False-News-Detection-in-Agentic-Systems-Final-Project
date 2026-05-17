@@ -1,0 +1,53 @@
+{
+  "article_id": 200,
+  "input": {
+    "id": 200,
+    "input_type": "claim_text",
+    "claim": "Barack Obama was born on August 4, 1961, in Honolulu, Hawaii.",
+    "ground_truth": "true",
+    "source": "custom",
+    "category": "historical_fact"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.9,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,90.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée. L'affirmation selon laquelle Barack Obama est né le 4 août 1961 à Honolulu, Hawaï, a été vérifiée et considérée comme vraie avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation concernant la date et le lieu de naissance de Barack Obama est étayée par plusieurs sources, notamment Politico et The HistoryMakers. Même si les sources des médias sociaux comme Instagram et Facebook soutiennent également cette affirmation, leur fiabilité est plus faible. Cependant, la cohérence entre les différentes sources, y compris celles qui ne sont pas des vérificateurs de faits mais fournissent des informations biographiques, renforce la confiance dans la véracité de l'affirmation.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent des sources d'information générale et des sources biographiques.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le nombre limité d'affirmations évaluées. Une évaluation plus approfondie nécessiterait l'examen de davantage d'affirmations et de sources pour obtenir une image plus complète de la véracité de l'article.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Barack Obama was born on August 4, 1961, in Honolulu, Hawaii.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Barack Obama was born on August 4, 1961, in Honolulu, Hawaii.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that Barack Obama was born on August 4, 1961, in Honolulu, Hawaii, is supported by multiple sources, including Politico, an other type source, and The HistoryMakers, also an other type source. While social media sources like Instagram and Facebook also support the claim, their reliability is lower. However, the consistency across different types of sources, including those that are not fact-checkers but provide biographical information, strengthens the confidence in the claim's truth.",
+      "sources_used": [
+        "https://www.politico.com/story/2018/08/04/barack-obama-born-in-hawaii-aug-4-1961-752111",
+        "https://www.thehistorymakers.org/biography/honorable-barack-obama"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 5.9604644775390625e-06,
+    "extracteur": 0.45496225357055664,
+    "chercheur": 1.5149738788604736,
+    "analyste": 1.0523960590362549,
+    "rapporteur": 1.407020092010498,
+    "total": 4.436953783035278
+  },
+  "errors": [],
+  "pipeline_success": true
+}

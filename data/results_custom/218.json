@@ -1,0 +1,53 @@
+{
+  "article_id": 218,
+  "input": {
+    "id": 218,
+    "input_type": "claim_text",
+    "claim": "Napoleon Bonaparte was crowned Emperor of France in 1850.",
+    "ground_truth": "false",
+    "source": "custom",
+    "category": "historical_falsehood"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,90. Cela signifie que, selon les informations vérifiées, l'article présente des affirmations qui sont dans l'ensemble exactes.\n\n## Résumé des affirmations vérifiées\nUne seule affirmation a été évaluée dans cet article : « Napoléon Bonaparte a été couronné Empereur de France en 1804 ». Cette affirmation a été jugée vraie avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation selon laquelle Napoléon Bonaparte a été couronné Empereur de France en 1804 est étayée par plusieurs sources, notamment history.com, ebsco.com, ksh.roma.it et royal-irish.org. Bien que ces sources ne soient pas classées comme « mainstream » ou « fact_checker », leur cohérence et l'absence de toute preuve contradictoire provenant de sources plus fiables suggèrent que l'affirmation est vraie.\n\n## Sources principales\nLes sources utilisées pour vérifier cette affirmation incluent des sites web historiques et des bases de données en ligne. Une source issue des médias sociaux (reddit.com) a également été consultée, mais a été accordée moins de poids en raison de sa fiabilité moindre.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est le nombre restreint de sources évaluées et le fait que les sources les plus fiables (mainstream ou fact_checker) n'ont pas été consultées. Cependant, la cohérence des informations provenant des sources disponibles soutient la véracité de l'affirmation.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Napoleon Bonaparte was crowned Emperor of France in 1804.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Napoleon Bonaparte was crowned Emperor of France in 1804.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that Napoleon Bonaparte was crowned Emperor of France in 1804 is supported by multiple 'other' sources, including history.com, ebsco.com, ksh.roma.it, and royal-irish.org, all of which confirm the event. Although none of these sources are categorized as 'mainstream' or 'fact_checker', their consistency and the lack of any contradictory evidence from more reliable sources suggest that the claim is true. The single 'social_media' source, reddit.com, also supports the claim but is given less weight due to its lower reliability.",
+      "sources_used": [
+        "https://www.history.com/this-day-in-history/december-2/napoleon-crowned-emperor",
+        "https://www.ebsco.com/research-starters/politics-and-government/bonaparte-crowned-napoleon-i"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.621246337890625e-05,
+    "extracteur": 1.5587809085845947,
+    "chercheur": 1.2234840393066406,
+    "analyste": 14.748267889022827,
+    "rapporteur": 13.518050909042358,
+    "total": 31.055906057357788
+  },
+  "errors": [],
+  "pipeline_success": true
+}

@@ -1,0 +1,53 @@
+{
+  "article_id": 216,
+  "input": {
+    "id": 216,
+    "input_type": "claim_text",
+    "claim": "World War I started in 1925.",
+    "ground_truth": "false",
+    "source": "custom",
+    "category": "historical_falsehood"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 0.99,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 0,99. Cela signifie que les affirmations contenues dans l'article sont très probablement fausses.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans cet article. L'affirmation selon laquelle la Première Guerre mondiale a commencé en 1925 a été jugée fausse avec une confiance de 0,99.\n\n## Analyse détaillée\nL'analyse a révélé que les sources académiques et gouvernementales, telles que Wikipedia, confirment que la Première Guerre mondiale a commencé en 1914 et non en 1925. Les sources utilisées pour cette vérification incluent des sites web réputés et fiables.\n\n## Sources principales\nLes sources principales utilisées pour cette vérification sont des sites web académiques et gouvernementaux, notamment Wikipedia.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations évaluées. Cependant, les sources utilisées sont fiables et les conclusions tirées sont basées sur des preuves solides.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "World War I started in 1925.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "World War I started in 1925.",
+      "verdict": "faux",
+      "confidence": 0.99,
+      "reasoning": "The claim that World War I started in 1925 is contradicted by multiple academic_gov sources, including Wikipedia, which provide a timeline and overview of the war starting in 1914. Social media sources, such as Facebook and YouTube, are not reliable for confirming historical events, and other sources also support the start of World War I in 1914. Given the strong evidence from academic_gov sources, the claim is very likely false.",
+      "sources_used": [
+        "https://en.wikipedia.org/wiki/Timeline_of_World_War_I",
+        "https://en.wikipedia.org/wiki/World_War_I"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.0013580322265625e-05,
+    "extracteur": 12.407548904418945,
+    "chercheur": 1.9393818378448486,
+    "analyste": 13.925444841384888,
+    "rapporteur": 17.616389751434326,
+    "total": 45.89497971534729
+  },
+  "errors": [],
+  "pipeline_success": true
+}

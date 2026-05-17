@@ -1,0 +1,53 @@
+{
+  "article_id": 222,
+  "input": {
+    "id": 222,
+    "input_type": "claim_text",
+    "claim": "Mount Kilimanjaro is located in South America.",
+    "ground_truth": "false",
+    "source": "custom",
+    "category": "scientific_falsehood"
+  },
+  "ground_truth": "false",
+  "predicted_verdict": "faux",
+  "predicted_confidence": 1.0,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est faux, avec une confiance de 1,00. Cela signifie que les affirmations contenues dans l'article sont contraires aux faits établis.\n\n## Résumé des affirmations vérifiées\nUne affirmation a été évaluée dans cet article. L'affirmation selon laquelle le mont Kilimanjaro est situé en Amérique du Sud a été jugée fausse avec une confiance de 1,00.\n\n## Analyse détaillée\nL'analyse a révélé que l'affirmation concernant la localisation du mont Kilimanjaro en Amérique du Sud est contredite par toutes les sources fiables, qui situent ce mont en Tanzanie, en Afrique. Les sources utilisées pour cette analyse incluent des sites web académiques et gouvernementaux, qui confirment tous la localisation du mont Kilimanjaro.\n\n## Sources principales\nLes sources principales utilisées pour cette analyse sont des sites web académiques et gouvernementaux, notamment « academic_gov ».\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur une seule affirmation. Une analyse plus approfondie de l'article dans son ensemble pourrait révéler d'autres affirmations fausses ou incertaines.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Mount Kilimanjaro is located in South America.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Mount Kilimanjaro is located in South America.",
+      "verdict": "faux",
+      "confidence": 1.0,
+      "reasoning": "The claim that Mount Kilimanjaro is located in South America is contradicted by all evidence pieces, which consistently state that it is located in Tanzania, Africa. Sources include academic_gov and other reliable websites, all of which confirm the location of Mount Kilimanjaro. There is no evidence to support the claim, making it strongly false.",
+      "sources_used": [
+        "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+        "https://www.climbing-kilimanjaro.com/where-is-kilimanjaro/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.2874603271484375e-05,
+    "extracteur": 0.23102784156799316,
+    "chercheur": 1.3216500282287598,
+    "analyste": 0.6154718399047852,
+    "rapporteur": 45.15953993797302,
+    "total": 47.333844900131226
+  },
+  "errors": [],
+  "pipeline_success": true
+}

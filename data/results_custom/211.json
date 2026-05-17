@@ -1,0 +1,53 @@
+{
+  "article_id": 211,
+  "input": {
+    "id": 211,
+    "input_type": "claim_text",
+    "claim": "Albert Einstein won the Nobel Prize in Physics in 1921.",
+    "ground_truth": "true",
+    "source": "custom",
+    "category": "cultural_fact"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.9,
+  "final_report": "\n# Rapport de vérification\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,90.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : Albert Einstein a remporté le prix Nobel de physique en 1921. Cette affirmation a été vérifiée comme étant vraie avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation selon laquelle Albert Einstein a remporté le prix Nobel de physique en 1921 est étayée par de multiples sources, notamment le site officiel du prix Nobel et l'Université de Zurich. Même si les réseaux sociaux confirment également cette information, la présence de sources autorisées et très fiables comme nobelprize.org solidifie la validité de l'affirmation. Il est également noté qu'Einstein a reçu son prix Nobel en 1922, mais le prix était effectivement pour l'année 1921.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent le site officiel du prix Nobel et l'Université de Zurich, ainsi que d'autres sources secondaires.\n\n## Limites de l'analyse\nLa principale limite de cette analyse est qu'elle se base sur un nombre limité de sources et d'affirmations vérifiées. Cependant, les sources utilisées sont fiables et autorisées, ce qui renforce la confiance dans le verdict global.\n",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Albert Einstein won the Nobel Prize in Physics in 1921.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Albert Einstein won the Nobel Prize in Physics in 1921.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that Albert Einstein won the Nobel Prize in Physics in 1921 is supported by multiple sources, including the official Nobel Prize website and the University of Zurich. While social media sources also confirm this, the presence of authoritative and highly reliable sources like nobelprize.org solidifies the claim's validity. It's also noted that Einstein received his Nobel Prize in 1922, but the award was indeed for the year 1921.",
+      "sources_used": [
+        "https://www.uzh.ch/en/researchinnovation/excellence/nobelprize/einstein.html",
+        "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.8835067749023438e-05,
+    "extracteur": 0.37738895416259766,
+    "chercheur": 1.1763949394226074,
+    "analyste": 0.7185029983520508,
+    "rapporteur": 1.3326449394226074,
+    "total": 3.6113390922546387
+  },
+  "errors": [],
+  "pipeline_success": true
+}

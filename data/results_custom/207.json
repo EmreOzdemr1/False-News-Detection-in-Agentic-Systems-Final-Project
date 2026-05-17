@@ -1,0 +1,53 @@
+{
+  "article_id": 207,
+  "input": {
+    "id": 207,
+    "input_type": "claim_text",
+    "claim": "Mount Everest is the tallest mountain above sea level on Earth.",
+    "ground_truth": "true",
+    "source": "custom",
+    "category": "scientific_fact"
+  },
+  "ground_truth": "true",
+  "predicted_verdict": "vrai",
+  "predicted_confidence": 0.9,
+  "final_report": "\n## Verdict global\nLe verdict global de l'article est vrai, avec une confiance de 0,90. Cela signifie que l'article est globalement fiable et que les informations qu'il contient sont vraies.\n\n## Résumé des affirmations vérifiées\nL'article contient une affirmation vérifiée : « Le mont Everest est la plus haute montagne au-dessus du niveau de la mer sur Terre ». Cette affirmation a été vérifiée et a reçu un verdict de vrai, avec une confiance de 0,90.\n\n## Analyse détaillée\nL'affirmation selon laquelle le mont Everest est la plus haute montagne au-dessus du niveau de la mer sur Terre est étayée par des sources très fiables, telles que Wikipedia et Britannica. Bien que les sources des médias sociaux comme Facebook et Reddit fournissent des informations contradictoires, les sources académiques et autres confirment l'affirmation, ce qui conduit à un verdict de preuve solide.\n\n## Sources principales\nLes sources utilisées pour vérifier l'affirmation incluent des sources académiques et d'autres sources fiables, telles que Wikipedia et Britannica.\n\n## Limites de l'analyse\nLa principale limite de l'analyse est le nombre limité de sources utilisées pour vérifier l'affirmation. Cependant, les sources utilisées sont très fiables et fournissent des informations solides pour étayer le verdict.",
+  "claims": [
+    {
+      "id": 1,
+      "text": "Mount Everest is the tallest mountain above sea level on Earth.",
+      "language": "en"
+    }
+  ],
+  "verdicts": [
+    {
+      "claim_id": 1,
+      "claim_text": "Mount Everest is the tallest mountain above sea level on Earth.",
+      "verdict": "vrai",
+      "confidence": 0.9,
+      "reasoning": "The claim that Mount Everest is the tallest mountain above sea level on Earth is supported by highly reliable sources such as Wikipedia, an academic_gov source, and Britannica, an other source. While social media sources like Facebook and Reddit provide mixed information, the academic_gov and other sources confirm the claim, leading to a strong evidence verdict.",
+      "sources_used": [
+        "https://en.wikipedia.org/wiki/Mount_Everest",
+        "https://www.britannica.com/story/is-mount-everest-really-the-tallest-mountain-in-the-world"
+      ]
+    }
+  ],
+  "evidence_count": 5,
+  "metadata": {
+    "title": "Direct claim input",
+    "authors": [],
+    "publish_date": null,
+    "source_domain": "direct_input",
+    "language": "en"
+  },
+  "timings": {
+    "collecteur": 1.4781951904296875e-05,
+    "extracteur": 27.644062995910645,
+    "chercheur": 1.245581865310669,
+    "analyste": 14.469216108322144,
+    "rapporteur": 2.632589101791382,
+    "total": 45.99776005744934
+  },
+  "errors": [],
+  "pipeline_success": true
+}
