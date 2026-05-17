@@ -7,7 +7,6 @@ or satire). Returns a structured list of claims.
 import os
 import json
 import time
-import re
 from typing import List
 
 from dotenv import load_dotenv
@@ -15,11 +14,17 @@ from groq import Groq
 
 from state import PipelineState, Claim
 from agents.groq_limiter import limiter, estimate_tokens
+from agents.utils import strip_code_fences
 
 load_dotenv()
 
 _client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 _MODEL = "llama-3.3-70b-versatile"
+
+# Limits
+MAX_ARTICLE_CHARS = 8000  # Truncate article text before sending to LLM
+MIN_ARTICLE_CHARS = 20    # Below this we skip extraction
+MAX_OUTPUT_TOKENS = 2000
 
 
 SYSTEM_PROMPT = """You are a fact-checking journalist's assistant. Your job is to extract verifiable factual claims from a news article or a single statement.
@@ -57,19 +62,10 @@ Example output:
 """
 
 
-def _strip_code_fences(text: str) -> str:
-    """Remove ```json ... ``` fences if present."""
-    text = text.strip()
-    text = re.sub(r"^```(?:json)?\s*", "", text)
-    text = re.sub(r"\s*```$", "", text)
-    return text.strip()
-
-
 def _call_groq(article_text: str) -> str:
     """Call Groq once. The limiter ensures we're within budget before calling."""
     user_message = f"Article text:\n\n{article_text}\n\nExtract the verifiable factual claims as JSON."
-    max_out = 2000
-    limiter.wait_if_needed(estimate_tokens(SYSTEM_PROMPT, user_message, max_out))
+    limiter.wait_if_needed(estimate_tokens(SYSTEM_PROMPT, user_message, MAX_OUTPUT_TOKENS))
     response = _client.chat.completions.create(
         model=_MODEL,
         messages=[
@@ -78,7 +74,7 @@ def _call_groq(article_text: str) -> str:
         ],
         temperature=0.1,
         response_format={"type": "json_object"},
-        max_tokens=max_out,
+        max_tokens=MAX_OUTPUT_TOKENS,
     )
     limiter.add(response.usage.total_tokens)
     return response.choices[0].message.content
@@ -91,7 +87,7 @@ def extracteur(state: PipelineState) -> PipelineState:
     article_text = state.get("article_text", "")
     errors = list(state.get("errors", []))
 
-    if not article_text or len(article_text) < 20:
+    if not article_text or len(article_text) < MIN_ARTICLE_CHARS:
         errors.append("Extracteur: article_text is empty or too short")
         return {
             **state,
@@ -102,11 +98,11 @@ def extracteur(state: PipelineState) -> PipelineState:
 
     print(f"  [Extracteur] Extracting claims from {len(article_text)} chars...")
 
-    text_for_llm = article_text[:8000]
+    text_for_llm = article_text[:MAX_ARTICLE_CHARS]
 
     try:
         raw_response = _call_groq(text_for_llm)
-        cleaned = _strip_code_fences(raw_response)
+        cleaned = strip_code_fences(raw_response)
         parsed = json.loads(cleaned)
 
         # Groq returns {"claims": [...]} format
@@ -156,39 +152,3 @@ def extracteur(state: PipelineState) -> PipelineState:
             "errors": errors,
             "timings": {**state.get("timings", {}), "extracteur": time.time() - start},
         }
-
-
-# Manual test runner
-if __name__ == "__main__":
-    test_inputs = [
-        {
-            "name": "Direct claim (Snopes-style)",
-            "state": {
-                "input_type": "claim_text",
-                "claim_text": "Mel Gibson exposed a sex cult in Congress in April 2026.",
-                "article_text": "Mel Gibson exposed a sex cult in Congress in April 2026.",
-            },
-        },
-        {
-            "name": "AP News article (Timberwolves)",
-            "state": {
-                "input_type": "url",
-                "article_text": (
-                    "MINNEAPOLIS (AP) — The Minnesota Timberwolves had plenty of lulls during "
-                    "the regular season, seemingly coasting at times before turning it on when "
-                    "they needed to most. Jaden McDaniels scored 23 points and the Timberwolves "
-                    "advanced past the defending champion Denver Nuggets in seven games on "
-                    "Sunday. Anthony Edwards added 16 points despite a sprained ankle. "
-                    "Minnesota will face the Oklahoma City Thunder in the Western Conference Finals."
-                ),
-            },
-        },
-    ]
-
-    for case in test_inputs:
-        print(f"\n{'='*70}")
-        print(f"Testing: {case['name']}")
-        print('='*70)
-        result = extracteur(case["state"])
-        if result.get("errors"):
-            print(f"  ERRORS: {result['errors']}")

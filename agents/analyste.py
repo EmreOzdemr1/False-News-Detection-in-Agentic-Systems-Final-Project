@@ -8,19 +8,23 @@ Fact-checkers > mainstream media > academic/gov >> social media > blogs.
 import os
 import json
 import time
-import re
 from typing import List, Dict
 
 from dotenv import load_dotenv
 from groq import Groq
 
-from state import PipelineState, Verdict, Evidence, Claim
+from state import PipelineState, Verdict, Evidence
 from agents.groq_limiter import limiter, estimate_tokens
+from agents.utils import strip_code_fences
 
 load_dotenv()
 
 _client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 _MODEL = "llama-3.3-70b-versatile"
+
+# Limits
+MAX_OUTPUT_TOKENS = 1500
+EVIDENCE_SNIPPET_CHARS = 200  # Truncation when building the prompt
 
 
 # Source credibility tiers
@@ -108,17 +112,10 @@ def _build_evidence_prompt(claim_text: str, evidence_list: List[Evidence]) -> st
             f"\n[{i}] Source: {ev['source_domain']} (type: {source_type})\n"
             f"    URL: {ev['source_url']}\n"
             f"    Title: {ev['source_title']}\n"
-            f"    Snippet: {ev['snippet'][:200]}"
+            f"    Snippet: {ev['snippet'][:EVIDENCE_SNIPPET_CHARS]}"
         )
     lines.append("\n\nProduce your verdict as JSON.")
     return "\n".join(lines)
-
-
-def _strip_code_fences(text: str) -> str:
-    text = text.strip()
-    text = re.sub(r"^```(?:json)?\s*", "", text)
-    text = re.sub(r"\s*```$", "", text)
-    return text.strip()
 
 
 def _evaluate_claim(claim_text: str, evidence_list: List[Evidence]) -> Dict:
@@ -132,8 +129,7 @@ def _evaluate_claim(claim_text: str, evidence_list: List[Evidence]) -> Dict:
         }
 
     user_message = _build_evidence_prompt(claim_text, evidence_list)
-    max_out = 1500
-    limiter.wait_if_needed(estimate_tokens(SYSTEM_PROMPT, user_message, max_out))
+    limiter.wait_if_needed(estimate_tokens(SYSTEM_PROMPT, user_message, MAX_OUTPUT_TOKENS))
     response = _client.chat.completions.create(
         model=_MODEL,
         messages=[
@@ -142,10 +138,10 @@ def _evaluate_claim(claim_text: str, evidence_list: List[Evidence]) -> Dict:
         ],
         temperature=0.1,
         response_format={"type": "json_object"},
-        max_tokens=max_out,
+        max_tokens=MAX_OUTPUT_TOKENS,
     )
     limiter.add(response.usage.total_tokens)
-    cleaned = _strip_code_fences(response.choices[0].message.content)
+    cleaned = strip_code_fences(response.choices[0].message.content)
     return json.loads(cleaned)
 
 
@@ -212,51 +208,3 @@ def analyste(state: PipelineState) -> PipelineState:
         "errors": errors,
         "timings": {**state.get("timings", {}), "analyste": time.time() - start},
     }
-
-
-# Manual test runner
-if __name__ == "__main__":
-    test_state: PipelineState = {
-        "input_type": "claim_text",
-        "claims": [
-            Claim(id=1, text="Mel Gibson exposed a sex cult in Congress in April 2026.", language="en"),
-        ],
-        "evidence": [
-            Evidence(
-                claim_id=1,
-                source_url="https://www.snopes.com/fact-check/mel-gibson-sex-cult/",
-                source_title="Did Mel Gibson expose massive sex cult in Congress? Not so fast",
-                source_domain="snopes.com",
-                snippet="The claim that actor Mel Gibson exposed a sex cult in Congress is FALSE. There is no record of any such event.",
-                relevance_score=1.0,
-            ),
-            Evidence(
-                claim_id=1,
-                source_url="https://instagram.com/p/abc123",
-                source_title="Mel Gibson Exposes Democrat Sex Cult in Congress",
-                source_domain="instagram.com",
-                snippet="Mel Gibson Exposes Democrat Sex Cult in Congress – Swalwell Was Only the Tip of the Iceberg",
-                relevance_score=1.0,
-            ),
-            Evidence(
-                claim_id=1,
-                source_url="https://facebook.com/posts/xyz",
-                source_title="Mel Gibson just exposed the unthinkable",
-                source_domain="facebook.com",
-                snippet="Gibson has come forward with explosive claims that a powerful cabal of top Democrat politicians in Congress is running a full blown sex cult.",
-                relevance_score=1.0,
-            ),
-        ],
-    }
-
-    print("\n" + "="*70)
-    print("Testing Analyste with Mel Gibson claim (1 fact-checker + 2 social media)")
-    print("="*70)
-    result = analyste(test_state)
-
-    for v in result.get("verdicts", []):
-        print(f"\nClaim {v['claim_id']}: {v['claim_text']}")
-        print(f"  Verdict:    {v['verdict']}")
-        print(f"  Confidence: {v['confidence']:.2f}")
-        print(f"  Reasoning:  {v['reasoning']}")
-        print(f"  Sources used: {len(v['sources_used'])}")

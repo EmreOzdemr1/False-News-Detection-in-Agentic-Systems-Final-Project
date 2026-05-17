@@ -1,55 +1,67 @@
 """
-Run the full pipeline on every article in test_articles.json
-and save results to data/results/.
+Run the full pipeline on every article in a test dataset and save results.
 
-Each result is saved as data/results/{id}.json with:
+Each result is saved as data/results*/{id}.json with:
 - input data (url/claim, ground_truth)
 - final verdict + confidence
 - per-claim verdicts
 - timings
 - errors
+
+Usage:
+    python run_evaluation.py                          # manual dataset
+    python run_evaluation.py --dataset liar
+    python run_evaluation.py --dataset custom --limit 5
 """
+import argparse
 import json
-import os
 import time
 from pathlib import Path
 
 from graph import run_pipeline
 
 
-import sys
+DATASET_FILES = {
+    "manual": ("data/test_articles.json", Path("data/results")),
+    "liar": ("data/test_articles_liar.json", Path("data/results_liar")),
+    "custom": ("data/test_articles_custom.json", Path("data/results_custom")),
+}
 
-# Usage: python run_evaluation.py [liar] [--limit N]
-DATASET = "manual"
-MAX_NEW = None  # None = no limit
-for arg in sys.argv[1:]:
-    if arg == "liar":
-        DATASET = "liar"
-    elif arg == "custom":
-        DATASET = "custom"
-    elif arg.startswith("--limit="):
-        MAX_NEW = int(arg.split("=")[1])
-    elif arg == "--limit" and sys.argv.index(arg) + 1 < len(sys.argv):
-        MAX_NEW = int(sys.argv[sys.argv.index(arg) + 1])
+SLEEP_BETWEEN_ARTICLES = 15  # belt-and-suspenders pause; groq_limiter handles fine throttling
 
-if DATASET == "liar":
-    TEST_FILE = "data/test_articles_liar.json"
-    RESULTS_DIR = Path("data/results_liar")
-elif DATASET == "custom":
-    TEST_FILE = "data/test_articles_custom.json"
-    RESULTS_DIR = Path("data/results_custom")
-else:
-    TEST_FILE = "data/test_articles.json"
-    RESULTS_DIR = Path("data/results")
 
-SUMMARY_FILE = RESULTS_DIR / "_summary.json"
+def _parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Run the fake-news pipeline on a dataset.")
+    parser.add_argument(
+        "--dataset",
+        choices=list(DATASET_FILES.keys()),
+        default="manual",
+        help="Which dataset to run (default: manual)",
+    )
+    parser.add_argument(
+        "--limit",
+        type=int,
+        default=None,
+        help="Maximum number of NEW articles to process this run",
+    )
+    # Backwards-compatible positional form: `python run_evaluation.py liar`
+    parser.add_argument("positional_dataset", nargs="?", choices=list(DATASET_FILES.keys()))
+    args = parser.parse_args()
+    if args.positional_dataset:
+        args.dataset = args.positional_dataset
+    return args
 
 
 def main():
-    RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    args = _parse_args()
+    test_file, results_dir = DATASET_FILES[args.dataset]
+    summary_file = results_dir / "_summary.json"
+    max_new = args.limit
+
+    results_dir.mkdir(parents=True, exist_ok=True)
 
     # Load test articles
-    with open(TEST_FILE, "r", encoding="utf-8") as f:
+    with open(test_file, "r", encoding="utf-8") as f:
         test_articles = json.load(f)
 
     print(f"Loaded {len(test_articles)} test articles.\n")
@@ -62,13 +74,13 @@ def main():
         article_id = article["id"]
 
         # Skip if already processed (resume support)
-        out_file = RESULTS_DIR / f"{article_id}.json"
+        out_file = results_dir / f"{article_id}.json"
         if out_file.exists():
             print(f"\n[{i}/{len(test_articles)}] Article {article_id} — SKIP (already done)")
             continue
 
-        if MAX_NEW is not None and new_processed >= MAX_NEW:
-            print(f"\nLimit reached ({MAX_NEW} new articles). Stopping.")
+        if max_new is not None and new_processed >= max_new:
+            print(f"\nLimit reached ({max_new} new articles). Stopping.")
             break
 
         ground_truth = article["ground_truth"]
@@ -120,7 +132,7 @@ def main():
         }
 
         # Save individual result
-        out_file = RESULTS_DIR / f"{article_id}.json"
+        out_file = results_dir / f"{article_id}.json"
         with open(out_file, "w", encoding="utf-8") as f:
             json.dump(record, f, indent=2, ensure_ascii=False, default=str)
 
@@ -143,11 +155,10 @@ def main():
         })
 
         # Save summary after each article (so we don't lose progress)
-        with open(SUMMARY_FILE, "w", encoding="utf-8") as f:
+        with open(summary_file, "w", encoding="utf-8") as f:
             json.dump(summary, f, indent=2, ensure_ascii=False)
 
-        # Belt-and-suspenders pause; groq_limiter handles the fine-grained throttling
-        time.sleep(15)
+        time.sleep(SLEEP_BETWEEN_ARTICLES)
 
     total_time = time.time() - overall_start
     print(f"\n{'='*70}")
@@ -155,8 +166,8 @@ def main():
     print(f"{'='*70}")
     print(f"Total articles: {len(test_articles)}")
     print(f"Total time: {total_time:.1f}s ({total_time/60:.1f} min)")
-    print(f"Results saved to: {RESULTS_DIR}/")
-    print(f"Summary saved to: {SUMMARY_FILE}")
+    print(f"Results saved to: {results_dir}/")
+    print(f"Summary saved to: {summary_file}")
 
 
 if __name__ == "__main__":

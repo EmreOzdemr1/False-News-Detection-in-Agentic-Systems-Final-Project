@@ -6,20 +6,23 @@ Uses Groq (Llama 3.3 70B) to generate a French Markdown report.
 import os
 import json
 import time
-import re
 from typing import List
 from collections import Counter
 
 from dotenv import load_dotenv
 from groq import Groq
 
-from state import PipelineState, Verdict, Metadata
+from state import PipelineState, Verdict
 from agents.groq_limiter import limiter, estimate_tokens
+from agents.utils import strip_code_fences
 
 load_dotenv()
 
 _client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 _MODEL = "llama-3.3-70b-versatile"
+
+# Limits
+MAX_OUTPUT_TOKENS = 2000
 
 
 VERDICT_SCORES = {
@@ -99,13 +102,6 @@ The report Markdown should have these sections (in French):
 """
 
 
-def _strip_code_fences(text: str) -> str:
-    text = text.strip()
-    text = re.sub(r"^```(?:json)?\s*", "", text)
-    text = re.sub(r"\s*```$", "", text)
-    return text.strip()
-
-
 def _build_prompt(state: PipelineState, overall_verdict: str, overall_conf: float) -> str:
     metadata = state.get("metadata", {})
     title = metadata.get("title", "Article sans titre")
@@ -154,8 +150,7 @@ def rapporteur(state: PipelineState) -> PipelineState:
 
     user_message = _build_prompt(state, overall_verdict, overall_conf)
 
-    max_out = 2000
-    limiter.wait_if_needed(estimate_tokens(SYSTEM_PROMPT, user_message, max_out))
+    limiter.wait_if_needed(estimate_tokens(SYSTEM_PROMPT, user_message, MAX_OUTPUT_TOKENS))
     try:
         response = _client.chat.completions.create(
             model=_MODEL,
@@ -165,10 +160,10 @@ def rapporteur(state: PipelineState) -> PipelineState:
             ],
             temperature=0.2,
             response_format={"type": "json_object"},
-            max_tokens=max_out,
+            max_tokens=MAX_OUTPUT_TOKENS,
         )
         limiter.add(response.usage.total_tokens)
-        cleaned = _strip_code_fences(response.choices[0].message.content)
+        cleaned = strip_code_fences(response.choices[0].message.content)
         parsed = json.loads(cleaned)
         report_md = parsed.get("report_markdown", "")
 
@@ -204,43 +199,3 @@ def rapporteur(state: PipelineState) -> PipelineState:
         "errors": errors,
         "timings": {**state.get("timings", {}), "rapporteur": time.time() - start},
     }
-
-
-# Manual test runner
-if __name__ == "__main__":
-    test_state: PipelineState = {
-        "input_type": "url",
-        "metadata": Metadata(
-            title="Did Mel Gibson expose massive sex cult in Congress?",
-            authors=[],
-            publish_date=None,
-            source_domain="snopes.com",
-            language="en",
-        ),
-        "verdicts": [
-            Verdict(
-                claim_id=1,
-                claim_text="Mel Gibson exposed a sex cult in Congress in April 2026.",
-                verdict="faux",
-                confidence=1.0,
-                reasoning="Snopes, an authoritative fact-checker, explicitly debunks this claim. The other supporting sources are all social media posts.",
-                sources_used=[
-                    "https://www.snopes.com/fact-check/mel-gibson-sex-cult/",
-                ],
-            ),
-        ],
-    }
-
-    print("\n" + "="*70)
-    print("Testing Rapporteur with 1 verdict (Mel Gibson, faux)")
-    print("="*70)
-    result = rapporteur(test_state)
-
-    print(f"\nFinal verdict:     {result.get('final_verdict')}")
-    print(f"Final confidence:  {result.get('final_confidence')}")
-    print(f"\n--- FINAL REPORT ---\n")
-    print(result.get("final_report"))
-    print("\n--- END REPORT ---")
-
-    if result.get("errors"):
-        print(f"\nERRORS: {result['errors']}")

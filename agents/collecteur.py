@@ -141,23 +141,3 @@ def collecteur(state: PipelineState) -> PipelineState:
         "errors": errors,
         "timings": {**state.get("timings", {}), "collecteur": time.time() - start},
     }
-
-
-# Manual test runner
-if __name__ == "__main__":
-    test_urls = [
-        "https://www.bbc.com/news/articles/cqlpvl3wx4qo",
-        "https://apnews.com/article/nba-playoffs-timberwolves-536321c4c559d32c75011398db096d65",
-        "https://theonion.com/pentagon-develops-tactical-zoot-suit/",
-    ]
-
-    for url in test_urls:
-        print(f"\n{'='*70}")
-        print(f"Testing: {url}")
-        print('='*70)
-        state: PipelineState = {"input_type": "url", "url": url}
-        result = collecteur(state)
-        if result.get("article_text"):
-            print(f"  Preview: {result['article_text'][:300]}...")
-        if result.get("errors"):
-            print(f"  ERRORS: {result['errors']}")

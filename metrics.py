@@ -6,28 +6,27 @@ Compute evaluation metrics from data/results/.
 - Builds confusion matrix
 - Computes timing and cost statistics
 - Saves a JSON report and prints a human-readable summary
+
+Usage:
+    python metrics.py                 # manual dataset (default)
+    python metrics.py --dataset liar
+    python metrics.py --dataset custom
 """
+import argparse
 import json
-import sys
 from pathlib import Path
 from collections import Counter
 
-DATASET = sys.argv[1] if len(sys.argv) > 1 else "manual"
 
-if DATASET == "liar":
-    RESULTS_DIR = Path("data/results_liar")
-elif DATASET == "custom":
-    RESULTS_DIR = Path("data/results_custom")
-else:
-    RESULTS_DIR = Path("data/results")
-
-SUMMARY_FILE = RESULTS_DIR / "_summary.json"
-METRICS_FILE = RESULTS_DIR / "_metrics.json"
+DATASET_DIRS = {
+    "manual": Path("data/results"),
+    "liar": Path("data/results_liar"),
+    "custom": Path("data/results_custom"),
+}
 
 
-# Map our 5-class verdicts to binary
 def to_binary(verdict: str) -> str:
-    """Map verdict to 'true', 'false', or 'uncertain'."""
+    """Map our 5-class verdict to 'true', 'false', or 'uncertain'."""
     if verdict in ("vrai", "probablement_vrai"):
         return "true"
     if verdict in ("faux", "probablement_faux"):
@@ -35,10 +34,10 @@ def to_binary(verdict: str) -> str:
     return "uncertain"
 
 
-def _rebuild_summary() -> list:
+def _rebuild_summary(results_dir: Path) -> list:
     """Rebuild summary from individual result files (fallback if _summary.json is stale)."""
     rows = []
-    for f in sorted(RESULTS_DIR.glob("[0-9]*.json")):
+    for f in sorted(results_dir.glob("[0-9]*.json")):
         d = json.loads(f.read_text())
         rows.append({
             "article_id": d["article_id"],
@@ -55,19 +54,40 @@ def _rebuild_summary() -> list:
     return rows
 
 
+def _parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[1])
+    parser.add_argument(
+        "--dataset",
+        choices=list(DATASET_DIRS.keys()),
+        default="manual",
+        help="Which results directory to score (default: manual)",
+    )
+    # Backwards-compatible positional form: `python metrics.py liar`
+    parser.add_argument("positional_dataset", nargs="?", choices=list(DATASET_DIRS.keys()))
+    args = parser.parse_args()
+    if args.positional_dataset:
+        args.dataset = args.positional_dataset
+    return args
+
+
 def main():
-    if not SUMMARY_FILE.exists():
+    args = _parse_args()
+    results_dir = DATASET_DIRS[args.dataset]
+    summary_file = results_dir / "_summary.json"
+    metrics_file = results_dir / "_metrics.json"
+
+    if not summary_file.exists():
         print(f"_summary.json bulunamadı, sonuç dosyalarından rebuild ediliyor...")
-        summary = _rebuild_summary()
+        summary = _rebuild_summary(results_dir)
     else:
-        with open(SUMMARY_FILE, "r", encoding="utf-8") as f:
+        with open(summary_file, "r", encoding="utf-8") as f:
             summary = json.load(f)
         # Eğer summary'de olmayan yeni dosyalar varsa rebuild et
         done_ids = {s["article_id"] for s in summary}
-        result_ids = {int(f.stem) for f in RESULTS_DIR.glob("[0-9]*.json")}
+        result_ids = {int(f.stem) for f in results_dir.glob("[0-9]*.json")}
         if result_ids - done_ids:
             print(f"Summary güncel değil, rebuild ediliyor...")
-            summary = _rebuild_summary()
+            summary = _rebuild_summary(results_dir)
 
     n = len(summary)
     print(f"Loaded {n} evaluation results.\n")
@@ -194,7 +214,7 @@ def main():
     }
 
     # Save
-    with open(METRICS_FILE, "w", encoding="utf-8") as f:
+    with open(metrics_file, "w", encoding="utf-8") as f:
         json.dump(metrics, f, indent=2, ensure_ascii=False)
 
     # ============== PRINT HUMAN-READABLE REPORT ==============
@@ -245,7 +265,7 @@ def main():
         ok = "✓" if r["correct"] is True else ("?" if r["correct"] == "partial" else "✗")
         print(f"  {r['id']:<3d} {r['source']:10s} {r['category']:22s} {r['ground_truth']:6s} {r['predicted_raw']:22s} {r['confidence']:.2f}  {ok}")
 
-    print(f"\n💾 Metrics saved to {METRICS_FILE}")
+    print(f"\n💾 Metrics saved to {metrics_file}")
 
 
 if __name__ == "__main__":

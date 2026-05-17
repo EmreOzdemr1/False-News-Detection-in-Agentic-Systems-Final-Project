@@ -10,7 +10,6 @@ Groq free-tier limits for llama-3.3-70b-versatile:
 Tracks TPM, RPM, and TPD to prevent 429s before they happen.
 State is persisted to disk so Ctrl+C + restart doesn't lose the windows.
 """
-import re
 import json
 import time
 import threading
@@ -126,20 +125,3 @@ limiter = _Limiter(tpm_limit=5_000, rpm_limit=25, tpd_limit=90_000)
 def estimate_tokens(system_prompt: str, user_message: str, max_tokens: int) -> int:
     """Conservative token estimate before a Groq call (chars/4 + output budget)."""
     return int((len(system_prompt) + len(user_message)) / 4) + max_tokens
-
-
-def parse_retry_after(err_str: str, default: float = 20.0) -> float:
-    """
-    Extract the suggested retry delay from a Groq 429 error message.
-
-    Handles formats like:
-      "Please try again in 8s."
-      "Please try again in 8.5s."
-      "Please try again in 3m42.047999999s."
-    """
-    m = re.search(r'try again in (?:(\d+)m)?(\d+(?:\.\d+)?)s', err_str, re.IGNORECASE)
-    if m:
-        minutes = int(m.group(1)) if m.group(1) else 0
-        seconds = float(m.group(2))
-        return minutes * 60 + seconds + 3.0
-    return default

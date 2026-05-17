@@ -21,22 +21,23 @@ _client = TavilyClient(api_key=os.getenv("TAVILY_API_KEY"))
 MAX_RESULTS_PER_CLAIM = 5
 SEARCH_DEPTH = "basic"  # "basic" or "advanced"; advanced costs more credits
 SLEEP_BETWEEN_QUERIES = 0.3  # seconds, to avoid rate limits
+MAX_QUERY_CHARS = 300       # Tavily prefers <400 chars
+MAX_SNIPPET_CHARS = 1000
 
 
-def _build_query(claim_text: str, language: str) -> str:
+def _build_query(claim_text: str) -> str:
     """
     Build a search query from a claim.
     Keep it short and focused — Tavily works better with concise queries.
     """
-    # Truncate very long claims; Tavily prefers <400 chars
-    if len(claim_text) > 300:
-        claim_text = claim_text[:300]
+    if len(claim_text) > MAX_QUERY_CHARS:
+        claim_text = claim_text[:MAX_QUERY_CHARS]
     return claim_text
 
 
-def _search_one_claim(claim_text: str, language: str) -> List[Evidence]:
+def _search_one_claim(claim_text: str) -> List[Evidence]:
     """Search Tavily for evidence about a single claim."""
-    query = _build_query(claim_text, language)
+    query = _build_query(claim_text)
 
     try:
         response = _client.search(
@@ -60,7 +61,7 @@ def _search_one_claim(claim_text: str, language: str) -> List[Evidence]:
             source_url=url,
             source_title=r.get("title", ""),
             source_domain=domain,
-            snippet=r.get("content", "")[:1000],
+            snippet=r.get("content", "")[:MAX_SNIPPET_CHARS],
             relevance_score=float(r.get("score", 0.0)),
         ))
 
@@ -89,9 +90,8 @@ def chercheur(state: PipelineState) -> PipelineState:
     for claim in claims:
         claim_id = claim["id"]
         claim_text = claim["text"]
-        language = claim.get("language", "en")
 
-        evidence_for_claim = _search_one_claim(claim_text, language)
+        evidence_for_claim = _search_one_claim(claim_text)
 
         # Tag each piece of evidence with the claim_id
         for ev in evidence_for_claim:
@@ -110,30 +110,3 @@ def chercheur(state: PipelineState) -> PipelineState:
         "errors": errors,
         "timings": {**state.get("timings", {}), "chercheur": time.time() - start},
     }
-
-
-# Manual test runner
-if __name__ == "__main__":
-    from state import Claim
-
-    test_state: PipelineState = {
-        "input_type": "claim_text",
-        "claims": [
-            Claim(id=1, text="Mel Gibson exposed a sex cult in Congress in April 2026.", language="en"),
-            Claim(id=2, text="Jaden McDaniels scored 23 points for the Minnesota Timberwolves in a recent NBA playoff game.", language="en"),
-        ],
-    }
-
-    print("\n" + "="*70)
-    print("Testing Chercheur with 2 claims")
-    print("="*70)
-    result = chercheur(test_state)
-
-    print(f"\nTotal evidence: {len(result.get('evidence', []))}")
-    for ev in result.get("evidence", []):
-        print(f"\n  Claim {ev['claim_id']}: {ev['source_domain']} (score={ev['relevance_score']:.2f})")
-        print(f"    Title: {ev['source_title'][:80]}")
-        print(f"    Snippet: {ev['snippet'][:150]}...")
-
-    if result.get("errors"):
-        print(f"\nERRORS: {result['errors']}")
